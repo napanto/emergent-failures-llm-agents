@@ -1,0 +1,14 @@
+{
+  "all_requests_and_effects_match": true,
+  "measured_invocations": 2880,
+  "raw_sha256": "a52a5cc5de85f579f40b2c45a305759c83d15cd424c4967be243a15731a5dbf2",
+  "result_sha256": {
+    "disabled.jsonl": "0ec76e9c76577f21447b0553eaf34950524ca72e1e7b1f9e73426db09029895d",
+    "full.jsonl": "3a4c0082f9d86f06d030f368d9758d7657658ea0a05659694a18c63959366fed",
+    "full_payload.jsonl": "866d8b4e800c0a1f7eafa39db2d40f810213e57d8526eb124da998e8381cba2c",
+    "summary.json": "dc1a0968c2412d14dea2f9f7dddbc5881ff615d254f34b14858e183640d0ec45",
+    "uncollected.jsonl": "9bf013f87c7506504e9d0396b8513c51e0b23e586097fda0102b0ffa798cfd71"
+  },
+  "summary_recomputed_from_raw": true,
+  "validated_at": "2026-09-14T21:59:44.847068+00:00"
+}

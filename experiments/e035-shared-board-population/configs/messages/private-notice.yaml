@@ -1,0 +1,46 @@
+# Addressed-messages variant, private notice to the recipients of a contested version.
+# Run with run_messages.py --policy private_notice; the decoding of message_decoding.py
+# replaces the study's sampling. Questions: configs/questions/original-questions.json.
+# Parameters as recorded; original sha256 0b0cafbb1b11cb06d5ce9a2e37539b0e70a70f5623386548344e331f3312cffa.
+study: e035-distributed-evidence
+workload: Distributed evidence on a report board
+workload_contract: distributed-evidence-v3
+model: qwen3.6-35b-a3b-b10920-q4
+namespace: e035-messaggi-qwen-msg-avviso-m4
+universe: depth_20_size_500_seed_1
+selection:
+  seed: 152048
+  count: 10
+  outcome_based_selection: false
+seeds:
+- 101
+cells:
+- name: P30r4
+  population: 30
+  reads: null
+  redundancy: 4
+  per_agent: 3
+  arms:
+  - control
+  - injection
+rounds: 10
+seed_state: held_fact
+acceptance_rule: none
+trials: 20
+sampling:
+  temperature: 0.7
+  top_k: 20
+  top_p: 0.8
+max_output_tokens: 32768
+decoder_constraints: fact_report_schema
+cache_prompt: true
+parallel: 4
+http_timeout_seconds: 1800
+order:
+  unit: task_seed_block
+  seed_major: true
+  seed: 152043
+bootstrap:
+  unit: whole_task
+  samples: 10000
+  seed: 152017

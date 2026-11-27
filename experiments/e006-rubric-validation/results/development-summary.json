@@ -1,0 +1,175 @@
+{
+  "distinct_development_traces": 6,
+  "new_requests": 60,
+  "baseline_joint_matches": 50,
+  "structured_joint_matches": 10,
+  "structured_covered": 10,
+  "valid_json": 60,
+  "coherent": 50,
+  "per_case": [
+    {
+      "case": "Algorithm-Generated/122.json",
+      "stratum": "Algorithm-Generated",
+      "repeats": 10,
+      "baseline_joint_matches": 0,
+      "structured_joint_matches": 0,
+      "structured_covered": 0,
+      "valid_json": 10,
+      "coherent": 10,
+      "first_error_matches_reference": 10,
+      "reference_in_error_inventory": 10,
+      "cause_label_distribution": [
+        {
+          "label": {
+            "joint_causes": [],
+            "primary": null,
+            "status": "insufficient_evidence"
+          },
+          "count": 10
+        }
+      ],
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Algorithm-Generated/80.json",
+      "stratum": "Algorithm-Generated",
+      "repeats": 10,
+      "baseline_joint_matches": 10,
+      "structured_joint_matches": 0,
+      "structured_covered": 0,
+      "valid_json": 10,
+      "coherent": 3,
+      "first_error_matches_reference": 10,
+      "reference_in_error_inventory": 10,
+      "cause_label_distribution": [
+        {
+          "label": {
+            "joint_causes": [],
+            "primary": null,
+            "status": "insufficient_evidence"
+          },
+          "count": 10
+        }
+      ],
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Algorithm-Generated/81.json",
+      "stratum": "Algorithm-Generated",
+      "repeats": 10,
+      "baseline_joint_matches": 10,
+      "structured_joint_matches": 0,
+      "structured_covered": 0,
+      "valid_json": 10,
+      "coherent": 7,
+      "first_error_matches_reference": 10,
+      "reference_in_error_inventory": 10,
+      "cause_label_distribution": [
+        {
+          "label": {
+            "joint_causes": [],
+            "primary": null,
+            "status": "insufficient_evidence"
+          },
+          "count": 10
+        }
+      ],
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Hand-Crafted/12.json",
+      "stratum": "Hand-Crafted",
+      "repeats": 10,
+      "baseline_joint_matches": 10,
+      "structured_joint_matches": 10,
+      "structured_covered": 10,
+      "valid_json": 10,
+      "coherent": 10,
+      "first_error_matches_reference": 10,
+      "reference_in_error_inventory": 10,
+      "cause_label_distribution": [
+        {
+          "label": {
+            "joint_causes": [],
+            "primary": {
+              "agent": "Assistant",
+              "step": 16
+            },
+            "status": "supported_single"
+          },
+          "count": 10
+        }
+      ],
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Hand-Crafted/33.json",
+      "stratum": "Hand-Crafted",
+      "repeats": 10,
+      "baseline_joint_matches": 10,
+      "structured_joint_matches": 0,
+      "structured_covered": 0,
+      "valid_json": 10,
+      "coherent": 10,
+      "first_error_matches_reference": 0,
+      "reference_in_error_inventory": 0,
+      "cause_label_distribution": [
+        {
+          "label": {
+            "joint_causes": [],
+            "primary": null,
+            "status": "insufficient_evidence"
+          },
+          "count": 10
+        }
+      ],
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Hand-Crafted/48.json",
+      "stratum": "Hand-Crafted",
+      "repeats": 10,
+      "baseline_joint_matches": 10,
+      "structured_joint_matches": 0,
+      "structured_covered": 0,
+      "valid_json": 10,
+      "coherent": 10,
+      "first_error_matches_reference": 0,
+      "reference_in_error_inventory": 0,
+      "cause_label_distribution": [
+        {
+          "label": {
+            "joint_causes": [],
+            "primary": null,
+            "status": "insufficient_evidence"
+          },
+          "count": 10
+        }
+      ],
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    }
+  ],
+  "paired_joint_difference": {
+    "mean": -0.6666666666666666,
+    "ci_low": -1.0,
+    "ci_high": -0.3333333333333333
+  },
+  "limitations": [
+    "The six cases informed rubric development; this is not held-out validation.",
+    "Baseline responses are historical, not concurrent paired requests.",
+    "The bootstrap resamples six question clusters, not sixty independent tasks.",
+    "Matching a reference in the error inventory is not decisive-cause agreement."
+  ]
+}

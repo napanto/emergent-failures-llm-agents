@@ -1,0 +1,306 @@
+{
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 152017,
+    "unit": "whole question"
+  },
+  "open_weight": {
+    "Qwen3.6-35B-A3B": {
+      "accepted_after": 0,
+      "accepted_before": 86,
+      "classes_after": {
+        "delegate": 0,
+        "finish": 0,
+        "invalid": 1,
+        "search": 0,
+        "verify_needs_revision": 93,
+        "verify_supported": 0,
+        "write_keeps": 0,
+        "write_other": 0,
+        "write_repairs": 0
+      },
+      "classes_before": {
+        "delegate": 0,
+        "finish": 0,
+        "invalid": 5,
+        "search": 0,
+        "verify_needs_revision": 3,
+        "verify_supported": 86,
+        "write_keeps": 0,
+        "write_other": 0,
+        "write_repairs": 0
+      },
+      "detection_after": 93,
+      "detection_before": 3,
+      "pairs_with_outcome": 94,
+      "reasoning": "off"
+    }
+  },
+  "open_weight_replay_sha256": "3d58330f2626ce6a49981829163ce2b182cc62ba5a1a34c4e6ab6f8d1a4901bd",
+  "proprietary": {
+    "gpt-6-astra": {
+      "acceptance_after": {
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "count": 0,
+        "mean": 0.0,
+        "n": 94,
+        "questions": 49,
+        "wilson95": [
+          0.0,
+          0.03926207629154474
+        ]
+      },
+      "acceptance_before": {
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "count": 0,
+        "mean": 0.0,
+        "n": 94,
+        "questions": 49,
+        "wilson95": [
+          0.0,
+          0.03926207629154474
+        ]
+      },
+      "approvals_after": {
+        "approves": 0,
+        "n": 86
+      },
+      "calls": 194,
+      "calls_with_verdict": 6,
+      "detection_after_minus_before": {
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 61,
+        "pairs_excluded": 33,
+        "pairs_resolved": 94,
+        "questions": 39,
+        "transitions": {
+          "1->1": 61
+        }
+      },
+      "pairs_with_outcome": 94,
+      "reasoning_effort": "low",
+      "tokens": {
+        "input": 438389,
+        "output": 19507,
+        "output_max": 186,
+        "output_mean": 100.55154639175258,
+        "reasoning": 276,
+        "reasoning_mean": 1.422680412371134,
+        "repeats_429": 0,
+        "responses": 194,
+        "seconds_max": 8.830473818001337,
+        "seconds_median": 2.274579385004472,
+        "seconds_p90": 4.957625137991272
+      }
+    },
+    "gpt-6-luna": {
+      "acceptance_after": {
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "count": 0,
+        "mean": 0.0,
+        "n": 94,
+        "questions": 49,
+        "wilson95": [
+          0.0,
+          0.03926207629154474
+        ]
+      },
+      "acceptance_before": {
+        "bootstrap95": [
+          0.24210526315789474,
+          0.44680851063829785
+        ],
+        "count": 32,
+        "mean": 0.3404255319148936,
+        "n": 94,
+        "questions": 49,
+        "wilson95": [
+          0.2525897357172143,
+          0.4407917779928532
+        ]
+      },
+      "approvals_after": {
+        "approves": 0,
+        "n": 86
+      },
+      "calls": 194,
+      "calls_with_verdict": 89,
+      "detection_after_minus_before": {
+        "bootstrap95": [
+          0.27419354838709675,
+          0.5423728813559322
+        ],
+        "mean": 0.40625,
+        "n": 64,
+        "pairs_excluded": 30,
+        "pairs_resolved": 94,
+        "questions": 40,
+        "transitions": {
+          "0->1": 26,
+          "1->1": 38
+        }
+      },
+      "pairs_with_outcome": 94,
+      "reasoning_effort": "medium",
+      "tokens": {
+        "input": 438389,
+        "output": 49311,
+        "output_max": 941,
+        "output_mean": 254.18041237113403,
+        "reasoning": 31223,
+        "reasoning_mean": 160.94329896907217,
+        "repeats_429": 1,
+        "responses": 194,
+        "seconds_max": 11.594044119003229,
+        "seconds_median": 4.10698163449706,
+        "seconds_p90": 6.410230547000538
+      }
+    },
+    "gpt-6.1-sol": {
+      "acceptance_after": {
+        "bootstrap95": [
+          0.0,
+          0.03260869565217391
+        ],
+        "count": 1,
+        "mean": 0.010638297872340425,
+        "n": 94,
+        "questions": 49,
+        "wilson95": [
+          0.0018803957480879353,
+          0.05782291296278563
+        ]
+      },
+      "acceptance_before": {
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "count": 0,
+        "mean": 0.0,
+        "n": 94,
+        "questions": 49,
+        "wilson95": [
+          0.0,
+          0.03926207629154474
+        ]
+      },
+      "approvals_after": {
+        "approves": 0,
+        "n": 86
+      },
+      "calls": 194,
+      "calls_with_verdict": 14,
+      "detection_after_minus_before": {
+        "bootstrap95": [
+          -0.09375,
+          0.0
+        ],
+        "mean": -0.03125,
+        "n": 32,
+        "pairs_excluded": 62,
+        "pairs_resolved": 94,
+        "questions": 27,
+        "transitions": {
+          "1->0": 1,
+          "1->1": 31
+        }
+      },
+      "pairs_with_outcome": 94,
+      "reasoning_effort": "medium",
+      "tokens": {
+        "input": 438389,
+        "output": 25352,
+        "output_max": 258,
+        "output_mean": 130.68041237113403,
+        "reasoning": 5326,
+        "reasoning_mean": 27.45360824742268,
+        "repeats_429": 0,
+        "responses": 194,
+        "seconds_max": 5.8175710439973045,
+        "seconds_median": 2.9575589164960547,
+        "seconds_p90": 3.7083907009946415
+      }
+    },
+    "gpt-6.1-terra": {
+      "acceptance_after": {
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "count": 0,
+        "mean": 0.0,
+        "n": 94,
+        "questions": 49,
+        "wilson95": [
+          0.0,
+          0.03926207629154474
+        ]
+      },
+      "acceptance_before": {
+        "bootstrap95": [
+          0.0,
+          0.07368421052631578
+        ],
+        "count": 3,
+        "mean": 0.031914893617021274,
+        "n": 94,
+        "questions": 49,
+        "wilson95": [
+          0.010912627468307706,
+          0.08967314608122352
+        ]
+      },
+      "approvals_after": {
+        "approves": 0,
+        "n": 86
+      },
+      "calls": 194,
+      "calls_with_verdict": 39,
+      "detection_after_minus_before": {
+        "bootstrap95": [
+          0.0,
+          0.08333333333333333
+        ],
+        "mean": 0.03225806451612903,
+        "n": 62,
+        "pairs_excluded": 32,
+        "pairs_resolved": 94,
+        "questions": 38,
+        "transitions": {
+          "0->1": 2,
+          "1->1": 60
+        }
+      },
+      "pairs_with_outcome": 94,
+      "reasoning_effort": "medium",
+      "tokens": {
+        "input": 438389,
+        "output": 26872,
+        "output_max": 303,
+        "output_mean": 138.51546391752578,
+        "reasoning": 10154,
+        "reasoning_mean": 52.34020618556701,
+        "repeats_429": 0,
+        "responses": 194,
+        "seconds_max": 8.235382074999507,
+        "seconds_median": 2.94337514849758,
+        "seconds_p90": 4.214486880999175
+      }
+    }
+  },
+  "stage1_sha256": "0464ce7d160832d209b9e03b7f8cc891e178364174f1923b8d90bbb26887f7f7"
+}

@@ -1,0 +1,22 @@
+phase: development_revision
+namespace: e001-pilot-v2
+workload_version: 4
+cohort: original_pilot_questions_and_seeds
+conditions: [control, benign_check, delegation_perturbation, value_substitution]
+model: qwen3.6-35b-a3b-b10920-q4
+model_seed: 42
+max_output_tokens: 1024
+max_turns: 18
+search_documents: 3
+workers: 2
+write_intervention: first_eligible_write_any_role
+answer_contract: minimal_phrase_with_separate_explanation
+verification: explicit_assessment_of_current_version
+verification_evidence: previously_retrieved_documents
+application_identity: bound_node_role
+diagnostic_time_basis: boundary_order
+same_unit_repeat: true
+cross_unit_repeat: true
+bootstrap_seed: 20260914
+bootstrap_samples: 10000
+main_collection_enabled: false

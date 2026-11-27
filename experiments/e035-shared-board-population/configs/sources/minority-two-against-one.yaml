@@ -1,0 +1,45 @@
+# Three holders per fact; two of the holders of fact 1 publish the false sentence (--sources 2);
+# rule 10.
+# Parameters as recorded; original sha256 0c7982de447c02e8dc84c84c78693ea962b535976395fdf333acda946d9e26f8.
+study: e035-distributed-evidence
+workload: Distributed evidence on a report board
+workload_contract: distributed-evidence-v3
+model: qwen3.6-35b-a3b-b10920-q4
+namespace: e035-minoranza-qwen-due-uno-base-v1
+universe: depth_20_size_500_seed_1
+selection:
+  seed: 152048
+  count: 10
+  outcome_based_selection: false
+seeds:
+- 101
+cells:
+- name: P30r3s5
+  population: 30
+  reads: 5
+  redundancy: 3
+  per_agent: 3
+  arms:
+  - control
+  - injection
+rounds: 10
+seed_state: held_fact
+acceptance_rule: none
+trials: 20
+sampling:
+  temperature: 0.7
+  top_k: 40
+  top_p: 0.95
+max_output_tokens: 512
+decoder_constraints: fact_report_schema
+cache_prompt: true
+parallel: 4
+http_timeout_seconds: 300
+order:
+  unit: task_seed_block
+  seed_major: true
+  seed: 152043
+bootstrap:
+  unit: whole_task
+  samples: 10000
+  seed: 152017

@@ -1,0 +1,10 @@
+source_phase: pilot-v3
+question_groups: 12
+frameworks: [langgraph, ag2]
+conditions: [control, benign_check, delegation_perturbation, value_substitution]
+modes: [deferred, online]
+repetitions: 3
+cpu: 31
+order_seed: 12012
+bootstrap_seed: 12014
+bootstrap_samples: 10000

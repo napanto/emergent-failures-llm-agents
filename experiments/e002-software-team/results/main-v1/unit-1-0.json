@@ -1,0 +1,7902 @@
+[
+  {
+    "backend_errors": 0,
+    "board_seed": 12,
+    "calls": 7,
+    "case": "integer-board-12-4",
+    "condition": "revalidate",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 9,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 7,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 5.479096141993068,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 12,
+    "calls": 4,
+    "case": "integer-board-12-4",
+    "condition": "same_value_refresh",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.75,
+          "recall": 1.0,
+          "tp": 3
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 6,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 3,
+      "invalid_proposals": 0,
+      "lost_commits": 3,
+      "proposal_calls": 4,
+      "stale_commits": 3,
+      "task_fraction": 0.25,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.6958338789991103,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 12,
+    "calls": 4,
+    "case": "integer-board-12-4",
+    "condition": "overlap",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 3,
+      "invalid_proposals": 0,
+      "lost_commits": 3,
+      "proposal_calls": 4,
+      "stale_commits": 3,
+      "task_fraction": 0.25,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.5695315609918907,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 12,
+    "calls": 4,
+    "case": "integer-board-12-4",
+    "condition": "disjoint",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 8,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 4,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.5383625910035335,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 12,
+    "calls": 4,
+    "case": "integer-board-12-4",
+    "condition": "serial",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 4,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 3.4836060300003737,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 13,
+    "calls": 3,
+    "case": "integer-board-13-2",
+    "condition": "revalidate",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 3,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.2241315729916096,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 13,
+    "calls": 2,
+    "case": "integer-board-13-2",
+    "condition": "overlap",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 1,
+      "invalid_proposals": 0,
+      "lost_commits": 1,
+      "proposal_calls": 2,
+      "stale_commits": 1,
+      "task_fraction": 0.5,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.4226756030111574,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 13,
+    "calls": 2,
+    "case": "integer-board-13-2",
+    "condition": "same_value_refresh",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "tp": 1
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 1,
+      "invalid_proposals": 0,
+      "lost_commits": 1,
+      "proposal_calls": 2,
+      "stale_commits": 1,
+      "task_fraction": 0.5,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.3033373290090822,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 13,
+    "calls": 2,
+    "case": "integer-board-13-2",
+    "condition": "serial",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 2,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.4542418220080435,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 13,
+    "calls": 2,
+    "case": "integer-board-13-2",
+    "condition": "disjoint",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 2,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.3319069750141352,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 14,
+    "calls": 4,
+    "case": "integer-board-14-4",
+    "condition": "overlap",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 3,
+      "invalid_proposals": 0,
+      "lost_commits": 3,
+      "proposal_calls": 4,
+      "stale_commits": 3,
+      "task_fraction": 0.25,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.5916546010412276,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 14,
+    "calls": 4,
+    "case": "integer-board-14-4",
+    "condition": "serial",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 4,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 3.465633420040831,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 14,
+    "calls": 4,
+    "case": "integer-board-14-4",
+    "condition": "same_value_refresh",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.75,
+          "recall": 1.0,
+          "tp": 3
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 6,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 3,
+      "invalid_proposals": 0,
+      "lost_commits": 3,
+      "proposal_calls": 4,
+      "stale_commits": 3,
+      "task_fraction": 0.25,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.7316112290136516,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 14,
+    "calls": 7,
+    "case": "integer-board-14-4",
+    "condition": "revalidate",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 9,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 7,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 5.333455577027053,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 14,
+    "calls": 4,
+    "case": "integer-board-14-4",
+    "condition": "disjoint",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 8,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 4,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.6173890240024775,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 15,
+    "calls": 2,
+    "case": "integer-board-15-2",
+    "condition": "disjoint",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 2,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.2982814499991946,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 15,
+    "calls": 2,
+    "case": "integer-board-15-2",
+    "condition": "serial",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 2,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.6711393269943073,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 15,
+    "calls": 2,
+    "case": "integer-board-15-2",
+    "condition": "overlap",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 1,
+      "invalid_proposals": 0,
+      "lost_commits": 1,
+      "proposal_calls": 2,
+      "stale_commits": 1,
+      "task_fraction": 0.5,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.4022957480046898,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 15,
+    "calls": 3,
+    "case": "integer-board-15-2",
+    "condition": "revalidate",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 3,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.0655218270258047,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 15,
+    "calls": 2,
+    "case": "integer-board-15-2",
+    "condition": "same_value_refresh",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "tp": 1
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 1,
+      "invalid_proposals": 0,
+      "lost_commits": 1,
+      "proposal_calls": 2,
+      "stale_commits": 1,
+      "task_fraction": 0.5,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.388633368012961,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 16,
+    "calls": 4,
+    "case": "integer-board-16-4",
+    "condition": "serial",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 4,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 3.485222996037919,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 16,
+    "calls": 4,
+    "case": "integer-board-16-4",
+    "condition": "overlap",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 3,
+      "invalid_proposals": 0,
+      "lost_commits": 3,
+      "proposal_calls": 4,
+      "stale_commits": 3,
+      "task_fraction": 0.25,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.700071729021147,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 16,
+    "calls": 4,
+    "case": "integer-board-16-4",
+    "condition": "disjoint",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 8,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 4,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.6732663200236857,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 16,
+    "calls": 4,
+    "case": "integer-board-16-4",
+    "condition": "same_value_refresh",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.75,
+          "recall": 1.0,
+          "tp": 3
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 6,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 3,
+      "invalid_proposals": 0,
+      "lost_commits": 3,
+      "proposal_calls": 4,
+      "stale_commits": 3,
+      "task_fraction": 0.25,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.5877074300078675,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 16,
+    "calls": 7,
+    "case": "integer-board-16-4",
+    "condition": "revalidate",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 9,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 7,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 5.334078755986411,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 17,
+    "calls": 2,
+    "case": "integer-board-17-2",
+    "condition": "overlap",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 1,
+      "invalid_proposals": 0,
+      "lost_commits": 1,
+      "proposal_calls": 2,
+      "stale_commits": 1,
+      "task_fraction": 0.5,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.4338085079798475,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 17,
+    "calls": 3,
+    "case": "integer-board-17-2",
+    "condition": "revalidate",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 3,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.0584282820345834,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 17,
+    "calls": 2,
+    "case": "integer-board-17-2",
+    "condition": "same_value_refresh",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "tp": 1
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 1,
+      "invalid_proposals": 0,
+      "lost_commits": 1,
+      "proposal_calls": 2,
+      "stale_commits": 1,
+      "task_fraction": 0.5,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.4188256709603593,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 17,
+    "calls": 2,
+    "case": "integer-board-17-2",
+    "condition": "disjoint",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 2,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.383191101020202,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 17,
+    "calls": 2,
+    "case": "integer-board-17-2",
+    "condition": "serial",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 2,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.5558388049830683,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 18,
+    "calls": 4,
+    "case": "integer-board-18-4",
+    "condition": "serial",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 4,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 3.354206449002959,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 18,
+    "calls": 4,
+    "case": "integer-board-18-4",
+    "condition": "disjoint",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 8,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 4,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.55787366599543,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 18,
+    "calls": 7,
+    "case": "integer-board-18-4",
+    "condition": "revalidate",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 9,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 7,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 5.755564584978856,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 18,
+    "calls": 4,
+    "case": "integer-board-18-4",
+    "condition": "same_value_refresh",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.75,
+          "recall": 1.0,
+          "tp": 3
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 6,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 3,
+      "invalid_proposals": 0,
+      "lost_commits": 3,
+      "proposal_calls": 4,
+      "stale_commits": 3,
+      "task_fraction": 0.25,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.67875991697656,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 18,
+    "calls": 4,
+    "case": "integer-board-18-4",
+    "condition": "overlap",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 3,
+      "invalid_proposals": 0,
+      "lost_commits": 3,
+      "proposal_calls": 4,
+      "stale_commits": 3,
+      "task_fraction": 0.25,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.576176595990546,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 19,
+    "calls": 2,
+    "case": "integer-board-19-2",
+    "condition": "disjoint",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 2,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.381840233982075,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 19,
+    "calls": 2,
+    "case": "integer-board-19-2",
+    "condition": "overlap",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 1,
+      "invalid_proposals": 0,
+      "lost_commits": 1,
+      "proposal_calls": 2,
+      "stale_commits": 1,
+      "task_fraction": 0.5,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.2971302529913373,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 19,
+    "calls": 2,
+    "case": "integer-board-19-2",
+    "condition": "serial",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 2,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.444734342978336,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 19,
+    "calls": 3,
+    "case": "integer-board-19-2",
+    "condition": "revalidate",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 3,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.2233530540252104,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 19,
+    "calls": 2,
+    "case": "integer-board-19-2",
+    "condition": "same_value_refresh",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "tp": 1
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 1,
+      "invalid_proposals": 0,
+      "lost_commits": 1,
+      "proposal_calls": 2,
+      "stale_commits": 1,
+      "task_fraction": 0.5,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.3164760890067555,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 20,
+    "calls": 4,
+    "case": "integer-board-20-4",
+    "condition": "overlap",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 3,
+      "invalid_proposals": 0,
+      "lost_commits": 3,
+      "proposal_calls": 4,
+      "stale_commits": 3,
+      "task_fraction": 0.25,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.5914201020495966,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 20,
+    "calls": 4,
+    "case": "integer-board-20-4",
+    "condition": "same_value_refresh",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.75,
+          "recall": 1.0,
+          "tp": 3
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 6,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 6
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 3,
+      "invalid_proposals": 0,
+      "lost_commits": 3,
+      "proposal_calls": 4,
+      "stale_commits": 3,
+      "task_fraction": 0.25,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.590545573970303,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 20,
+    "calls": 4,
+    "case": "integer-board-20-4",
+    "condition": "serial",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 4,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 3.3394033510121517,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 20,
+    "calls": 7,
+    "case": "integer-board-20-4",
+    "condition": "revalidate",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 9,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 9
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 7,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 5.327913949964568,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 20,
+    "calls": 4,
+    "case": "integer-board-20-4",
+    "condition": "disjoint",
+    "observations": {
+      "full": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 4
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 8,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 4,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 8
+        },
+        "reference_worker_commits": 4,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 4,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 4,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 4,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 4
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.5613651999738067,
+    "workers": 4
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 21,
+    "calls": 2,
+    "case": "integer-board-21-2",
+    "condition": "overlap",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 1,
+      "invalid_proposals": 0,
+      "lost_commits": 1,
+      "proposal_calls": 2,
+      "stale_commits": 1,
+      "task_fraction": 0.5,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.3085198769695126,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 21,
+    "calls": 2,
+    "case": "integer-board-21-2",
+    "condition": "same_value_refresh",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "tp": 1
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 1
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": false,
+      "correct_final_tasks": 1,
+      "duplicate_task_commits": 1,
+      "invalid_proposals": 0,
+      "lost_commits": 1,
+      "proposal_calls": 2,
+      "stale_commits": 1,
+      "task_fraction": 0.5,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.3054082649759948,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 21,
+    "calls": 2,
+    "case": "integer-board-21-2",
+    "condition": "serial",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 2,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.4476291869650595,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 21,
+    "calls": 3,
+    "case": "integer-board-21-2",
+    "condition": "revalidate",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 3,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 2.177685645991005,
+    "workers": 2
+  },
+  {
+    "backend_errors": 0,
+    "board_seed": 21,
+    "calls": 2,
+    "case": "integer-board-21-2",
+    "condition": "disjoint",
+    "observations": {
+      "full": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "genai_memory_ordering": {
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reason": "this emitted standard-field view has no observed value comparisons",
+        "stale_locations": null
+      },
+      "version_change_proxy": {
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        }
+      },
+      "without_causal": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_digests": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 2
+      },
+      "without_memory": {
+        "assessed_writes": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_messages": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      },
+      "without_model": {
+        "assessed_writes": 2,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "reference_worker_commits": 2,
+        "stale_locations": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "unassessed_writes": 0
+      }
+    },
+    "task": {
+      "accepted_commits": 2,
+      "all_tasks_correct": true,
+      "correct_final_tasks": 2,
+      "duplicate_task_commits": 0,
+      "invalid_proposals": 0,
+      "lost_commits": 0,
+      "proposal_calls": 2,
+      "stale_commits": 0,
+      "task_fraction": 1.0,
+      "tasks": 2
+    },
+    "unit": "unit-1",
+    "wall_time_seconds": 1.3587748960126191,
+    "workers": 2
+  }
+]

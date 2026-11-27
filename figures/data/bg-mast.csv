@@ -1,0 +1,15 @@
+category,category_share_percent,failure_mode,share_percent
+System design issues,44.2,Disobey task specification,11.8
+System design issues,44.2,Disobey role specification,1.5
+System design issues,44.2,Step repetition,15.7
+System design issues,44.2,Loss of conversation history,2.8
+System design issues,44.2,Unaware of termination conditions,12.4
+Inter-agent misalignment,32.3,Conversation reset,2.2
+Inter-agent misalignment,32.3,Fail to ask for clarification,6.8
+Inter-agent misalignment,32.3,Task derailment,7.4
+Inter-agent misalignment,32.3,Information withholding,0.85
+Inter-agent misalignment,32.3,Ignored other agent's input,1.9
+Inter-agent misalignment,32.3,Reasoning-action mismatch,13.2
+Task verification,23.5,Premature termination,6.2
+Task verification,23.5,No or incomplete verification,8.2
+Task verification,23.5,Incorrect verification,9.1

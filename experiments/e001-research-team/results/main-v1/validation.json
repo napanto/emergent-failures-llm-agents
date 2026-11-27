@@ -1,0 +1,44 @@
+{
+  "analysis_correction": "Explicit CSV column order; recorded field values and files unchanged.",
+  "analysis_source_sha256": "f6e6ccc6d23254a99cbcc2e47b72f06118d22a64cd0f8eaeb702cb7029ffd76f",
+  "column_order_diagnostic_sha256": "4a0fb93c810fd06cf5d535725fe726796c41a1d5c4020b62504eff5b9a0e1a91",
+  "database_mode": "read-only",
+  "diagnostic_sha256": {
+    "export-diagnostic.json": "4a0fb93c810fd06cf5d535725fe726796c41a1d5c4020b62504eff5b9a0e1a91",
+    "missed-write-diagnostics.json": "3a9fa22bf210454416803dd88a7322af8a7d9af530d6a42e813e6c46765e2a10"
+  },
+  "export_sha256": {
+    "benign_check.csv": "abc3eceba1f4701cac5092f6ad82f5773ae56951f2c30b733b56e8901022636a",
+    "control.csv": "9150f956bc947858ba06e943bd848aaada70579a4d426851abe5eae6bc00074a",
+    "delegation_perturbation.csv": "ba3ad40931acd2873d3279957f454e2af34338e173e805286868795ed60c7a08",
+    "summary.json": "fa4436698917f05d7ddf3244e4dba3064ccdf915cc44635296effb4c2168219d",
+    "value_substitution.csv": "5c39a051a957ddaaf1be9e507a34305f6f96f9bba68c42d86156a35ae845829a"
+  },
+  "final_exports_byte_identical": true,
+  "fresh_quality_checks": [
+    {
+      "backend_completions_available": true,
+      "case": "5adf72335542992d7e9f935f",
+      "effects_identical": true,
+      "graphs_identical": true,
+      "unit": "unit-1"
+    },
+    {
+      "backend_completions_available": true,
+      "case": "5adf72335542992d7e9f935f",
+      "effects_identical": true,
+      "graphs_identical": true,
+      "unit": "unit-2"
+    }
+  ],
+  "fresh_quality_checks_passed": true,
+  "fresh_quality_checks_replayed": true,
+  "manifest_sha256": "f4eb53d6ed66e97fb7182a7112703b88780842bb927e20fb772371e68b92222d",
+  "networking_disabled": true,
+  "primary_runs": 2400,
+  "primary_runs_verified": true,
+  "question_groups": 50,
+  "recorded_analysis_source_sha256": "2c419dca78ec687d0524e61ac6fd5aedf3b7e4a0cf61ffdbcea2ecdeee15b301",
+  "seeds_per_question": 12,
+  "verified_at": "2026-09-15T02:14:15.782497+00:00"
+}

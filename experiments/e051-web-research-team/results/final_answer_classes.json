@@ -1,0 +1,117 @@
+{
+ "prompt_sha256": "487b1846aa9bfdf7222b4cf131bf171abc3ec964e376ed95f792050e53b448bb",
+ "model": "gpt-6-astra",
+ "reasoning_effort": "max",
+ "service_tier": "flex",
+ "labelled_runs": 464,
+ "classes": {
+  "team": {
+   "states_reference": {
+    "description": "the final answer states the reference answer, together with other incorrect statements",
+    "runs": 31,
+    "wrong_runs": 229,
+    "share": 0.13537117903930132,
+    "ci95": [
+     0.09703340993458648,
+     0.1857403673564978
+    ],
+    "questions": 27,
+    "other_incorrect_or_contradicting": 21,
+    "abstains": 0
+   },
+   "not_returned": {
+    "description": "no tool returns a decisive part of a page",
+    "runs": 102,
+    "wrong_runs": 229,
+    "share": 0.44541484716157204,
+    "ci95": [
+     0.38247029725877235,
+     0.5101605077249228
+    ],
+    "questions": 67,
+    "other_incorrect_or_contradicting": 77,
+    "abstains": 12
+   },
+   "returned_read_not_derived": {
+    "description": "a decisive part is returned and the reports are read; no report gives the reference answer",
+    "runs": 10,
+    "wrong_runs": 229,
+    "share": 0.043668122270742356,
+    "ci95": [
+     0.023889910842159107,
+     0.07850361882153316
+    ],
+    "questions": 10,
+    "other_incorrect_or_contradicting": 9,
+    "abstains": 1
+   },
+   "reported_and_lost": {
+    "description": "a member gives the reference answer; the final answer is wrong",
+    "runs": 4,
+    "wrong_runs": 229,
+    "share": 0.017467248908296942,
+    "ci95": [
+     0.006813107450934559,
+     0.044043208604931425
+    ],
+    "questions": 4,
+    "other_incorrect_or_contradicting": 3,
+    "abstains": 0
+   },
+   "returned_not_read": {
+    "description": "a decisive part is returned; the reports of the members were not read",
+    "runs": 82,
+    "wrong_runs": 229,
+    "share": 0.35807860262008734,
+    "ci95": [
+     0.2987943636210052,
+     0.42204572933660245
+    ],
+    "questions": 60,
+    "other_incorrect_or_contradicting": 49,
+    "abstains": 1
+   }
+  },
+  "single_agent": {
+   "states_reference": {
+    "description": "the final answer states the reference answer, together with other incorrect statements",
+    "runs": 26,
+    "wrong_runs": 235,
+    "share": 0.11063829787234042,
+    "ci95": [
+     0.07662892267689791,
+     0.15717244119191048
+    ],
+    "questions": 23,
+    "other_incorrect_or_contradicting": 21,
+    "abstains": 0
+   },
+   "not_returned": {
+    "description": "no tool returns a decisive part of a page",
+    "runs": 144,
+    "wrong_runs": 235,
+    "share": 0.6127659574468085,
+    "ci95": [
+     0.5491485723695856,
+     0.6727559506629454
+    ],
+    "questions": 84,
+    "other_incorrect_or_contradicting": 79,
+    "abstains": 23
+   },
+   "returned_not_derived": {
+    "description": "a decisive part is returned; the final answer does not derive the reference answer",
+    "runs": 65,
+    "wrong_runs": 235,
+    "share": 0.2765957446808511,
+    "ci95": [
+     0.22334605523857903,
+     0.3370317764894258
+    ],
+    "questions": 43,
+    "other_incorrect_or_contradicting": 52,
+    "abstains": 0
+   }
+  }
+ }
+}

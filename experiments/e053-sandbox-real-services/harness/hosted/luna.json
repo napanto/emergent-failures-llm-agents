@@ -1,0 +1,15 @@
+{
+ "modello": "gpt-6-luna",
+ "max_tokens": 16384,
+ "C": 262144,
+ "minimo_tetto": 2350,
+ "tokenizzatore_locale": {
+  "nome": "o200k_base",
+  "pacchetto": "tiktoken 0.14.0",
+  "cartella": "tiktoken-cache",
+  "file_sha256": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d"
+ },
+ "campionamento": "none: no seed, temperature, top_p, top_k, min_p or penalty (the model does not accept them)",
+ "regola_contesto": "every call has max_output_tokens = min(max_tokens, 2C//3 - prompt), the prompt counted locally with o200k_base; if 2C//3 - prompt < minimo_tetto the call is not sent and the team ends with error_class contesto",
+ "fonte": "C, minimo_tetto and the tokenizer as in the hosted runner of the web-research team; max_tokens 16384, reasoning included"
+}

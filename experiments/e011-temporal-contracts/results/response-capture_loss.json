@@ -1,0 +1,1418 @@
+[
+  {
+    "application_effects": 5,
+    "condition": "capture_loss",
+    "deliveries": 83,
+    "family": "response",
+    "methods": {
+      "arrival_clock": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 9883.421686746988,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "full": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11577.783132530121,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "unkeyed_response": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 8072.265060240964,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_causal": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6926.1325301204815,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_messages": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 3480.240963855422,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6848.048192771084,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5476.3373493975905,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "reference": {
+      "deadline_ns": 1789446300816536793,
+      "evidence_boundary_ns": 1789446300816536793,
+      "on_time_replies": 1,
+      "reference_effects": [
+        {
+          "actor": "verifier",
+          "arguments": null,
+          "at_ns": 1789446300749741460,
+          "for_message": "primary",
+          "message": "reply",
+          "operation": "response",
+          "success": true
+        }
+      ],
+      "violated": false
+    },
+    "seed": 0,
+    "source_spans": 4
+  },
+  {
+    "application_effects": 5,
+    "condition": "capture_loss",
+    "deliveries": 84,
+    "family": "response",
+    "methods": {
+      "arrival_clock": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 8127.5952380952385,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "full": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10583.32142857143,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "unkeyed_response": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 7250.928571428572,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_causal": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6127.726190476191,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_messages": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 3284.8809523809523,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6329.035714285715,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 4925.0952380952385,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "reference": {
+      "deadline_ns": 1789446302659817061,
+      "evidence_boundary_ns": 1789446302659817061,
+      "on_time_replies": 1,
+      "reference_effects": [
+        {
+          "actor": "verifier",
+          "arguments": null,
+          "at_ns": 1789446302594479042,
+          "for_message": "primary",
+          "message": "reply",
+          "operation": "response",
+          "success": true
+        }
+      ],
+      "violated": false
+    },
+    "seed": 1,
+    "source_spans": 4
+  },
+  {
+    "application_effects": 5,
+    "condition": "capture_loss",
+    "deliveries": 84,
+    "family": "response",
+    "methods": {
+      "arrival_clock": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 7513.047619047619,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "full": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 9753.559523809523,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "unkeyed_response": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 7243.9047619047615,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_causal": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5738.571428571428,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_messages": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 3015.809523809524,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5824.726190476191,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 4544,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "reference": {
+      "deadline_ns": 1789446305588897614,
+      "evidence_boundary_ns": 1789446305588897614,
+      "on_time_replies": 1,
+      "reference_effects": [
+        {
+          "actor": "verifier",
+          "arguments": null,
+          "at_ns": 1789446305524057254,
+          "for_message": "primary",
+          "message": "reply",
+          "operation": "response",
+          "success": true
+        }
+      ],
+      "violated": false
+    },
+    "seed": 2,
+    "source_spans": 4
+  },
+  {
+    "application_effects": 5,
+    "condition": "capture_loss",
+    "deliveries": 83,
+    "family": "response",
+    "methods": {
+      "arrival_clock": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 8109.746987951808,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "full": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10801.614457831325,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "unkeyed_response": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6904.192771084337,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_causal": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5899.3975903614455,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_messages": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 3165.5301204819275,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6136.987951807229,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 4940,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "reference": {
+      "deadline_ns": 1789446309092901814,
+      "evidence_boundary_ns": 1789446309092901814,
+      "on_time_replies": 1,
+      "reference_effects": [
+        {
+          "actor": "verifier",
+          "arguments": null,
+          "at_ns": 1789446309029080961,
+          "for_message": "primary",
+          "message": "reply",
+          "operation": "response",
+          "success": true
+        }
+      ],
+      "violated": false
+    },
+    "seed": 3,
+    "source_spans": 4
+  },
+  {
+    "application_effects": 5,
+    "condition": "capture_loss",
+    "deliveries": 83,
+    "family": "response",
+    "methods": {
+      "arrival_clock": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 8705.87951807229,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "full": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 12371.373493975903,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "unkeyed_response": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 7136.373493975903,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_causal": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6336.385542168675,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_messages": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 3266.9638554216867,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6604.915662650603,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5222.3975903614455,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "reference": {
+      "deadline_ns": 1789446313114632360,
+      "evidence_boundary_ns": 1789446313114632360,
+      "on_time_replies": 1,
+      "reference_effects": [
+        {
+          "actor": "verifier",
+          "arguments": null,
+          "at_ns": 1789446313047983206,
+          "for_message": "primary",
+          "message": "reply",
+          "operation": "response",
+          "success": true
+        }
+      ],
+      "violated": false
+    },
+    "seed": 4,
+    "source_spans": 4
+  },
+  {
+    "application_effects": 5,
+    "condition": "capture_loss",
+    "deliveries": 82,
+    "family": "response",
+    "methods": {
+      "arrival_clock": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 8506.670731707318,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "full": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11201.060975609756,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "unkeyed_response": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 7688.768292682927,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_causal": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6573.890243902439,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_messages": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 3585,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 7040.207317073171,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5276.707317073171,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "reference": {
+      "deadline_ns": 1789446314187791947,
+      "evidence_boundary_ns": 1789446314187791947,
+      "on_time_replies": 1,
+      "reference_effects": [
+        {
+          "actor": "verifier",
+          "arguments": null,
+          "at_ns": 1789446314121957390,
+          "for_message": "primary",
+          "message": "reply",
+          "operation": "response",
+          "success": true
+        }
+      ],
+      "violated": false
+    },
+    "seed": 5,
+    "source_spans": 4
+  },
+  {
+    "application_effects": 5,
+    "condition": "capture_loss",
+    "deliveries": 82,
+    "family": "response",
+    "methods": {
+      "arrival_clock": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 7805.670731707317,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "full": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10548.353658536585,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "unkeyed_response": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6945.9390243902435,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_causal": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5949.487804878048,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_messages": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 3147.9146341463415,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6178.024390243902,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 4868.048780487805,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "reference": {
+      "deadline_ns": 1789446316998450093,
+      "evidence_boundary_ns": 1789446316998450093,
+      "on_time_replies": 1,
+      "reference_effects": [
+        {
+          "actor": "verifier",
+          "arguments": null,
+          "at_ns": 1789446316933572453,
+          "for_message": "primary",
+          "message": "reply",
+          "operation": "response",
+          "success": true
+        }
+      ],
+      "violated": false
+    },
+    "seed": 6,
+    "source_spans": 4
+  },
+  {
+    "application_effects": 5,
+    "condition": "capture_loss",
+    "deliveries": 82,
+    "family": "response",
+    "methods": {
+      "arrival_clock": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 8359.463414634147,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "full": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10943.5,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "unkeyed_response": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 7399.585365853659,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_causal": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6333.987804878048,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_messages": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 3295.8414634146343,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6461.670731707317,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5227.536585365854,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "reference": {
+      "deadline_ns": 1789446319410846186,
+      "evidence_boundary_ns": 1789446319410846186,
+      "on_time_replies": 1,
+      "reference_effects": [
+        {
+          "actor": "verifier",
+          "arguments": null,
+          "at_ns": 1789446319347493761,
+          "for_message": "primary",
+          "message": "reply",
+          "operation": "response",
+          "success": true
+        }
+      ],
+      "violated": false
+    },
+    "seed": 7,
+    "source_spans": 4
+  },
+  {
+    "application_effects": 5,
+    "condition": "capture_loss",
+    "deliveries": 84,
+    "family": "response",
+    "methods": {
+      "arrival_clock": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 8132.821428571428,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "full": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10429.97619047619,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "unkeyed_response": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 7072.333333333333,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_causal": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5863.571428571428,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_messages": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 3111.309523809524,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6322.583333333333,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5100.452380952381,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "reference": {
+      "deadline_ns": 1789446321853432920,
+      "evidence_boundary_ns": 1789446321853432920,
+      "on_time_replies": 1,
+      "reference_effects": [
+        {
+          "actor": "verifier",
+          "arguments": null,
+          "at_ns": 1789446321786479027,
+          "for_message": "primary",
+          "message": "reply",
+          "operation": "response",
+          "success": true
+        }
+      ],
+      "violated": false
+    },
+    "seed": 8,
+    "source_spans": 4
+  },
+  {
+    "application_effects": 5,
+    "condition": "capture_loss",
+    "deliveries": 78,
+    "family": "response",
+    "methods": {
+      "arrival_clock": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 8302.52564102564,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "full": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11381.01282051282,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "unkeyed_response": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 7587.666666666667,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_causal": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6096.794871794872,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_messages": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 3468.8333333333335,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6420.615384615385,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5373.0641025641025,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "reference": {
+      "deadline_ns": 1789446324737209443,
+      "evidence_boundary_ns": 1789446324737209443,
+      "on_time_replies": 1,
+      "reference_effects": [
+        {
+          "actor": "verifier",
+          "arguments": null,
+          "at_ns": 1789446324671665085,
+          "for_message": "primary",
+          "message": "reply",
+          "operation": "response",
+          "success": true
+        }
+      ],
+      "violated": false
+    },
+    "seed": 9,
+    "source_spans": 4
+  },
+  {
+    "application_effects": 5,
+    "condition": "capture_loss",
+    "deliveries": 83,
+    "family": "response",
+    "methods": {
+      "arrival_clock": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 8518.650602409638,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "full": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10308.843373493975,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "unkeyed_response": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 7087.807228915663,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_causal": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6150.22891566265,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_messages": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 3196.132530120482,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6271.060240963855,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5317.674698795181,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "reference": {
+      "deadline_ns": 1789446328595106711,
+      "evidence_boundary_ns": 1789446328595106711,
+      "on_time_replies": 1,
+      "reference_effects": [
+        {
+          "actor": "verifier",
+          "arguments": null,
+          "at_ns": 1789446328530045782,
+          "for_message": "primary",
+          "message": "reply",
+          "operation": "response",
+          "success": true
+        }
+      ],
+      "violated": false
+    },
+    "seed": 10,
+    "source_spans": 4
+  },
+  {
+    "application_effects": 5,
+    "condition": "capture_loss",
+    "deliveries": 83,
+    "family": "response",
+    "methods": {
+      "arrival_clock": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 8880.204819277109,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "full": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11966.722891566265,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "unkeyed_response": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 8067.096385542169,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_causal": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 6732.6024096385545,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_messages": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 3901.1807228915663,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 7436.22891566265,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5305.289156626506,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "reference": {
+      "deadline_ns": 1789446329369146809,
+      "evidence_boundary_ns": 1789446329369146809,
+      "on_time_replies": 1,
+      "reference_effects": [
+        {
+          "actor": "verifier",
+          "arguments": null,
+          "at_ns": 1789446329305746074,
+          "for_message": "primary",
+          "message": "reply",
+          "operation": "response",
+          "success": true
+        }
+      ],
+      "violated": false
+    },
+    "seed": 11,
+    "source_spans": 4
+  }
+]

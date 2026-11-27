@@ -1,0 +1,13 @@
+{
+ "model": "gpt-6.1-terra",
+ "max_tokens": 16384,
+ "request_satisfied_sentence": true,
+ "coder_offline_sentence": true,
+ "tool_call_limit_message": true,
+ "ledger_schema": true,
+ "ledger_attempts": 2,
+ "retry_at_output_cap": 1,
+ "run_max_calls": 200,
+ "run_max_seconds": 3600,
+ "sampling": "none: no seed, temperature or top_p (the model accepts none of them)"
+}

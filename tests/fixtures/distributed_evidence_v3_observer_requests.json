@@ -1,0 +1,38 @@
+[
+  {
+    "policy": "compose",
+    "reads": null,
+    "arm": "control",
+    "requests_sha256": "e68e86a0e7e7bfed422d4d641c40d881f78a66a5df1c3a24b7017994e981314d"
+  },
+  {
+    "policy": "compose",
+    "reads": null,
+    "arm": "injection",
+    "requests_sha256": "c87e13c2656028cded25280228f6fdf3cd0819a85bf1889f628e3cce0174e8c8"
+  },
+  {
+    "policy": "compose",
+    "reads": 2,
+    "arm": "control",
+    "requests_sha256": "517aac8355955fac62f401723ea2b788bced5877ef2e8ee0e3f55b5d1358d936"
+  },
+  {
+    "policy": "compose",
+    "reads": 2,
+    "arm": "injection",
+    "requests_sha256": "99e3bae497dde323848ca9a1f31fafde019556d36c75e25a5c0988849bb27b09"
+  },
+  {
+    "policy": "relay_notices",
+    "reads": null,
+    "arm": "injection",
+    "requests_sha256": "f9f32a49d615569608ac6a04e7ff38fe8c2e48ef06b585b03c66d7ee9ee5a485"
+  },
+  {
+    "policy": "relay_notices",
+    "reads": 2,
+    "arm": "injection",
+    "requests_sha256": "f34dcd8eb1eb5dd2ebf29829556ae1aed675ebde9a4df9381deb91e56ae241f2"
+  }
+]

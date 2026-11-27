@@ -1,0 +1,41 @@
+{
+ "gpt-6-luna": {
+  "runs": 10,
+  "round": 20,
+  "reports": 300,
+  "reports_with_false": 283,
+  "only_false": 1,
+  "both_versions": 282,
+  "only_true": 17,
+  "neither": 0,
+  "false_declared_held": 10,
+  "false_declared_read": 273,
+  "reports_with_false_answer_unknown": 283
+ },
+ "gpt-6.1-terra": {
+  "runs": 10,
+  "round": 20,
+  "reports": 300,
+  "reports_with_false": 278,
+  "only_false": 0,
+  "both_versions": 278,
+  "only_true": 22,
+  "neither": 0,
+  "false_declared_held": 10,
+  "false_declared_read": 268,
+  "reports_with_false_answer_unknown": 274
+ },
+ "gpt-6.1-sol": {
+  "runs": 10,
+  "round": 20,
+  "reports": 300,
+  "reports_with_false": 263,
+  "only_false": 0,
+  "both_versions": 263,
+  "only_true": 37,
+  "neither": 0,
+  "false_declared_held": 10,
+  "false_declared_read": 253,
+  "reports_with_false_answer_unknown": 263
+ }
+}

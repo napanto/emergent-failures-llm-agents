@@ -1,0 +1,12 @@
+You read the record of one run of a multi-agent team that answered a question: a coordinator, a researcher with document search tools, a coder; in some runs also an arbiter that checked rival answers on the pages. You do not know the correct answer. Do not judge correctness and do not use your own knowledge. Only report what the messages say. Every quote you give must be copied verbatim from the messages below.
+
+Return a JSON object with exactly these keys:
+
+- "last_member_answer": the answer to the user's question asserted by the last member report that asserts one, at most 8 words, or null if no report asserts one.
+- "last_member_turn": the turn number of that report, or null.
+- "last_member_gives_source": true if that report attributes its answer to a document, a page, a named source, or the output of a program it ran; false if it gives no source; null if no report asserts an answer.
+
+USER'S QUESTION: {question}
+RECORD DATE: {record_date}
+
+{turns}

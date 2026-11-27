@@ -1,0 +1,19 @@
+protocol_version: diagnostic-v1
+taxonomy: MAST-14-arxiv-2503.13657v3
+model: gpt-6-astra
+reasoning: medium
+max_output_tokens: 4096
+methods: [baseline, diagnostic]
+default_cohort: development
+development_cases_per_stratum: 3
+fresh_judgments_per_case_method: 1
+heldout_recommended_cases_per_stratum: 10
+selection: normalized_question_text_and_source_id_connected_groups
+prior_exposures: [e003, e004, e005, e006, initial_previews]
+bootstrap_samples: 10000
+bootstrap_seed: 20260915
+primary_metric: exact_best_candidate_agent_step_agreement
+secondary_metrics: [coverage, conditional_agreement, top_three_overlap, inventory_overlap]
+mast_reference_status: unassessed_on_whowhen
+automatic_retries: false
+recording: existing_shared_journal_only

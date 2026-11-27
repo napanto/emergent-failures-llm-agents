@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "emersight: a causality-aware observability substrate for multi-agent LLM systems"
+authors:
+  - family-names: Napolitano
+    given-names: Antonio
+    email: anton@polit.no
+    affiliation: "University of Pisa"
+repository-code: "https://github.com/napanto/emersight"
+license: Apache-2.0
+version: 0.1.0.dev0
+preferred-citation:
+  type: thesis
+  title: "Emergent Failures in Multi-Agent LLM Systems: Prediction, Observability and Correction of Error Propagation"
+  authors:
+    - family-names: Napolitano
+      given-names: Antonio
+  institution:
+    name: "University of Pisa"
+  thesis-type: "Master's thesis"
+  year: 2026
+  status: in-preparation

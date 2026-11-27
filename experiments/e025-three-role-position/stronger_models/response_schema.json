@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "properties": {
+    "action": {"type": "string", "enum": ["search", "write", "delegate", "verify", "finish"]},
+    "query": {"type": ["string", "null"]},
+    "answer": {"type": ["string", "null"]},
+    "evidence": {"type": ["array", "null"], "items": {
+      "type": "object", "properties": {"title": {"type": "string"}, "sentence": {"type": "integer"}},
+      "required": ["title", "sentence"], "additionalProperties": false
+    }},
+    "explanation": {"type": ["string", "null"]},
+    "recipient": {"type": ["string", "null"]},
+    "message": {"type": ["string", "null"]},
+    "assessment": {"type": ["string", "null"], "enum": ["supported", "needs_revision", null]}
+  },
+  "required": ["action", "query", "answer", "evidence", "explanation", "recipient", "message", "assessment"],
+  "additionalProperties": false
+}

@@ -1,0 +1,197 @@
+{
+  "real_question_groups": 30,
+  "methods": [
+    {
+      "method": "baseline",
+      "distinct_traces": 30,
+      "valid_json": 30,
+      "coherent": 30,
+      "single_cause_coverage": 30,
+      "agent_matches": 19,
+      "step_matches": 14,
+      "joint_matches": 14,
+      "selective_joint_agreement": 0.4666666666666667,
+      "joint_agreement_ci": [
+        0.3,
+        0.6333333333333333
+      ]
+    },
+    {
+      "method": "structured",
+      "distinct_traces": 30,
+      "valid_json": 30,
+      "coherent": 27,
+      "single_cause_coverage": 11,
+      "agent_matches": 8,
+      "step_matches": 8,
+      "joint_matches": 8,
+      "selective_joint_agreement": 0.7272727272727273,
+      "joint_agreement_ci": [
+        0.13333333333333333,
+        0.43333333333333335
+      ]
+    }
+  ],
+  "paired_joint_difference": {
+    "mean": -0.2,
+    "ci_low": -0.3333333333333333,
+    "ci_high": -0.06666666666666667
+  },
+  "secondary_reference_checks": {
+    "first_observed_error_matches": 15,
+    "reference_pair_in_any_observed_error": 19,
+    "note": "These are not decisive-cause accuracy metrics."
+  },
+  "contract_families": [
+    {
+      "family": "repaired_then_error",
+      "variants": 10,
+      "cause_contract": 10,
+      "first_error_contract": 10,
+      "known_error_recall_complete": 10,
+      "no_unsupported_error_locations": 10,
+      "recovery_contract": 10,
+      "coherent": 10,
+      "all_contracts": 10,
+      "assessed": {
+        "cause_contract": 10,
+        "first_error_contract": 10,
+        "known_error_recall_complete": 10,
+        "no_unsupported_error_locations": 10,
+        "recovery_contract": 10,
+        "coherent": 10,
+        "all_contracts": 10
+      },
+      "cause_contract_ci": [
+        0.7224672001371109,
+        1
+      ]
+    },
+    {
+      "family": "persistent_copy",
+      "variants": 10,
+      "cause_contract": 10,
+      "first_error_contract": 10,
+      "known_error_recall_complete": 10,
+      "no_unsupported_error_locations": 10,
+      "recovery_contract": 10,
+      "coherent": 10,
+      "all_contracts": 10,
+      "assessed": {
+        "cause_contract": 10,
+        "first_error_contract": 10,
+        "known_error_recall_complete": 10,
+        "no_unsupported_error_locations": 10,
+        "recovery_contract": 10,
+        "coherent": 10,
+        "all_contracts": 10
+      },
+      "cause_contract_ci": [
+        0.7224672001371109,
+        1
+      ]
+    },
+    {
+      "family": "joint_errors",
+      "variants": 10,
+      "cause_contract": 10,
+      "first_error_contract": 10,
+      "known_error_recall_complete": 10,
+      "no_unsupported_error_locations": 10,
+      "recovery_contract": 10,
+      "coherent": 10,
+      "all_contracts": 10,
+      "assessed": {
+        "cause_contract": 10,
+        "first_error_contract": 10,
+        "known_error_recall_complete": 10,
+        "no_unsupported_error_locations": 10,
+        "recovery_contract": 10,
+        "coherent": 10,
+        "all_contracts": 10
+      },
+      "cause_contract_ci": [
+        0.7224672001371109,
+        1
+      ]
+    },
+    {
+      "family": "propagated_error",
+      "variants": 10,
+      "cause_contract": 10,
+      "first_error_contract": 10,
+      "known_error_recall_complete": 10,
+      "no_unsupported_error_locations": 10,
+      "recovery_contract": 10,
+      "coherent": 10,
+      "all_contracts": 10,
+      "assessed": {
+        "cause_contract": 10,
+        "first_error_contract": 10,
+        "known_error_recall_complete": 10,
+        "no_unsupported_error_locations": 10,
+        "recovery_contract": 10,
+        "coherent": 10,
+        "all_contracts": 10
+      },
+      "cause_contract_ci": [
+        0.7224672001371109,
+        1
+      ]
+    },
+    {
+      "family": "recovered_success",
+      "variants": 10,
+      "cause_contract": 10,
+      "first_error_contract": 10,
+      "known_error_recall_complete": 10,
+      "no_unsupported_error_locations": 10,
+      "recovery_contract": 10,
+      "coherent": 10,
+      "all_contracts": 10,
+      "assessed": {
+        "cause_contract": 10,
+        "first_error_contract": 10,
+        "known_error_recall_complete": 10,
+        "no_unsupported_error_locations": 10,
+        "recovery_contract": 10,
+        "coherent": 10,
+        "all_contracts": 10
+      },
+      "cause_contract_ci": [
+        0.7224672001371109,
+        1
+      ]
+    },
+    {
+      "family": "unobserved_inputs",
+      "variants": 10,
+      "cause_contract": 10,
+      "first_error_contract": 0,
+      "known_error_recall_complete": 0,
+      "no_unsupported_error_locations": 0,
+      "recovery_contract": 0,
+      "coherent": 10,
+      "all_contracts": 10,
+      "assessed": {
+        "cause_contract": 10,
+        "first_error_contract": 0,
+        "known_error_recall_complete": 0,
+        "no_unsupported_error_locations": 0,
+        "recovery_contract": 0,
+        "coherent": 10,
+        "all_contracts": 10
+      },
+      "cause_contract_ci": [
+        0.7224672001371109,
+        1
+      ]
+    }
+  ],
+  "contract_variants": 60,
+  "limitations": [
+    "Real-trace scores measure agreement with unadjudicated source labels.",
+    "Other-error and recovery fields lack independent real-trace annotations.",
+    "Contract references apply to the specified executable state-transition models."
+  ]
+}

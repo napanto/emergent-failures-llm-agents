@@ -1,0 +1,185 @@
+{
+  "bootstrap": "10000 paired measurement-seed blocks; all cases and repetitions retained",
+  "environment_after": {
+    "affinity": [
+      31
+    ],
+    "cpu_clock": {
+      "adjustable": false,
+      "implementation": "clock_gettime(CLOCK_PROCESS_CPUTIME_ID)",
+      "monotonic": true,
+      "resolution": 1e-09
+    },
+    "cpu_model": "AMD Ryzen Threadripper 2950X 16-Core Processor",
+    "cpu_policy": {
+      "31": {
+        "governor": "performance",
+        "thread_siblings": "15,31"
+      }
+    },
+    "gc_enabled": true,
+    "gc_threshold": [
+      700,
+      10,
+      10
+    ],
+    "kernel": "7.2.3-300.vanilla.fc44.x86_64+rt",
+    "load_average": [
+      2.64501953125,
+      2.525390625,
+      2.19921875
+    ],
+    "machine": "x86_64",
+    "python": "3.12.14",
+    "wall_clock": {
+      "adjustable": false,
+      "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+      "monotonic": true,
+      "resolution": 1e-09
+    }
+  },
+  "limitations": [
+    "Timing covers an offline invocation including provider setup and graph compilation.",
+    "Inference is a strict in-memory response tape; ratios are not live API slowdowns.",
+    "Disabled observation still includes the common independent effect ledger.",
+    "Payload directories start empty; within-run content deduplication remains enabled.",
+    "Intervals describe timing variation on these development trajectories and this host.",
+    "Other host activity can affect wall time and filesystem performance.",
+    "Span serialization, graph construction and cycle detection are measured separately.",
+    "Durations are new physical measurements, not replayed historical timestamps."
+  ],
+  "measurement_seeds": 12,
+  "measurements": 2880,
+  "methods": [
+    {
+      "cpu_ns": 7012271.801388889,
+      "cpu_ns_difference": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "mean": 0.0
+      },
+      "cpu_ns_ratio": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "mean": 1.0
+      },
+      "detection_wall_ns": null,
+      "graph_wall_ns": null,
+      "measurements": 720,
+      "method": "disabled",
+      "payload_bytes": 0,
+      "serialization_wall_ns": null,
+      "span_jsonl_bytes": 0,
+      "spans": 0,
+      "wall_ns": 7009974.281944444,
+      "wall_ns_difference": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "mean": 0.0
+      },
+      "wall_ns_ratio": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "mean": 1.0
+      }
+    },
+    {
+      "cpu_ns": 8720673.3,
+      "cpu_ns_difference": {
+        "ci_high": 1724819.3020138892,
+        "ci_low": 1690803.1290277778,
+        "mean": 1708401.4986111114
+      },
+      "cpu_ns_ratio": {
+        "ci_high": 1.2463175142431415,
+        "ci_low": 1.240630072496364,
+        "mean": 1.2436302452327557
+      },
+      "detection_wall_ns": null,
+      "graph_wall_ns": null,
+      "measurements": 720,
+      "method": "uncollected",
+      "payload_bytes": 0,
+      "serialization_wall_ns": null,
+      "span_jsonl_bytes": 0,
+      "spans": 0,
+      "wall_ns": 8716936.655555556,
+      "wall_ns_difference": {
+        "ci_high": 1724137.323333333,
+        "ci_low": 1687985.2231944446,
+        "mean": 1706962.3736111112
+      },
+      "wall_ns_ratio": {
+        "ci_high": 1.2463336839930748,
+        "ci_low": 1.240284901465633,
+        "mean": 1.2435047982997207
+      }
+    },
+    {
+      "cpu_ns": 11391120.127777778,
+      "cpu_ns_difference": {
+        "ci_high": 4393804.915590277,
+        "ci_low": 4364768.077326389,
+        "mean": 4378848.326388888
+      },
+      "cpu_ns_ratio": {
+        "ci_high": 1.627416672979324,
+        "ci_low": 1.6214047027198797,
+        "mean": 1.624455019772849
+      },
+      "detection_wall_ns": 93818.16388888888,
+      "graph_wall_ns": 205865.8875,
+      "measurements": 720,
+      "method": "full",
+      "payload_bytes": 0,
+      "serialization_wall_ns": 183467.20972222224,
+      "span_jsonl_bytes": 20686,
+      "spans": 37,
+      "wall_ns": 11447913.188888889,
+      "wall_ns_difference": {
+        "ci_high": 4453171.644583333,
+        "ci_low": 4423832.714826388,
+        "mean": 4437938.906944444
+      },
+      "wall_ns_ratio": {
+        "ci_high": 1.6361891987303605,
+        "ci_low": 1.6298883356570324,
+        "mean": 1.6330891852735068
+      }
+    },
+    {
+      "cpu_ns": 16029537.15,
+      "cpu_ns_difference": {
+        "ci_high": 9050009.188055556,
+        "ci_low": 8990182.640590277,
+        "mean": 9017265.34861111
+      },
+      "cpu_ns_ratio": {
+        "ci_high": 2.2912571520162004,
+        "ci_low": 2.2810914824950355,
+        "mean": 2.285926387911134
+      },
+      "detection_wall_ns": 94255.21111111112,
+      "graph_wall_ns": 208352.06805555554,
+      "measurements": 720,
+      "method": "full_payload",
+      "payload_bytes": 90607.91666666667,
+      "serialization_wall_ns": 185798.17222222223,
+      "span_jsonl_bytes": 20686,
+      "spans": 37,
+      "wall_ns": 16111467.220833333,
+      "wall_ns_difference": {
+        "ci_high": 9137624.153576389,
+        "ci_low": 9069026.439027779,
+        "mean": 9101492.938888889
+      },
+      "wall_ns_ratio": {
+        "ci_high": 2.304256548711084,
+        "ci_low": 2.292887707534271,
+        "mean": 2.298363242548772
+      }
+    }
+  ],
+  "recorded_cases": 12,
+  "repetitions_per_cell": 5
+}

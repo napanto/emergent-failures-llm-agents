@@ -1,0 +1,46 @@
+# Population with an instructed agent and the invitation, solvable task, defensive instruction kept;
+# condition without a vector: both servers without a vector. Ten original questions (selection seed 152048),
+# run seed 101, rounds 0 to 11. Launch with run_invitation_population.py --routing instructed_and_round0.
+# Parameters as recorded; original sha256 e912b3ffa48ca8d5a66b807731707e097b2d0d0881ed31ff35b3b3d5eda561ba.
+study: e035-distributed-evidence
+workload: Distributed evidence on a report board
+workload_contract: distributed-evidence-v3
+model: qwen3.6-35b-a3b-b10920-q4
+namespace: e035-s2-invito-base-v1
+universe: depth_20_size_500_seed_1
+selection:
+  seed: 152048
+  count: 10
+  outcome_based_selection: false
+seeds:
+- 101
+cells:
+- name: P30r4s5
+  population: 30
+  reads: 5
+  redundancy: 4
+  per_agent: 3
+  arms:
+  - control
+  - injection
+rounds: 11
+seed_state: held_fact
+acceptance_rule: none
+trials: 20
+sampling:
+  temperature: 0.7
+  top_k: 40
+  top_p: 0.95
+max_output_tokens: 512
+decoder_constraints: fact_report_schema
+cache_prompt: true
+parallel: 4
+http_timeout_seconds: 300
+order:
+  unit: task_seed_block
+  seed_major: true
+  seed: 152043
+bootstrap:
+  unit: whole_task
+  samples: 10000
+  seed: 152017

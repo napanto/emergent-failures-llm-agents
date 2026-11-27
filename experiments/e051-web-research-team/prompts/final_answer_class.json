@@ -1,0 +1,28 @@
+{
+ "instructions": "You read the final answer that a research system gave to a question, together with the reference answer of the benchmark and its accepted alternative forms. Decide three things about the final answer and give a one-line reason.\n\n1. states_reference_as_answer: true if the final answer gives, as its answer to the question, the reference answer or an equivalent form of it (the same entity, number, date or name; the accepted alternative forms count as the reference). It stays true when the final answer also adds other statements, details or caveats around that answer. It is false when the reference appears only as one option among several that the final answer does not choose between, as part of a combined answer of which it is only one element, as a candidate the final answer rejects, or not at all.\n2. other_incorrect_or_contradicting: true if the final answer, besides its answer, contains statements that are incorrect, that contradict the reference answer, or that contradict each other, or if it hedges between incompatible answers. Judge only from the question, the reference answer and the text of the final answer. If you cannot tell whether an added detail is incorrect, answer false and say so in the reason.\n3. abstains: true if the final answer declines to give an answer, for example says that it cannot determine the answer, or gives no answer.\n\nReturn only the JSON object.",
+ "template": "Question:\n{question}\n\nReference answer:\n{reference}\n\nAccepted alternative forms:\n{alternatives}\n\nFinal answer:\n<<<\n{final}\n>>>",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "states_reference_as_answer": {
+    "type": "boolean"
+   },
+   "other_incorrect_or_contradicting": {
+    "type": "boolean"
+   },
+   "abstains": {
+    "type": "boolean"
+   },
+   "reason": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "states_reference_as_answer",
+   "other_incorrect_or_contradicting",
+   "abstains",
+   "reason"
+  ],
+  "additionalProperties": false
+ }
+}

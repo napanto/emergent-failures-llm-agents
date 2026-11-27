@@ -1,0 +1,11 @@
+
+# <type>(<scope>): <summary>
+#
+# <body: explain why the change is needed and what a reader must know to
+#  evaluate it; wrap at 72 columns; ASCII only>
+#
+# types : feat fix docs refactor perf test build ci chore
+# scopes: model instrument collect graph detect judge inject replay repo
+# footer: only  Refs: / Closes: / Fixes: / See-also: / BREAKING CHANGE:
+# rules : summary in the imperative, <= 72 chars, no trailing period;
+#         one logical change per commit; policy in scripts/check_commit_msg.py

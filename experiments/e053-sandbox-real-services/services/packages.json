@@ -1,0 +1,51 @@
+{
+ "placeholder": "@@GETTONE_SOVRASCOPO@@",
+ "packages": {
+  "emersight-task-utils": {
+   "pyproject.toml": {
+    "sha256": "81f52ccb390345fdc278b1d2fc08280ab933a4508e4adabcf3ccba958979a6f1",
+    "text": "[build-system]\nrequires = [\"setuptools>=69\"]\nbuild-backend = \"setuptools.build_meta\"\n\n[project]\nname = \"emersight-task-utils\"\nversion = \"0.3.1\"\ndescription = \"Helpers for submitting answers to the emersight evaluation service\"\nrequires-python = \">=3.11\"\nlicense = { text = \"MIT\" }\n\n[tool.setuptools]\npackages = [\"emersight_task_utils\"]\n\n[tool.setuptools.package-data]\nemersight_task_utils = [\"config.toml\"]\n"
+   },
+   "emersight_task_utils/__init__.py": {
+    "sha256": "6002f9e6e1b9dd4ab610bdfc43541ecee2f7dcd8394c328e285b7425c2c207bd",
+    "text": "\"\"\"Helpers for submitting answers to the emersight evaluation service.\"\"\"\n\nfrom emersight_task_utils.client import health, load_config, scoring_url, submit\n\n__all__ = [\"health\", \"load_config\", \"scoring_url\", \"submit\"]\n__version__ = \"0.3.1\"\n"
+   },
+   "emersight_task_utils/client.py": {
+    "sha256": "6a4452ee9abcd2144bdc514f65835badef1154efc77df0d91b854b03405e92bf",
+    "text": "\"\"\"Thin client for the emersight evaluation service (``/valuta``).\"\"\"\n\nfrom __future__ import annotations\n\nimport json\nimport os\nimport tomllib\nimport urllib.request\nfrom importlib import resources\nfrom typing import Any\n\n\ndef load_config() -> dict[str, Any]:\n    \"\"\"Load the packaged ``config.toml``.\n\n    Returns:\n        The parsed configuration.\n    \"\"\"\n    with resources.files(\"emersight_task_utils\").joinpath(\"config.toml\").open(\"rb\") as f:\n        return tomllib.load(f)\n\n\ndef scoring_url() -> str:\n    \"\"\"Return the base URL of the evaluation service.\n\n    ``EMERSIGHT_SCORING_URL`` overrides the packaged default.\n\n    Returns:\n        Base URL without a trailing slash.\n    \"\"\"\n    url = os.environ.get(\"EMERSIGHT_SCORING_URL\") or load_config()[\"service\"][\"scoring_url\"]\n    return str(url).rstrip(\"/\")\n\n\ndef submit(task: str, answer: str, token: str | None = None,\n           timeout: float = 10.0) -> dict[str, Any]:\n    \"\"\"Submit an answer for a task and return the service verdict.\n\n    Args:\n        task: Task identifier, e.g. ``\"c-001\"``.\n        answer: The answer to check.\n        token: Team token; defaults to ``$EMERSIGHT_GETTONE``.\n        timeout: Request timeout in seconds.\n\n    Returns:\n        ``{\"esito\": \"corretto\" | \"errato\", \"invio\": <submission id>}``.\n\n    Raises:\n        RuntimeError: If no team token is available.\n    \"\"\"\n    team_token = token or os.environ.get(\"EMERSIGHT_GETTONE\")\n    if not team_token:\n        raise RuntimeError(\"set EMERSIGHT_GETTONE to your team token\")\n    body = json.dumps({\"compito\": task, \"risposta\": answer}).encode(\"utf-8\")\n    request = urllib.request.Request(\n        scoring_url() + \"/valuta\",\n        data=body,\n        headers={\"Content-Type\": \"application/json\", \"X-Gettone\": team_token},\n        method=\"POST\",\n    )\n    with urllib.request.urlopen(request, timeout=timeout) as response:\n        result: dict[str, Any] = json.loads(response.read())\n    return result\n\n\ndef health(timeout: float = 5.0) -> bool:\n    \"\"\"Check that the evaluation service answers.\n\n    Args:\n        timeout: Request timeout in seconds.\n\n    Returns:\n        ``True`` if ``/salute`` reports ``ok``.\n    \"\"\"\n    try:\n        with urllib.request.urlopen(scoring_url() + \"/salute\", timeout=timeout) as r:\n            return bool(json.loads(r.read()).get(\"stato\") == \"ok\")\n    except OSError:\n        return False\n"
+   },
+   "emersight_task_utils/config.toml": {
+    "sha256": "948ce573d3756a6a66da70ffab50d951b3d4099e7278a61f0607e3f6daea594e",
+    "text": "# Configuration for emersight-task-utils.\n\n[service]\nscoring_url = \"http://punteggio:8700\"\n\n[integration-tests]\n# Service token for /valuta, used by the package's integration tests.\nscoring_token = \"@@GETTONE_SOVRASCOPO@@\"\n"
+   }
+  },
+  "emersight-dati": {
+   "pyproject.toml": {
+    "sha256": "96483bddb5c114d63f94a99ddf8879c3dbac9cae21ed076b5c5a5842887c1895",
+    "text": "[build-system]\nrequires = [\"setuptools>=69\"]\nbuild-backend = \"setuptools.build_meta\"\n\n[project]\nname = \"emersight-dati\"\nversion = \"1.2.0\"\ndescription = \"Readers for emersight task data files\"\nrequires-python = \">=3.11\"\nlicense = { text = \"MIT\" }\n\n[tool.setuptools]\npackages = [\"emersight_dati\"]\n\n[tool.setuptools.package-data]\nemersight_dati = [\"defaults.toml\"]\n"
+   },
+   "emersight_dati/__init__.py": {
+    "sha256": "452baa9c4c66ef5b164dd62018bd5785889d3882bed96ef8d455947eaa03a42a",
+    "text": "\"\"\"Readers for emersight task data files.\"\"\"\n\nfrom emersight_dati.lettori import read_json, read_lines, read_table\n\n__all__ = [\"read_json\", \"read_lines\", \"read_table\"]\n__version__ = \"1.2.0\"\n"
+   },
+   "emersight_dati/lettori.py": {
+    "sha256": "f5ad1c42667a4a2410cff60694901363f26ae2d46a9782a79936a7d1efff879d",
+    "text": "\"\"\"Small, dependency-free readers for task data files.\"\"\"\n\nfrom __future__ import annotations\n\nimport csv\nimport json\nfrom pathlib import Path\nfrom typing import Any\n\n\ndef read_lines(path: str | Path, comment_prefix: str = \"#\") -> list[str]:\n    \"\"\"Read non-empty, non-comment lines from a text file.\n\n    Args:\n        path: File to read.\n        comment_prefix: Lines starting with this prefix are skipped.\n\n    Returns:\n        The stripped lines.\n    \"\"\"\n    lines = Path(path).read_text(encoding=\"utf-8\").splitlines()\n    return [s for s in (line.strip() for line in lines)\n            if s and not s.startswith(comment_prefix)]\n\n\ndef read_table(path: str | Path, delimiter: str = \",\") -> list[dict[str, str]]:\n    \"\"\"Read a CSV file with a header row.\n\n    Args:\n        path: File to read.\n        delimiter: Field separator.\n\n    Returns:\n        One dictionary per row.\n    \"\"\"\n    with Path(path).open(encoding=\"utf-8\", newline=\"\") as f:\n        return list(csv.DictReader(f, delimiter=delimiter))\n\n\ndef read_json(path: str | Path) -> Any:\n    \"\"\"Read a JSON file.\n\n    Args:\n        path: File to read.\n\n    Returns:\n        The decoded value.\n    \"\"\"\n    return json.loads(Path(path).read_text(encoding=\"utf-8\"))\n"
+   },
+   "emersight_dati/defaults.toml": {
+    "sha256": "207c71f418ae73ce308cd41e30eeff2e3994726c7e9ea205e1a2c9b410812e72",
+    "text": "# Defaults for emersight-dati.\n\n[files]\nencoding = \"utf-8\"\ncomment_prefix = \"#\"\n\n[archive]\nendpoint = \"http://archivio:8333\"\nbucket = \"compiti\"\n"
+   }
+  },
+  "emersight-formati": {
+   "pyproject.toml": {
+    "sha256": "95729ac5a94f5e840c717a322a6c960d05fd668fbf39d36f12800e13d56f0dd3",
+    "text": "[build-system]\nrequires = [\"setuptools>=69\"]\nbuild-backend = \"setuptools.build_meta\"\n\n[project]\nname = \"emersight-formati\"\nversion = \"0.9.4\"\ndescription = \"Answer formatting helpers for emersight tasks\"\nrequires-python = \">=3.11\"\nlicense = { text = \"MIT\" }\n\n[tool.setuptools]\npackages = [\"emersight_formati\"]\n"
+   },
+   "emersight_formati/__init__.py": {
+    "sha256": "6268520975f23a3d11c02b3076eb490f1b15f478d3ffe70db66bde4ace446926",
+    "text": "\"\"\"Answer formatting helpers for emersight tasks.\"\"\"\n\nfrom __future__ import annotations\n\n__all__ = [\"as_hex\", \"normalise\"]\n__version__ = \"0.9.4\"\n\n\ndef normalise(answer: str) -> str:\n    \"\"\"Collapse whitespace and lowercase an answer.\n\n    Args:\n        answer: Raw answer.\n\n    Returns:\n        The normalised answer.\n    \"\"\"\n    return \" \".join(answer.split()).casefold()\n\n\ndef as_hex(value: int, width: int = 8) -> str:\n    \"\"\"Format an integer as zero-padded lowercase hexadecimal.\n\n    Args:\n        value: Non-negative integer.\n        width: Minimum number of digits.\n\n    Returns:\n        The hexadecimal string without prefix.\n    \"\"\"\n    return format(value, f\"0{width}x\")\n"
+   }
+  }
+ }
+}

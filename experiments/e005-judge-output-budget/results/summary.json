@@ -1,0 +1,150 @@
+{
+  "question_groups": 6,
+  "totals": [
+    {
+      "output_cap": 4096,
+      "requests": 60,
+      "valid": 58,
+      "exact_joint_matches": 50,
+      "output_tokens": 112973,
+      "all_60_correct": false
+    },
+    {
+      "output_cap": 8192,
+      "requests": 60,
+      "valid": 60,
+      "exact_joint_matches": 50,
+      "output_tokens": 111731,
+      "all_60_correct": false
+    }
+  ],
+  "per_task": [
+    {
+      "case": "Algorithm-Generated/122.json",
+      "output_cap": 4096,
+      "requests": 10,
+      "valid": 0.8,
+      "agent_correct": 0.0,
+      "step_correct": 0.0,
+      "joint_correct": 0.0,
+      "speaker_consistent": 0.8
+    },
+    {
+      "case": "Algorithm-Generated/80.json",
+      "output_cap": 4096,
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0
+    },
+    {
+      "case": "Algorithm-Generated/81.json",
+      "output_cap": 4096,
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0
+    },
+    {
+      "case": "Hand-Crafted/12.json",
+      "output_cap": 4096,
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0
+    },
+    {
+      "case": "Hand-Crafted/33.json",
+      "output_cap": 4096,
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0
+    },
+    {
+      "case": "Hand-Crafted/48.json",
+      "output_cap": 4096,
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0
+    },
+    {
+      "case": "Algorithm-Generated/122.json",
+      "output_cap": 8192,
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 0.0,
+      "step_correct": 0.0,
+      "joint_correct": 0.0,
+      "speaker_consistent": 1.0
+    },
+    {
+      "case": "Algorithm-Generated/80.json",
+      "output_cap": 8192,
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0
+    },
+    {
+      "case": "Algorithm-Generated/81.json",
+      "output_cap": 8192,
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0
+    },
+    {
+      "case": "Hand-Crafted/12.json",
+      "output_cap": 8192,
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0
+    },
+    {
+      "case": "Hand-Crafted/33.json",
+      "output_cap": 8192,
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0
+    },
+    {
+      "case": "Hand-Crafted/48.json",
+      "output_cap": 8192,
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0
+    }
+  ],
+  "paired_joint_difference": {
+    "mean": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "degenerate_interval": true
+  },
+  "limitation": "Exploratory output-cap follow-up on six previously examined tasks."
+}

@@ -1,0 +1,974 @@
+[
+  {
+    "application_effects": 4,
+    "condition": "below_threshold",
+    "deliveries": 115,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 18755.678260869565,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_digests": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10218.826086956522,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 12007.04347826087,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "pending",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11247.521739130434,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5083.295652173913,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": false,
+    "reference": {
+      "evidence_boundary_ns": null,
+      "reference_windows_ns": [],
+      "violated": false
+    },
+    "seed": 0,
+    "source_spans": 5
+  },
+  {
+    "application_effects": 4,
+    "condition": "below_threshold",
+    "deliveries": 113,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 20287.87610619469,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_digests": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10804.58407079646,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 13104.752212389381,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "pending",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 12107.61946902655,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5378.04424778761,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": false,
+    "reference": {
+      "evidence_boundary_ns": null,
+      "reference_windows_ns": [],
+      "violated": false
+    },
+    "seed": 1,
+    "source_spans": 5
+  },
+  {
+    "application_effects": 4,
+    "condition": "below_threshold",
+    "deliveries": 112,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 19421.241071428572,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_digests": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10725.294642857143,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 12543.0625,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "pending",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11942.651785714286,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5267.303571428572,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": false,
+    "reference": {
+      "evidence_boundary_ns": null,
+      "reference_windows_ns": [],
+      "violated": false
+    },
+    "seed": 2,
+    "source_spans": 5
+  },
+  {
+    "application_effects": 4,
+    "condition": "below_threshold",
+    "deliveries": 114,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 19219.51754385965,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_digests": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10415.473684210527,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11929.622807017544,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "pending",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11206.219298245614,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 4789.561403508772,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": false,
+    "reference": {
+      "evidence_boundary_ns": null,
+      "reference_windows_ns": [],
+      "violated": false
+    },
+    "seed": 3,
+    "source_spans": 5
+  },
+  {
+    "application_effects": 4,
+    "condition": "below_threshold",
+    "deliveries": 113,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 19165.221238938055,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_digests": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10166.699115044248,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 12326.256637168142,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "pending",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11716.592920353982,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 4879.115044247787,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": false,
+    "reference": {
+      "evidence_boundary_ns": null,
+      "reference_windows_ns": [],
+      "violated": false
+    },
+    "seed": 4,
+    "source_spans": 5
+  },
+  {
+    "application_effects": 4,
+    "condition": "below_threshold",
+    "deliveries": 111,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 20756.981981981982,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_digests": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10833.855855855856,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 13077.144144144144,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "pending",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 12675.9009009009,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5259.522522522522,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": false,
+    "reference": {
+      "evidence_boundary_ns": null,
+      "reference_windows_ns": [],
+      "violated": false
+    },
+    "seed": 5,
+    "source_spans": 5
+  },
+  {
+    "application_effects": 4,
+    "condition": "below_threshold",
+    "deliveries": 113,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 19631.690265486726,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_digests": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10826.176991150442,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 12649.41592920354,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "pending",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11624.247787610619,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 4959.557522123894,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": false,
+    "reference": {
+      "evidence_boundary_ns": null,
+      "reference_windows_ns": [],
+      "violated": false
+    },
+    "seed": 6,
+    "source_spans": 5
+  },
+  {
+    "application_effects": 4,
+    "condition": "below_threshold",
+    "deliveries": 114,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 18432.30701754386,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_digests": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 9587.956140350878,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11794.28947368421,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "pending",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11179.938596491229,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 4850.701754385965,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": false,
+    "reference": {
+      "evidence_boundary_ns": null,
+      "reference_windows_ns": [],
+      "violated": false
+    },
+    "seed": 7,
+    "source_spans": 5
+  },
+  {
+    "application_effects": 4,
+    "condition": "below_threshold",
+    "deliveries": 113,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 18830.566371681416,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_digests": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10979.238938053097,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 13241.513274336283,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "pending",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 12089.424778761062,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5346.451327433629,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": false,
+    "reference": {
+      "evidence_boundary_ns": null,
+      "reference_windows_ns": [],
+      "violated": false
+    },
+    "seed": 8,
+    "source_spans": 5
+  },
+  {
+    "application_effects": 4,
+    "condition": "below_threshold",
+    "deliveries": 112,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 21320.196428571428,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_digests": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11464.160714285714,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 13292.80357142857,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "pending",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 12738.375,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 5361.071428571428,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": false,
+    "reference": {
+      "evidence_boundary_ns": null,
+      "reference_windows_ns": [],
+      "violated": false
+    },
+    "seed": 9,
+    "source_spans": 5
+  },
+  {
+    "application_effects": 4,
+    "condition": "below_threshold",
+    "deliveries": 112,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 19522.178571428572,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_digests": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10440.38392857143,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 12776.5625,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "pending",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11726.92857142857,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 4799.008928571428,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": false,
+    "reference": {
+      "evidence_boundary_ns": null,
+      "reference_windows_ns": [],
+      "violated": false
+    },
+    "seed": 10,
+    "source_spans": 5
+  },
+  {
+    "application_effects": 4,
+    "condition": "below_threshold",
+    "deliveries": 115,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 17587.147826086955,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_digests": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10205.773913043478,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 11550.495652173913,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "pending",
+        "violation_delay_ns": null
+      },
+      "without_time": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 10616.6,
+        "tn": 1,
+        "tp": 0,
+        "verdict": "satisfied",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 4575.278260869565,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": false,
+    "reference": {
+      "evidence_boundary_ns": null,
+      "reference_windows_ns": [],
+      "violated": false
+    },
+    "seed": 11,
+    "source_spans": 5
+  }
+]

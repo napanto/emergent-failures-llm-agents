@@ -1,0 +1,275 @@
+{
+ "bootstrap": {
+  "resamples": 10000,
+  "seed_accuracy_tokens_decisive_part": 20261123,
+  "seed_error_classes": 20261124,
+  "unit": "question"
+ },
+ "main_collection": {
+  "model": "Qwen3.6-35B-A3B",
+  "reasoning": "off",
+  "counts": {
+   "questions": 183,
+   "team_runs": 366,
+   "single_agent_runs": 366
+  },
+  "accuracy": {
+   "all": {
+    "team_minus_single_agent": {
+     "estimate": 0.01639344262295082,
+     "ci_low": -0.04371584699453552,
+     "ci_high": 0.07923497267759563,
+     "questions": 183
+    },
+    "team_accuracy": 0.3743169398907104,
+    "single_agent_accuracy": 0.35792349726775957
+   },
+   "development": {
+    "team_minus_single_agent": {
+     "estimate": 0.05454545454545454,
+     "ci_low": -0.01818181818181818,
+     "ci_high": 0.12727272727272726,
+     "questions": 110
+    },
+    "team_accuracy": 0.35454545454545455,
+    "single_agent_accuracy": 0.3
+   },
+   "held_out": {
+    "team_minus_single_agent": {
+     "estimate": -0.0410958904109589,
+     "ci_low": -0.14383561643835616,
+     "ci_high": 0.06164383561643835,
+     "questions": 73
+    },
+    "team_accuracy": 0.4041095890410959,
+    "single_agent_accuracy": 0.4452054794520548
+   }
+  },
+  "token_ratio": {
+   "all": {
+    "estimate": 5.092100698468255,
+    "ci_low": 3.9870806688027476,
+    "ci_high": 6.55964712234243,
+    "questions": 183
+   },
+   "development": {
+    "estimate": 4.845413252360496,
+    "ci_low": 3.4996649499596457,
+    "ci_high": 6.8358403307925455,
+    "questions": 110
+   },
+   "held_out": {
+    "estimate": 5.529343623633952,
+    "ci_low": 3.875642667393374,
+    "ci_high": 8.014254957157844,
+    "questions": 73
+   }
+  },
+  "decisive_part": {
+   "all": {
+    "returned": {
+     "estimate": 0.13114754098360656,
+     "ci_low": 0.07377049180327869,
+     "ci_high": 0.1912568306010929,
+     "questions": 183
+    },
+    "accuracy_where_returned": {
+     "estimate": -0.06930693069306937,
+     "ci_low": -0.15625,
+     "ci_high": 0.016483516483516425,
+     "questions": 101
+    },
+    "team_share_returned": 0.639344262295082,
+    "single_agent_share_returned": 0.5081967213114754
+   },
+   "development": {
+    "returned": {
+     "estimate": 0.11363636363636363,
+     "ci_low": 0.04090909090909091,
+     "ci_high": 0.18636363636363637,
+     "questions": 110
+    },
+    "accuracy_where_returned": {
+     "estimate": 0.016666666666666663,
+     "ci_low": -0.09616228070175437,
+     "ci_high": 0.13461538461538458,
+     "questions": 60
+    },
+    "team_share_returned": 0.6136363636363636,
+    "single_agent_share_returned": 0.5
+   },
+   "held_out": {
+    "returned": {
+     "estimate": 0.15753424657534246,
+     "ci_low": 0.06164383561643835,
+     "ci_high": 0.2534246575342466,
+     "questions": 73
+    },
+    "accuracy_where_returned": {
+     "estimate": -0.1951219512195122,
+     "ci_low": -0.32142857142857145,
+     "ci_high": -0.07692307692307687,
+     "questions": 41
+    },
+    "team_share_returned": 0.678082191780822,
+    "single_agent_share_returned": 0.5205479452054794
+   }
+  },
+  "error_classes": {
+   "team": {
+    "runs": 366,
+    "questions": 183,
+    "wrong_runs": 229,
+    "classes": {
+     "not_returned": {
+      "runs": 108,
+      "share_of_wrong_runs": {
+       "estimate": 0.47161572052401746,
+       "ci_low": 0.39206601976425764,
+       "ci_high": 0.5488396833250866,
+       "questions": 183
+      }
+     },
+     "returned_not_derived": {
+      "runs": 103,
+      "share_of_wrong_runs": {
+       "estimate": 0.4497816593886463,
+       "ci_low": 0.3765665764213635,
+       "ci_high": 0.5269723561736009,
+       "questions": 183
+      }
+     },
+     "reported_and_lost": {
+      "runs": 18,
+      "share_of_wrong_runs": {
+       "estimate": 0.07860262008733625,
+       "ci_low": 0.04583333333333333,
+       "ci_high": 0.11440677966101695,
+       "questions": 183
+      }
+     }
+    }
+   },
+   "single_agent": {
+    "runs": 366,
+    "questions": 183,
+    "wrong_runs": 235,
+    "classes": {
+     "not_returned": {
+      "runs": 151,
+      "share_of_wrong_runs": {
+       "estimate": 0.6425531914893617,
+       "ci_low": 0.5633774073009485,
+       "ci_high": 0.7195121951219512,
+       "questions": 183
+      }
+     },
+     "returned_not_derived": {
+      "runs": 84,
+      "share_of_wrong_runs": {
+       "estimate": 0.3574468085106383,
+       "ci_low": 0.2804878048780488,
+       "ci_high": 0.4366225926990514,
+       "questions": 183
+      }
+     }
+    }
+   }
+  },
+  "team_wrong_runs_with_part_returned": {
+   "runs": 121,
+   "reports_read": 30,
+   "reports_not_read": 91
+  }
+ },
+ "terra_collection": {
+  "model": "gpt-6.1-terra",
+  "reasoning": "on, effort medium",
+  "counts": {
+   "questions": 73,
+   "team_runs": 146,
+   "single_agent_runs": 146
+  },
+  "accuracy": {
+   "team_minus_single_agent": {
+    "estimate": 0.00684931506849315,
+    "ci_low": -0.04794520547945205,
+    "ci_high": 0.0547945205479452,
+    "questions": 73
+   },
+   "team_accuracy": 0.7397260273972602,
+   "single_agent_accuracy": 0.7328767123287672
+  },
+  "token_ratio": {
+   "estimate": 5.903793205481924,
+   "ci_low": 4.325078105181557,
+   "ci_high": 8.358685989508226,
+   "questions": 73
+  }
+ },
+ "earlier_collections": {
+  "model": "Qwen3.6-35B-A3B",
+  "reasoning": "off",
+  "error_classes": {
+   "team": {
+    "runs": 732,
+    "questions": 183,
+    "wrong_runs": 469,
+    "classes": {
+     "not_returned": {
+      "runs": 213,
+      "share_of_wrong_runs": {
+       "estimate": 0.4541577825159915,
+       "ci_low": 0.3808509453632185,
+       "ci_high": 0.5255326763259801,
+       "questions": 183
+      }
+     },
+     "returned_not_derived": {
+      "runs": 207,
+      "share_of_wrong_runs": {
+       "estimate": 0.44136460554371004,
+       "ci_low": 0.373649514632236,
+       "ci_high": 0.5095167978776862,
+       "questions": 183
+      }
+     },
+     "reported_and_lost": {
+      "runs": 49,
+      "share_of_wrong_runs": {
+       "estimate": 0.1044776119402985,
+       "ci_low": 0.0719825777117125,
+       "ci_high": 0.1417008089084988,
+       "questions": 183
+      }
+     }
+    }
+   },
+   "single_agent": {
+    "runs": 366,
+    "questions": 183,
+    "wrong_runs": 238,
+    "classes": {
+     "not_returned": {
+      "runs": 146,
+      "share_of_wrong_runs": {
+       "estimate": 0.6134453781512605,
+       "ci_low": 0.5309707199825194,
+       "ci_high": 0.6943231441048034,
+       "questions": 183
+      }
+     },
+     "returned_not_derived": {
+      "runs": 92,
+      "share_of_wrong_runs": {
+       "estimate": 0.3865546218487395,
+       "ci_low": 0.3056768558951965,
+       "ci_high": 0.46902928001748057,
+       "questions": 183
+      }
+     }
+    }
+   }
+  }
+ }
+}

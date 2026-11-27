@@ -1,0 +1,14 @@
+namespace: e002-software-main-v1
+board_selection: first_50_distinct_boards_after_pilot
+pilot_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+worker_counts: [2, 4]
+conditions: [serial, overlap, revalidate, disjoint, same_value_refresh]
+primary_contrast: overlap_minus_serial_at_four_workers
+primary_metric: task_fraction
+condition_order: seeded_per_block
+schedule_seed: board_seed
+model_seed: 42
+max_output_tokens: 1024
+fresh_quality_runs: 4
+bootstrap_samples: 10000
+bootstrap_seed: 20260915

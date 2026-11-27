@@ -1,0 +1,12 @@
+{
+  "memory_passes": 144,
+  "result_sha256": {
+    "input-hashes.json": "10eabe08a3879eb377269724570d12ce3baa757430d1e63ea4d35c40539fbc2b",
+    "memory.jsonl": "03344e1a564072b2d1dfb48047cfd0129e0043f7cd68b66c2e667089e984d99b",
+    "reconstruction-validation.json": "316b163895bea691e4d835fad6d8681903fa4e35dab10bb983894841bdfad9d4",
+    "summary.json": "12d0768894da28c0ad680107535d98a5575380b50ab7033edc7bb6532f54ffd7",
+    "timings.jsonl": "80ecb25825ae40fa683bc9c3ef54e381bbc5acfc72d2804a99399c79e73c6832"
+  },
+  "summary_recomputed": true,
+  "timed_invocations": 432
+}

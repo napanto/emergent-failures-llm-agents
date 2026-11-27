@@ -1,0 +1,473 @@
+% Bibliography of the thesis "Observing Emergent Behavior in Agentic AI".
+%
+% Entries are taken from the source's own metadata (arXiv API, Crossref,
+% publisher pages), never typed from memory. `make papers` re-checks every
+% arXiv identifier against the title arXiv serves. Keys follow
+% <firstauthor><year><keyword>. Preprints are cited as preprints until a
+% published version is verified.
+
+% ---- Failures, diagnosis and observability of agentic systems ------------
+
+@misc{cemri2025mast,
+  title      = {Why Do Multi-Agent {LLM} Systems Fail?},
+  author     = {Cemri, Mert and Pan, Melissa Z. and Yang, Shuyi and Agrawal, Lakshya A. and Chopra, Bhavya and Tiwari, Rishabh and Keutzer, Kurt and Parameswaran, Aditya and Klein, Dan and Ramchandran, Kannan and Zaharia, Matei and Gonzalez, Joseph E. and Stoica, Ion},
+  year       = {2025},
+  eprint     = {2503.13657},
+  eprinttype = {arxiv},
+}
+
+@misc{cemri2026adamast,
+  title      = {Fantastic Adaptive Taxonomies and How to Use Them},
+  author     = {Cemri, Mert and Cojocaru, Andrei and Pan, Melissa and Liu, Shu and Agarwal, Shubham and Krentsel, Alexander and Tang, Jay and Ramchandran, Kannan and Gonzalez, Joseph E. and Zaharia, Matei and Dimakis, Alex and Stoica, Ion},
+  year       = {2026},
+  eprint     = {2607.16387},
+  eprinttype = {arxiv},
+}
+
+@misc{deshpande2025trail,
+  title      = {{TRAIL}: Trace Reasoning and Agentic Issue Localization},
+  author     = {Deshpande, Darshan and Gangal, Varun and Mehta, Hersh and Krishnan, Jitin and Kannappan, Anand and Qian, Rebecca},
+  year       = {2025},
+  eprint     = {2505.08638},
+  eprinttype = {arxiv},
+}
+
+@misc{zhang2025whowhen,
+  title      = {Which Agent Causes Task Failures and When? {On} Automated Failure Attribution of {LLM} Multi-Agent Systems},
+  author     = {Zhang, Shaokun and Yin, Ming and Zhang, Jieyu and Liu, Jiale and Han, Zhiguang and Zhang, Jingyang and Li, Beibin and Wang, Chi and Wang, Huazheng and Chen, Yiran and Wu, Qingyun},
+  year       = {2025},
+  eprint     = {2505.00212},
+  eprinttype = {arxiv},
+}
+
+@misc{dong2024agentops,
+  title      = {{AgentOps}: Enabling Observability of {LLM} Agents},
+  author     = {Dong, Liming and Lu, Qinghua and Zhu, Liming},
+  year       = {2024},
+  eprint     = {2411.05285},
+  eprinttype = {arxiv},
+}
+
+@misc{he2025sentinelagent,
+  title      = {{SentinelAgent}: Graph-based Anomaly Detection in Multi-Agent Systems},
+  author     = {He, Xu and Wu, Di and Zhai, Yan and Sun, Kun},
+  year       = {2025},
+  eprint     = {2505.24201},
+  eprinttype = {arxiv},
+}
+
+@inproceedings{zheng2025agentsight,
+  title      = {{AgentSight}: System-Level Observability for {AI} Agents Using {eBPF}},
+  author     = {Zheng, Yusheng and Hu, Yanpeng and Yu, Tong and Quinn, Andi},
+  booktitle  = {Proceedings of the 4th Workshop on Practical Adoption Challenges of {ML} for Systems ({PACMI} '25)},
+  pages      = {110--115},
+  year       = {2025},
+  doi        = {10.1145/3766882.3767169},
+  eprint     = {2508.02736},
+  eprinttype = {arxiv},
+}
+
+@misc{khan2026concurrency,
+  title      = {Verified Detection and Prevention of Concurrency Anomalies in Multi-Agent Large Language Model Systems},
+  author     = {Khan, Sajjad},
+  year       = {2026},
+  eprint     = {2606.17182},
+  eprinttype = {arxiv},
+}
+
+@online{otel2026genai,
+  title        = {Semantic Conventions for Generative {AI} Systems},
+  author       = {{OpenTelemetry Authors}},
+  organization = {OpenTelemetry},
+  year         = {2026},
+  url          = {https://github.com/open-telemetry/semantic-conventions-genai/tree/0c87594975195608dc91b3f702e250a7b240c151},
+  urldate      = {2026-09-14},
+  note         = {Development snapshot; revision 0c87594975195608dc91b3f702e250a7b240c151},
+}
+
+% ---- Distributed tracing and data-intensive systems ----------------------
+
+@techreport{sigelman2010dapper,
+  title       = {Dapper, a Large-Scale Distributed Systems Tracing Infrastructure},
+  author      = {Sigelman, Benjamin H. and Barroso, Luiz Andr{\'e} and Burrows, Mike and Stephenson, Pat and Plakal, Manoj and Beaver, Donald and Jaspan, Saul and Shanbhag, Chandan},
+  institution = {Google},
+  number      = {dapper-2010-1},
+  year        = {2010},
+}
+
+@inproceedings{mace2015pivot,
+  title     = {Pivot Tracing: Dynamic Causal Monitoring for Distributed Systems},
+  author    = {Mace, Jonathan and Roelke, Ryan and Fonseca, Rodrigo},
+  booktitle = {Proceedings of the 25th Symposium on Operating Systems Principles ({SOSP} '15)},
+  pages     = {378--393},
+  year      = {2015},
+  doi       = {10.1145/2815400.2815415},
+}
+
+@book{kleppmann2017ddia,
+  title     = {Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems},
+  author    = {Kleppmann, Martin},
+  publisher = {O'Reilly Media},
+  year      = {2017},
+  isbn      = {978-1-449-37332-0},
+}
+
+% ---- Emergence and multi-agent risk --------------------------------------
+
+@article{otoole2017emergence,
+  title   = {Decentralised Detection of Emergence in Complex Adaptive Systems},
+  author  = {O'Toole, Eamonn and Nallur, Vivek and Clarke, Siobh{\'a}n},
+  journal = {ACM Transactions on Autonomous and Adaptive Systems},
+  volume  = {12},
+  number  = {1},
+  pages   = {1--31},
+  year    = {2017},
+  doi     = {10.1145/3019597},
+}
+
+@article{rosas2020emergence,
+  title   = {Reconciling Emergences: An Information-Theoretic Approach to Identify Causal Emergence in Multivariate Data},
+  author  = {Rosas, Fernando E. and Mediano, Pedro A. M. and Jensen, Henrik J. and Seth, Anil K. and Barrett, Adam B. and Carhart-Harris, Robin L. and Bor, Daniel},
+  journal = {PLOS Computational Biology},
+  volume  = {16},
+  number  = {12},
+  eid     = {e1008289},
+  year    = {2020},
+  doi     = {10.1371/journal.pcbi.1008289},
+}
+
+@misc{hammond2025risks,
+  title      = {Multi-Agent Risks from Advanced {AI}},
+  author     = {Hammond, Lewis and Chan, Alan and Clifton, Jesse and Hoelscher-Obermaier, Jason and Khan, Akbir and McLean, Euan and Smith, Chandler and Barfuss, Wolfram and Foerster, Jakob and Gaven{\v{c}}iak, Tom{\'a}{\v{s}} and Han, The Anh and Hughes, Edward and Kova{\v{r}}{\'i}k, Vojt{\v{e}}ch and Kulveit, Jan and Leibo, Joel Z. and Oesterheld, Caspar and Schroeder de Witt, Christian and Shah, Nisarg and Wellman, Michael and Bova, Paolo and Cimpeanu, Theodor and Ezell, Carson and Feuillade-Montixi, Quentin and Franklin, Matija and Kran, Esben and Krawczuk, Igor and Lamparth, Max and Lauffer, Niklas and Meinke, Alexander and Motwani, Sumeet and Reuel, Anka and Conitzer, Vincent and Dennis, Michael and Gabriel, Iason and Gleave, Adam and Hadfield, Gillian and Haghtalab, Nika and Kasirzadeh, Atoosa and Krier, S{\'e}bastien and Larson, Kate and Lehman, Joel and Parkes, David C. and Piliouras, Georgios and Rahwan, Iyad},
+  year       = {2025},
+  eprint     = {2502.14143},
+  eprinttype = {arxiv},
+  note       = {Cooperative AI Foundation, Technical Report 1},
+}
+
+@article{basiri2016chaos,
+  title   = {Chaos Engineering},
+  author  = {Basiri, Ali and Behnam, Niosha and de Rooij, Ruud and Hochstein, Lorin and Kosewski, Luke and Reynolds, Justin and Rosenthal, Casey},
+  journal = {IEEE Software},
+  volume  = {33},
+  number  = {3},
+  pages   = {35--41},
+  year    = {2016},
+  doi     = {10.1109/MS.2016.60},
+}
+
+% ---- Networked agents and the compute continuum --------------------------
+
+@software{eclypse,
+  title   = {{ECLYPSE}: An Edge-Cloud {Python} Platform for Simulated (and Emulated) Runtime Environments},
+  author  = {{ECLYPSE contributors}},
+  url     = {https://github.com/eclypse-org/eclypse},
+  urldate = {2026-09-11},
+}
+
+@misc{dazzi2026discovery,
+  title      = {Usable Agent Discovery for Decentralized {AI} Systems},
+  author     = {Dazzi, Patrizio and Carlini, Emanuele and Mordacchini, Matteo and Urso, Saul},
+  year       = {2026},
+  eprint     = {2604.23080},
+  eprinttype = {arxiv},
+}
+
+@misc{dazzi2026tradeoffs,
+  title      = {Trade-offs in Decentralized Agentic {AI} Discovery Across the Compute Continuum},
+  author     = {Dazzi, Patrizio and Carlini, Emanuele and Mordacchini, Matteo and Urso, Saul},
+  year       = {2026},
+  eprint     = {2605.11839},
+  eprinttype = {arxiv},
+}
+
+@article{dazzi2025iaia,
+  title   = {The {Internet of AI Agents (IAIA)}: A New Frontier in Networked and Distributed Intelligence},
+  author  = {Dazzi, Patrizio},
+  journal = {International Journal of Networked and Distributed Computing},
+  volume  = {13},
+  number  = {1},
+  eid     = {16},
+  year    = {2025},
+  doi     = {10.1007/s44227-025-00057-0},
+}
+
+@article{dazzi2026society,
+  title   = {From the {Internet of AI Agents} to the {Society of Agents}: A Manifesto for Governed Networked Intelligence},
+  author  = {Dazzi, Patrizio},
+  journal = {International Journal of Networked and Distributed Computing},
+  volume  = {14},
+  number  = {1},
+  eid     = {19},
+  year    = {2026},
+  doi     = {10.1007/s44227-026-00107-1},
+}
+
+% ---- Controlled diagnosis, attribution, and workload datasets -----------
+
+@misc{barke2026agentrx,
+  title      = {AgentRx: Diagnosing AI Agent Failures from Execution Trajectories},
+  author     = {Barke, Shraddha and Goyal, Arnav and Khare, Alind and Singh, Avaljot and Nath, Suman and Bansal, Chetan},
+  year       = {2026},
+  eprint     = {2602.02475},
+  eprinttype = {arxiv},
+}
+
+@misc{ge2025spectrum,
+  title      = {Who is Introducing the Failure? Automatically Attributing Failures of Multi-Agent Systems via Spectrum Analysis},
+  author     = {Ge, Yu and Xie, Linna and Li, Zhong and Pei, Yu and Zhang, Tian},
+  year       = {2025},
+  eprint     = {2509.13782},
+  eprinttype = {arxiv},
+}
+
+@misc{in2026multiperspective,
+  title      = {Rethinking Failure Attribution in Multi-Agent Systems: A Multi-Perspective Benchmark and Evaluation},
+  author     = {In, Yeonjun and Tanjim, Mehrab and Subramanian, Jayakumar and Kim, Sungchul and Bhattacharya, Uttaran and Kim, Wonjoong and Park, Sangwu and Sarkhel, Somdeb and Park, Chanyoung},
+  year       = {2026},
+  eprint     = {2603.25001},
+  eprinttype = {arxiv},
+}
+
+@misc{liu2026whowhenpro,
+  title      = {Who\&When Pro: Can LLMs Really Attribute Failures in AI Agents?},
+  author     = {Liu, Jiale and Xi, Huajun and Zhang, Shaokun and Zeng, Yifan and Yue, Tianwei and Wang, Chi and Kang, Jian and Wu, Qingyun and Wang, Huazheng},
+  year       = {2026},
+  eprint     = {2607.09996},
+  eprinttype = {arxiv},
+}
+
+@misc{lyu2026coagent,
+  title      = {CoAgent: Concurrency Control for Multi-Agent Systems},
+  author     = {Lyu, Hongtao and Zhang, Dingyan and Wu, Mingyu and Wei, Xingda and Chen, Haibo},
+  year       = {2026},
+  eprint     = {2606.15376},
+  eprinttype = {arxiv},
+}
+
+@article{trivedi2022musique,
+  title      = {MuSiQue: Multihop Questions via Single-hop Question Composition},
+  author     = {Trivedi, Harsh and Balasubramanian, Niranjan and Khot, Tushar and Sabharwal, Ashish},
+  year       = {2022},
+  journal    = {Transactions of the Association for Computational Linguistics},
+  volume     = {10},
+  pages      = {539--554},
+  doi        = {10.1162/tacl_a_00475},
+  eprint     = {2108.00573},
+  eprinttype = {arxiv},
+}
+
+@misc{wang2026hierarchical,
+  title      = {From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems},
+  author     = {Wang, Yawen and Wu, Wenjie and Wang, Junjie and Wang, Qing},
+  year       = {2026},
+  eprint     = {2602.23701},
+  eprinttype = {arxiv},
+}
+
+@inproceedings{yang2018hotpotqa,
+  title      = {HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering},
+  author     = {Yang, Zhilin and Qi, Peng and Zhang, Saizheng and Bengio, Yoshua and Cohen, William and Salakhutdinov, Ruslan and Manning, Christopher D.},
+  year       = {2018},
+  booktitle  = {Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing},
+  pages      = {2369--2380},
+  doi        = {10.18653/v1/D18-1259},
+  eprint     = {1809.09600},
+  eprinttype = {arxiv},
+}
+
+@misc{zhang2025agentracer,
+  title      = {AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?},
+  author     = {Zhang, Guibin and Wang, Junhao and Chen, Junjie and Zhou, Wangchunshu and Wang, Kun and Yan, Shuicheng},
+  year       = {2025},
+  eprint     = {2509.03312},
+  eprinttype = {arxiv},
+}
+
+@misc{zhang2026agentchaosbench,
+  title      = {When Agentic Executions Fail: Detecting and Localizing Runtime Faults from Telemetry},
+  author     = {Zhang, Chenkai and Li, Yiran and Tian, Yifang and Bachras, Michalis and Jacobsen, Hans-Arno},
+  year       = {2026},
+  eprint     = {2608.14680},
+  eprinttype = {arxiv},
+}
+
+@misc{zhang2026agentforesight,
+  title      = {AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems},
+  author     = {Zhang, Boxuan and Zhu, Jianing and Shi, Zeru and Liu, Dongfang and Tang, Ruixiang},
+  year       = {2026},
+  eprint     = {2605.08715},
+  eprinttype = {arxiv},
+}
+
+@misc{zhu2025agentdebug,
+  title      = {Where LLM Agents Fail and How They can Learn From Failures},
+  author     = {Zhu, Kunlun and Liu, Zijia and Li, Bingxuan and Tian, Muxin and Yang, Yingxuan and Zhang, Jiaxun and Han, Pengrui and Xie, Qipeng and Cui, Fuyang and Zhang, Weijia and Ma, Xiaoteng and Yu, Xiaodong and Ramesh, Gowtham and Wu, Jialian and Liu, Zicheng and Lu, Pan and Zou, James and You, Jiaxuan},
+  year       = {2025},
+  eprint     = {2509.25370},
+  eprinttype = {arxiv},
+}
+
+@inproceedings{zhu2026stepfinder,
+  title      = {StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems},
+  author     = {Zhu, Taiyu and Wu, Yifan and Jin, Weilin and Li, Ying and Huang, Gang},
+  year       = {2026},
+  booktitle  = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2},
+  pages      = {6946--6957},
+  doi        = {10.1145/3770855.3817991},
+  eprint     = {2606.03467},
+  eprinttype = {arxiv},
+}
+
+@inproceedings{balusu2026agenttelemetry,
+  title      = {AgentTelemetry: A Fault Detection Benchmark and Toolkit for LLM Agent Observability},
+  author     = {Balusu, Krishna Chaitanya},
+  year       = {2026},
+  booktitle  = {Proceedings of the 3rd ACM International Conference on AI-Powered Software},
+  pages      = {380--387},
+  doi        = {10.1145/3805760.3814931},
+}
+
+@article{efron1979bootstrap,
+  title      = {Bootstrap Methods: Another Look at the Jackknife},
+  author     = {Efron, B.},
+  year       = {1979},
+  journal    = {The Annals of Statistics},
+  volume     = {7},
+  number     = {1},
+  pages      = {1--26},
+  doi        = {10.1214/aos/1176344552},
+}
+
+@article{brown2001interval,
+  title      = {Interval Estimation for a Binomial Proportion},
+  author     = {Brown, Lawrence D. and Cai, T. Tony and DasGupta, Anirban},
+  year       = {2001},
+  journal    = {Statistical Science},
+  volume     = {16},
+  number     = {2},
+  pages      = {101--133},
+  doi        = {10.1214/ss/1009213286},
+}
+
+% ---- Retrieval and evaluation foundations -------------------------------
+
+@inproceedings{thakur2021beir,
+  title      = {{BEIR}: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models},
+  author     = {Thakur, Nandan and Reimers, Nils and R{\"u}ckl{\'e}, Andreas and Srivastava, Abhishek and Gurevych, Iryna},
+  booktitle  = {Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks},
+  volume     = {1},
+  year       = {2021},
+  url        = {https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/65b9eea6e1cc6bb9f0cd2a47751a186f-Abstract-round2.html},
+  eprint     = {2104.08663},
+  eprinttype = {arxiv},
+}
+
+@book{manning2008ir,
+  title     = {Introduction to Information Retrieval},
+  author    = {Manning, Christopher D. and Raghavan, Prabhakar and Sch{\"u}tze, Hinrich},
+  publisher = {Cambridge University Press},
+  year      = {2008},
+  isbn      = {0521865719},
+  url       = {https://nlp.stanford.edu/IR-book/information-retrieval-book.html},
+}
+
+% ---- Diagnosability, runtime verification, and component contracts -------
+
+@article{sampath1995diagnosability,
+  title   = {Diagnosability of Discrete-Event Systems},
+  author  = {Sampath, M. and Sengupta, R. and Lafortune, S. and Sinnamohideen, K. and Teneketzis, D.},
+  journal = {IEEE Transactions on Automatic Control},
+  volume  = {40},
+  number  = {9},
+  pages   = {1555--1575},
+  year    = {1995},
+  doi     = {10.1109/9.412626},
+}
+
+@article{bauer2011runtime,
+  title   = {Runtime Verification for {LTL} and {TLTL}},
+  author  = {Bauer, Andreas and Leucker, Martin and Schallhart, Christian},
+  journal = {ACM Transactions on Software Engineering and Methodology},
+  volume  = {20},
+  number  = {4},
+  eid     = {14},
+  pages   = {1--64},
+  year    = {2011},
+  doi     = {10.1145/2000799.2000800},
+}
+
+@article{leucker2020asynchronous,
+  title   = {Runtime Verification of Real-Time Event Streams under Non-Synchronized Arrival},
+  author  = {Leucker, Martin and S{\'a}nchez, C{\'e}sar and Scheffel, Torben and Schmitz, Malte and Schramm, Alexander},
+  journal = {Software Quality Journal},
+  volume  = {28},
+  number  = {2},
+  pages   = {745--787},
+  year    = {2020},
+  doi     = {10.1007/s11219-019-09493-y},
+}
+
+@inproceedings{dealfaro2001interfaces,
+  title     = {Interface Automata},
+  author    = {de Alfaro, Luca and Henzinger, Thomas A.},
+  booktitle = {Proceedings of the 8th European Software Engineering Conference Held Jointly with the 9th ACM SIGSOFT International Symposium on Foundations of Software Engineering},
+  pages     = {109--120},
+  year      = {2001},
+  doi       = {10.1145/503209.503226},
+}
+
+@article{chilton2014assumeguarantee,
+  title   = {Compositional Assume--Guarantee Reasoning for Input/Output Component Theories},
+  author  = {Chilton, Chris and Jonsson, Bengt and Kwiatkowska, Marta},
+  journal = {Science of Computer Programming},
+  volume  = {91},
+  pages   = {115--137},
+  year    = {2014},
+  doi     = {10.1016/j.scico.2013.12.010},
+}
+
+@misc{wu2023autogen,
+  title = {AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation},
+  author = {Wu, Qingyun and Bansal, Gagan and Zhang, Jieyu and Wu, Yiran and Li, Beibin and Zhu, Erkang and Jiang, Li and Zhang, Xiaoyun and Zhang, Shaokun and Liu, Jiale and Awadallah, Ahmed Hassan and White, Ryen W and Burger, Doug and Wang, Chi},
+  year = {2023},
+  eprint = {2308.08155},
+  eprinttype = {arxiv},
+  version = {2},
+}
+
+@misc{fourney2024magenticone,
+  title      = {{Magentic-One}: A Generalist {Multi-Agent} System for Solving Complex Tasks},
+  author     = {Adam Fourney and Gagan Bansal and Hussein Mozannar and Cheng Tan and Eduardo Salinas and Erkang Zhu and Friederike Niedtner and Grace Proebsting and Griffin Bassman and Jack Gerrits and Jacob Alber and Peter Chang and Ricky Loynd and Robert West and Victor Dibia and Ahmed Awadallah and Ece Kamar and Rafah Hosn and Saleema Amershi},
+  year       = {2024},
+  eprint     = {2411.04468},
+  eprinttype = {arxiv},
+}
+
+@software{microsoft2026agentframework,
+  title   = {Microsoft Agent Framework},
+  author  = {{Microsoft}},
+  version = {1.26.0},
+  date    = {2026-11-12},
+  url     = {https://pypi.org/project/agent-framework-core/1.26.0/},
+  urldate = {2026-11-24},
+  note    = {Python packages agent-framework-core 1.26.0, agent-framework-orchestrations 1.4.2 and agent-framework-openai 1.18.2},
+}
+
+@inproceedings{pham2026sealqa,
+  title      = {{SealQA}: Raising the Bar for Reasoning in {Search-Augmented} Language Models},
+  author     = {Thinh Pham and Nguyen Phan Nguyen and Pratibha Zunjare and Weiyuan Chen and Yu-Min Tseng and Tu Vu},
+  booktitle  = {International Conference on Learning Representations},
+  year       = {2026},
+  url        = {https://openreview.net/forum?id=zWb7ueH16c},
+  eprint     = {2506.01062},
+  eprinttype = {arxiv},
+}
+
+@online{microsoft2026magenticorchestration,
+  title        = {Microsoft Agent Framework Workflows Orchestrations -- Magentic},
+  organization = {Microsoft Learn},
+  date         = {2026-10-06},
+  url          = {https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/magentic},
+  urldate      = {2026-11-18},
+}

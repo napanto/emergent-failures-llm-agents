@@ -1,0 +1,6 @@
+plot_row,highlighted,exploratory,has_interval,accepted_before,accepted_after,pairs,before_ci_low,before_ci_high,model,reasoning
+2,1,1,0,86,0,94,,,Qwen3.6-35B-A3B,off
+4,0,0,1,32,0,94,0.242,0.447,gpt-6-luna,effort medium
+5,0,0,0,3,0,94,0.000,0.074,gpt-6.1-terra,effort medium
+6,0,0,0,0,1,94,,,gpt-6.1-sol,effort medium
+7,0,0,0,0,0,94,,,gpt-6-astra,effort low

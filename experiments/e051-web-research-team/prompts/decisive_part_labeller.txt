@@ -1,0 +1,18 @@
+You are annotating a question-answering benchmark. Below are a question, its reference answer, and ONE saved web page split into numbered parts of 1,500 characters.
+
+Task: say which parts of this page contain the information needed to derive the reference answer.
+
+Return a JSON object with exactly these keys:
+- "supports": "full" if this page alone contains enough information to derive the reference answer; "partial" if it contains some of the needed information but not all; "none" if it does not help.
+- "evidence_parts": the list of part numbers that a careful reader needs in order to derive the reference answer from this page (all rows of a table that must be counted or compared count as needed; at most 60 numbers; empty if "none").
+- "key_parts": the at most 3 part numbers that matter most (for a verbatim answer, the part that states it).
+- "answer_verbatim": true if the reference answer (or an obvious surface variant of it) is literally stated in the page as the answer to the question; false if it must be derived (counted, computed, compared, inferred).
+- "derivation": one of "verbatim", "count", "compare_or_rank", "compute", "false_premise_or_negation", "multi_step", "other".
+- "needs_other_pages": true if deriving the reference answer certainly also needs facts that are not in this page.
+- "note": at most 25 words.
+
+QUESTION: {question}
+REFERENCE ANSWER: {answer}
+
+PAGE ({n} parts){trunc}:
+{page}

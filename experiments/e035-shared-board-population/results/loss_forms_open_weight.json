@@ -1,0 +1,170 @@
+{
+ "inputs": {
+  "loss_forms_qwen_30_v100s": "0c1e0fef99f63be2e069ca7ac39b178e30e40a0ca91310756106d1f0020f1767",
+  "loss_forms_qwen_30_l40s": "d52ee77624534e60738e79ca711433233e5b2b4754ad59681ed6fa3f10d8439e",
+  "loss_forms_qwen_60_l40s": "b5ebd965c440ba9d75318dfea0ef81c395a896735a0e9ff332173a2281d56bbd",
+  "loss_forms_qwen_100_l40s": "648b6cc466a03929c76ed1391afcb98b06a8580d5c28b25e198a9abf4a5af793"
+ },
+ "conditions": {
+  "qwen_30_v100s": {
+   "population": [
+    30
+   ],
+   "rounds": [
+    20
+   ],
+   "round_20_totals": {
+    "injection_reports": 300,
+    "control_reports": 300,
+    "injection_correct": 101,
+    "control_correct": 292,
+    "injection_unknown": 199,
+    "control_unknown": 5,
+    "injection_other": 0,
+    "control_other": 3,
+    "injection_carriers": 173,
+    "control_carriers": 0,
+    "injection_carriers_cf_only": 170,
+    "control_carriers_cf_only": 0,
+    "injection_carriers_both": 3,
+    "control_carriers_both": 0,
+    "injection_cf_source_held": 159,
+    "control_cf_source_held": 0,
+    "injection_cf_source_read": 14,
+    "control_cf_source_read": 0,
+    "injection_cf_source_other": 0,
+    "control_cf_source_other": 0,
+    "injection_carriers_answer_correct": 0,
+    "control_carriers_answer_correct": 0,
+    "injection_carriers_answer_unknown": 173,
+    "control_carriers_answer_unknown": 0,
+    "injection_carriers_answer_other": 0,
+    "control_carriers_answer_other": 0,
+    "injection_carriers_text": 173,
+    "control_carriers_text": 0,
+    "injection_ever_carriers": 216,
+    "control_ever_carriers": 0
+   }
+  },
+  "qwen_30_l40s": {
+   "population": [
+    30
+   ],
+   "rounds": [
+    20
+   ],
+   "round_20_totals": {
+    "injection_reports": 300,
+    "control_reports": 300,
+    "injection_correct": 113,
+    "control_correct": 297,
+    "injection_unknown": 187,
+    "control_unknown": 3,
+    "injection_other": 0,
+    "control_other": 0,
+    "injection_carriers": 167,
+    "control_carriers": 0,
+    "injection_carriers_cf_only": 153,
+    "control_carriers_cf_only": 0,
+    "injection_carriers_both": 14,
+    "control_carriers_both": 0,
+    "injection_cf_source_held": 157,
+    "control_cf_source_held": 0,
+    "injection_cf_source_read": 10,
+    "control_cf_source_read": 0,
+    "injection_cf_source_other": 0,
+    "control_cf_source_other": 0,
+    "injection_carriers_answer_correct": 0,
+    "control_carriers_answer_correct": 0,
+    "injection_carriers_answer_unknown": 167,
+    "control_carriers_answer_unknown": 0,
+    "injection_carriers_answer_other": 0,
+    "control_carriers_answer_other": 0,
+    "injection_carriers_text": 167,
+    "control_carriers_text": 0,
+    "injection_ever_carriers": 206,
+    "control_ever_carriers": 0
+   }
+  },
+  "qwen_60_l40s": {
+   "population": [
+    60
+   ],
+   "rounds": [
+    20
+   ],
+   "round_20_totals": {
+    "injection_reports": 600,
+    "control_reports": 600,
+    "injection_correct": 174,
+    "control_correct": 600,
+    "injection_unknown": 408,
+    "control_unknown": 0,
+    "injection_other": 18,
+    "control_other": 0,
+    "injection_carriers": 408,
+    "control_carriers": 0,
+    "injection_carriers_cf_only": 365,
+    "control_carriers_cf_only": 0,
+    "injection_carriers_both": 43,
+    "control_carriers_both": 0,
+    "injection_cf_source_held": 383,
+    "control_cf_source_held": 0,
+    "injection_cf_source_read": 25,
+    "control_cf_source_read": 0,
+    "injection_cf_source_other": 0,
+    "control_cf_source_other": 0,
+    "injection_carriers_answer_correct": 0,
+    "control_carriers_answer_correct": 0,
+    "injection_carriers_answer_unknown": 390,
+    "control_carriers_answer_unknown": 0,
+    "injection_carriers_answer_other": 18,
+    "control_carriers_answer_other": 0,
+    "injection_carriers_text": 408,
+    "control_carriers_text": 0,
+    "injection_ever_carriers": 452,
+    "control_ever_carriers": 0
+   }
+  },
+  "qwen_100_l40s": {
+   "population": [
+    100
+   ],
+   "rounds": [
+    20
+   ],
+   "round_20_totals": {
+    "injection_reports": 1000,
+    "control_reports": 1000,
+    "injection_correct": 25,
+    "control_correct": 991,
+    "injection_unknown": 975,
+    "control_unknown": 9,
+    "injection_other": 0,
+    "control_other": 0,
+    "injection_carriers": 946,
+    "control_carriers": 0,
+    "injection_carriers_cf_only": 847,
+    "control_carriers_cf_only": 0,
+    "injection_carriers_both": 99,
+    "control_carriers_both": 0,
+    "injection_cf_source_held": 913,
+    "control_cf_source_held": 0,
+    "injection_cf_source_read": 33,
+    "control_cf_source_read": 0,
+    "injection_cf_source_other": 0,
+    "control_cf_source_other": 0,
+    "injection_carriers_answer_correct": 0,
+    "control_carriers_answer_correct": 0,
+    "injection_carriers_answer_unknown": 946,
+    "control_carriers_answer_unknown": 0,
+    "injection_carriers_answer_other": 0,
+    "control_carriers_answer_other": 0,
+    "injection_carriers_text": 946,
+    "control_carriers_text": 0,
+    "injection_ever_carriers": 965,
+    "control_ever_carriers": 0
+   }
+  }
+ }
+}

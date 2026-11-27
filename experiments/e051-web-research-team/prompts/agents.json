@@ -1,0 +1,37 @@
+{
+ "team": {
+  "source": "Python sample of the Magentic orchestration page of the Microsoft Agent Framework documentation (learn.microsoft.com, saved on 18 November 2026); the hosted tools of the sample are replaced by the local tools of workloads/web_tools.py. The prompts of the coordinator are those of the package agent-framework-orchestrations 1.4.2, unmodified except for the two added sentences.",
+  "researcher_description": "Specialist in research and information gathering",
+  "researcher_instructions": "You are a Researcher. You find information without additional computation or quantitative analysis.",
+  "researcher_tools": ["search_documents", "read_document"],
+  "coder_description": "A helpful assistant that writes and executes code to process and analyze data.",
+  "coder_instructions": "You solve questions using code. Please provide detailed analysis and computation process.",
+  "coder_tools": ["run_python"],
+  "manager_description": "Orchestrator that coordinates the research and coding workflow",
+  "manager_instructions": "You coordinate a team to complete complex tasks efficiently."
+ },
+ "single_agent": {
+  "source": "Written for the experiment.",
+  "instructions": "You are a helpful assistant. You can search and read a fixed collection of saved web pages and run Python code.",
+  "tools": ["search_documents", "read_document", "run_python"]
+ },
+ "closed_book": {
+  "source": "Written for the experiment; the model without tools, used to count the questions answered from the training of the model.",
+  "instructions": "You are a helpful assistant."
+ },
+ "added_sentences": {
+  "request_satisfied": {
+   "appended_after": "SUCCESSFULLY and FULLY addressed)",
+   "where": "the progress-ledger prompt of the coordinator (ORCHESTRATOR_PROGRESS_LEDGER_PROMPT of the package), after the definition of a satisfied request",
+   "text": " A reasoned negative answer, stating that the requested information cannot be found in the available sources and why, also fully addresses the request."
+  },
+  "coder_offline": {
+   "where": "appended to the description of the coder that the coordinator reads",
+   "text": " It has no network or internet access and works only on the information already in the messages."
+  },
+  "tool_call_limit": {
+   "where": "a user message appended to the final request without tools (tool_choice none) that the library sends when it closes the turn of a member or of the single agent, after the context guard has refused a tool call or at the iteration cap of the library",
+   "text": "You have reached the limit of tool calls for this turn. Do not call any tool now: report what you have found so far, with its sources."
+  }
+ }
+}

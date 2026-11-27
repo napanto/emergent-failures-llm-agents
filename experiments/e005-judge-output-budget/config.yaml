@@ -1,0 +1,9 @@
+protocol_version: 1
+model: gpt-6-astra
+reasoning_effort: max
+output_cap: 8192
+reference_output_cap: 4096
+replicates: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+max_workers: 60
+start_interval_seconds: 0.1
+token_admission_per_minute: 1600000

@@ -1,0 +1,12 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "medium",
+ "tier": "default",
+ "prompt_cache_options": {
+  "mode": "implicit"
+ },
+ "port": 8461,
+ "max_output_tokens": 16384,
+ "tier_note": "standard (default) tier in every arm and for every question; the Flex tier was not used (it answered HTTP 429 flex_unavailable)",
+ "cache_note": "implicit: the provider places the cache point at the end of the last admitted message; the same rule in the three arms"
+}

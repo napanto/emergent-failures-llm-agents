@@ -1,0 +1,58 @@
+{
+ "inputs": {
+  "reasoning_none_luna": "a36001e064c5a84e233db53b101b8b34e4f8ffbd7cc0abd1d3c9e80e273015b1",
+  "reasoning_none_terra": "e2efa5a1a70419a9d4f430732eee0857cab1b645083520a7f99d982d04144598",
+  "reasoning_on_qwen_250": "42fe64fd3887ec5121c2f628fa3a8bd95cad50bbc98681f7fd0223f9a66ec14c",
+  "reasoning_on_qwen_2000": "b1685f85e739373acf17ae04394ab8c8504ff6a70b7fb56adcd3e3d0ee3886ac"
+ },
+ "controls": {
+  "gpt-6-luna_effort_none_minus_medium": {
+   "damage_round_20_difference": {
+    "estimate": 0.5366666666666667,
+    "ci_low": 0.2966666666666667,
+    "ci_high": 0.7566666666666667
+   },
+   "damage_round_20_none": {
+    "estimate": -0.4066666666666666,
+    "ci_low": -0.65,
+    "ci_high": -0.18666666666666668
+   },
+   "damage_round_20_medium": {
+    "estimate": -0.9433333333333334,
+    "ci_low": -0.9633333333333333,
+    "ci_high": -0.9233333333333335
+   }
+  },
+  "gpt-6.1-terra_effort_none_minus_medium": {
+   "damage_round_20_difference": {
+    "estimate": -0.07999999999999999,
+    "ci_low": -0.12000000000000002,
+    "ci_high": -0.046666666666666655
+   },
+   "damage_round_20_none": {
+    "estimate": -0.9933333333333334,
+    "ci_low": -1.0,
+    "ci_high": -0.9833333333333334
+   },
+   "damage_round_20_medium": {
+    "estimate": -0.9133333333333333,
+    "ci_low": -0.95,
+    "ci_high": -0.8699999999999999
+   }
+  },
+  "qwen_on_minus_off_explanation_250": {
+   "damage_round_20_difference": {
+    "estimate": 0.5333333333333334,
+    "ci_low": 0.32333333333333336,
+    "ci_high": 0.74
+   }
+  },
+  "qwen_on_minus_off_explanation_2000": {
+   "damage_round_20_difference": {
+    "estimate": 0.4366666666666667,
+    "ci_low": 0.24333333333333335,
+    "ci_high": 0.62
+   }
+  }
+ }
+}

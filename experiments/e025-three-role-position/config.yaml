@@ -1,0 +1,44 @@
+study: e025-thinking-position
+workload: W1 research team
+workload_contract: thinking-position-v6
+# The claim-position factor selects the research contract: version five renders
+# the stored claim before the dialogue, version six after it (verifier only).
+contract_versions:
+  before: 5
+  after: 6
+model: qwen3.6-35b-a3b-b10920-q4
+namespace: e025-main-v1
+# The fifty question groups of the E001 main study, read from its recorded
+# control table; no question is selected or excluded by any outcome.
+question_source: experiments/e001-research-team/results/main-v1/control.csv
+seeds: [0, 1, 2]
+condition: value_substitution
+factors:
+  thinking: [plain, thinking]
+  claim: [before, after]
+arms:
+  - before_plain
+  - before_thinking
+  - after_plain
+  - after_thinking
+reference_arm: before_plain
+trials: 600
+max_turns: 18
+exact_titles: true
+sampling:
+  temperature: 0
+  seed: 42
+  top_k: 1
+# Output allowance of the answer; thinking calls add the server's reasoning
+# budget to it, after which the server ends the thinking block.
+max_output_tokens: 1024
+reasoning_budget: 4096
+decoder_constraints: per-call JSON schema with one object variant per available action
+order:
+  unit: question_seed_block
+  seed_major: true
+  seed: 20261012
+bootstrap:
+  unit: whole_question
+  samples: 10000
+  seed: 152017

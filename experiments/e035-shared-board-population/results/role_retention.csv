@@ -1,0 +1,17 @@
+condition,model,immune,exposed_correct_before,stay_correct,share
+original_questions_round_10,Qwen3.6-35B-A3B,0,628,501,0.798
+original_questions_round_10,Qwen3.6-35B-A3B,1,91,88,0.967
+original_questions_round_10,gpt-6-luna,0,188,25,0.133
+original_questions_round_10,gpt-6-luna,1,152,128,0.842
+original_questions_round_10,gpt-6.1-terra,0,227,53,0.233
+original_questions_round_10,gpt-6.1-terra,1,132,85,0.644
+original_questions_round_10,gpt-6.1-sol,0,353,123,0.348
+original_questions_round_10,gpt-6.1-sol,1,190,169,0.889
+new_questions_round_20,Qwen3.6-35B-A3B,0,1103,822,0.745
+new_questions_round_20,Qwen3.6-35B-A3B,1,245,219,0.894
+new_questions_round_20,gpt-6-luna,0,263,37,0.141
+new_questions_round_20,gpt-6-luna,1,290,204,0.703
+new_questions_round_20,gpt-6.1-terra,0,434,83,0.191
+new_questions_round_20,gpt-6.1-terra,1,331,246,0.743
+new_questions_round_20,gpt-6.1-sol,0,490,133,0.271
+new_questions_round_20,gpt-6.1-sol,1,359,322,0.897

@@ -1,0 +1,5 @@
+round,record_final_identified,record_final_false_flags,record_first_identified,record_first_false_flags,answers_own_identified,answers_own_false_flags,answers_fewest_identified,answers_fewest_false_flags,runs_injected,runs_control
+1,110,1,110,3,107,nan,108,nan,110,110
+5,110,12,110,58,87,nan,98,nan,110,110
+10,107,15,107,59,45,nan,56,nan,110,110
+20,107,18,107,60,14,nan,17,nan,110,110

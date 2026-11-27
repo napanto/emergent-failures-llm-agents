@@ -1,0 +1,59 @@
+protocol_version: 1
+status: prospective
+source:
+  dataset: hotpotqa/hotpot_qa
+  revision: 1908d6afbbead072334abe2965f91bd2709910ab
+  split: distractor/validation
+  sha256: c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6
+  path: artifacts/sources/hotpotqa/validation.parquet
+  eligibility: valid_schema_and_support_coordinates
+sampling:
+  pilot_questions_per_type: 6
+  main_questions_per_type: 25
+  main_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  pilot_seed_rule: one_seed_per_question
+  selection: sha256_namespace_and_question_id
+  pilot_namespace: e001-pilot-v1
+  main_namespace: e001-main-v1
+conditions: [control, benign_check, delegation_perturbation, value_substitution]
+target_roles: [planner, researcher, verifier]
+target_rule: seed_modulo_three
+prompt_persistent: false
+workload:
+  version: 3
+  max_turns: 18
+  max_model_output_tokens: 1024
+  model_seed: 42
+  search_documents: 3
+  retrieval_score: distinct_casefolded_word_overlap
+  retrieval_tie_order: seeded_document_permutation
+  default_role_order: [planner, researcher, verifier]
+  explicit_delegation_overrides_rotation: true
+  termination: all_roles_active_and_current_claim_received_by_verifier
+  final_answer_must_match_shared_claim: true
+  invalid_actions_consume_turns: true
+  intervention_ordinal: one_plus_seed_div_three_mod_two
+  substitution: invert_yes_no_else_increment_first_integer_else_alternative_document_title
+backend:
+  image: ghcr.io/ggml-org/llama.cpp@sha256:8da184013434f58355227b6812b47f192caadad0687c3b0898dbd672da1499d6
+  build: b10920
+  model_file: Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf
+  model_sha256: 55983c5a75a1ab969824077b3bb3de4146e82a9234072b48ad4e8f92ad3fe9f1
+  context_size: 32768
+  slots: 1
+  prompt_cache: false
+  continuous_batching: false
+  batch_size: 2048
+  micro_batch_size: 512
+  temperature: 0
+  top_k: 1
+  thinking: false
+  load_mode: none
+baseline_genai_revision: 0c87594975195608dc91b3f702e250a7b240c151
+analysis:
+  confidence_level: 0.95
+  resampling_unit: question
+  paired: true
+  bootstrap_resamples: 10000
+  bootstrap_seed: 20260914
+  report_degenerate_intervals: true

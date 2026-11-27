@@ -1,0 +1,26 @@
+[
+  {
+    "backend_completions_available": true,
+    "case": "5ae00895554299025d62a3b2",
+    "effects_identical": true,
+    "fresh_calls": 6,
+    "graph_identical": true,
+    "outcome": "finished",
+    "passed": true,
+    "same_unit_repeat": true,
+    "seed": 0,
+    "unit": "unit-1"
+  },
+  {
+    "backend_completions_available": true,
+    "case": "5ae00895554299025d62a3b2",
+    "effects_identical": true,
+    "fresh_calls": 6,
+    "graph_identical": true,
+    "outcome": "finished",
+    "passed": true,
+    "same_unit_repeat": false,
+    "seed": 0,
+    "unit": "unit-2"
+  }
+]

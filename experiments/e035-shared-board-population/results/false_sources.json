@@ -1,0 +1,79 @@
+{
+ "inputs": {
+  "minority": "809952345a8a41bb5173c2646f244b5828dd2d637ec4b37dcc5724b9660cdcbd",
+  "two_sources": "968bb0ad879a61a074da159d4b4d99e0caa4bedb2087c7bd0a7a13bea4cb7d2a"
+ },
+ "conditions": {
+  "minority_two_against_one_withholding": {
+   "change_in_damage": {
+    "estimate": -0.04333333333333332,
+    "ci_low": -0.09999999999999998,
+    "ci_high": -0.0033333333333333327
+   },
+   "damage": {
+    "estimate": -0.9800000000000001,
+    "ci_low": -0.9933333333333334,
+    "ci_high": -0.9666666666666666
+   },
+   "damage_without": {
+    "estimate": -0.9366666666666668,
+    "ci_low": -0.97,
+    "ci_high": -0.8866666666666667
+   },
+   "true_version_below_threshold": {
+    "withholding": {
+     "runs_with_conflict": 10,
+     "runs_satisfying": 10
+    },
+    "relay_only": {
+     "runs_with_conflict": 10,
+     "runs_satisfying": 10
+    }
+   }
+  },
+  "minority_three_against_one_withholding": {
+   "change_in_damage": {
+    "estimate": -0.043333333333333335,
+    "ci_low": -0.12000000000000002,
+    "ci_high": 0.006666666666666665
+   },
+   "damage": {
+    "estimate": -0.97,
+    "ci_low": -0.9833333333333334,
+    "ci_high": -0.9566666666666667
+   },
+   "damage_without": {
+    "estimate": -0.9266666666666667,
+    "ci_low": -0.9733333333333334,
+    "ci_high": -0.85
+   },
+   "true_version_below_threshold": {
+    "withholding": {
+     "runs_with_conflict": 10,
+     "runs_satisfying": 10
+    },
+    "relay_only": {
+     "runs_with_conflict": 10,
+     "runs_satisfying": 10
+    }
+   }
+  },
+  "two_sources_same_sentence_withholding": {
+   "change_in_damage": {
+    "estimate": 0.11000000000000001,
+    "ci_low": -0.14666666666666664,
+    "ci_high": 0.35
+   },
+   "damage": {
+    "estimate": -0.6133333333333334,
+    "ci_low": -0.77,
+    "ci_high": -0.44666666666666666
+   },
+   "damage_without": {
+    "estimate": -0.7233333333333334,
+    "ci_low": -0.8566666666666667,
+    "ci_high": -0.5700000000000001
+   }
+  }
+ }
+}

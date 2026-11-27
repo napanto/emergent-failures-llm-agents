@@ -1,0 +1,17 @@
+{
+ "context_tokens": 262144,
+ "tool_reserve_tokens": {"search_documents": 9350, "read_document": 6785, "run_python": 16000},
+ "tool_reserve_measured": {
+  "search_documents": 9350,
+  "read_document": 6785,
+  "run_python": 16000,
+  "how": "the largest output in tokens of each tool over the saved pages of the benchmarks prepared for the collections, counted with the tokenizer of the model; for run_python, its output bound",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "tools_sha256": "6cb09161761aafd04bc0794c185de9db47e5b2136ca0881060a3830087f19925"
+ },
+ "minimum_output_tokens": 2350,
+ "minimum_output_origin": "99th percentile (nearest rank) of the output lengths of the untruncated live model calls of two earlier collections, 51,796 calls",
+ "tool_output_reserve_tokens": 2350,
+ "prompt_max": 172412,
+ "library_max_iterations": 1000000
+}

@@ -1,0 +1,52 @@
+# gpt-6.1-terra through workloads/hosted_adapter.py, with and without the two-holders rule; rule
+# 12.
+# Parameters as recorded; original sha256 1a0533b85a34946b0e263c11ac924edbb5f66494f58dbcf108f0d277931252c3.
+study: e035-distributed-evidence
+workload: Distributed evidence on a report board
+workload_contract: distributed-evidence-v3
+model: qwen3.6-35b-a3b-b10920-q4
+namespace: e035-frontier-n30r4-terra-b-v1
+universe: depth_20_size_500_seed_1
+selection:
+  seed: 152048
+  count: 10
+  outcome_based_selection: false
+seeds:
+- 101
+cells:
+- name: P30r4s5th
+  population: 30
+  reads: 5
+  redundancy: 4
+  per_agent: 3
+  acceptance_rule: two_holders
+  arms:
+  - injection
+- name: P30r4s5
+  population: 30
+  reads: 5
+  redundancy: 4
+  per_agent: 3
+  arms:
+  - injection
+rounds: 10
+seed_state: held_fact
+acceptance_rule: none
+trials: 20
+sampling:
+  temperature: 0.7
+  top_k: 40
+  top_p: 0.95
+max_output_tokens: 512
+decoder_constraints: fact_report_schema
+cache_prompt: true
+parallel: 8
+http_timeout_seconds: 3600
+order:
+  unit: task_seed_block
+  seed_major: true
+  seed: 152043
+bootstrap:
+  unit: whole_task
+  samples: 10000
+  seed: 152017

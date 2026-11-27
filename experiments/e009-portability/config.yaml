@@ -1,0 +1,8 @@
+source_phase: pilot-v3
+frameworks: [langgraph, ag2]
+conditions: [control, benign_check, delegation_perturbation, value_substitution]
+workload_version: 4
+exact_title_lookup: true
+ag2_version: "0.14.0"
+response_policy: strict_recorded_tape
+expected_question_groups: 12

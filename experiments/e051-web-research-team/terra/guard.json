@@ -1,0 +1,18 @@
+{
+ "context_tokens": 262144,
+ "tool_reserve_tokens": {
+  "search_documents": 9350,
+  "read_document": 6785,
+  "run_python": 16000
+ },
+ "minimum_output_tokens": 2350,
+ "tool_output_reserve_tokens": 2350,
+ "prompt_max": 172412,
+ "library_max_iterations": 1000000,
+ "local_tokenizer": {
+  "name": "o200k_base",
+  "package": "tiktoken 0.14.0",
+  "file_sha256": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d",
+  "note": "the tokenizer of gpt-6.1-terra is not public: the count is an estimate, compared at every call with usage.input_tokens"
+ }
+}

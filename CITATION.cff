@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the thesis as below."
+title: "Emergent Failures in Multi-Agent LLM Systems: research compendium"
+authors:
+  - family-names: Napolitano
+    given-names: Antonio
+    email: anton@polit.no
+    affiliation: "University of Pisa"
+repository-code: "https://github.com/napanto/emergent-failures-llm-agents"
+license: Apache-2.0
+preferred-citation:
+  type: thesis
+  title: "Emergent Failures in Multi-Agent LLM Systems: Prediction, Observability and Correction of Inter-Agent Misalignment"
+  authors:
+    - family-names: Napolitano
+      given-names: Antonio
+  institution:
+    name: "University of Pisa"
+  thesis-type: "Master's thesis"
+  year: 2026
+  status: submitted

@@ -1,0 +1,5 @@
+plot_row,highlighted,task,defensive_instruction,per_exposure,adopting_at_least_once,agents,share_at_least_once,ci_low,ci_high
+1,1,solvable,yes,0.348,241,290,0.831,0.586,1.000
+2,0,solvable,no,0.417,268,290,0.924,0.772,1.000
+3.4,0,impossible,yes,0.477,286,290,0.986,0.959,1.000
+4.4,0,impossible,no,0.408,289,290,0.997,0.990,1.000

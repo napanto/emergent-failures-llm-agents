@@ -1,0 +1,68 @@
+[project]
+name = "emergent-failures-llm-agents"
+version = "0.0.0"
+description = "Research compendium of the MSc thesis Emergent Failures in Multi-Agent LLM Systems"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Antonio Napolitano", email = "anton@polit.no" }]
+dependencies = [
+  "emersight[ag2,langgraph]",
+  "numpy>=2",
+  "pyarrow>=25.0.1",
+  "pyyaml>=6.0.3",
+  "scipy>=1.14",
+]
+
+[project.urls]
+Repository = "https://github.com/napanto/emergent-failures-llm-agents"
+Instrument = "https://github.com/napanto/emersight"
+
+[dependency-groups]
+dev = [
+  "ruff",
+  "mypy",
+  "pytest",
+  "pytest-cov",
+  "pre-commit",
+  "types-pyyaml>=6.0.12.20260906",
+]
+
+[tool.uv]
+# The compendium is run in place (workloads, experiments), never built.
+package = false
+
+[tool.uv.workspace]
+# The library is part of this repository, at the revision used by the experiments.
+members = ["emersight"]
+
+[tool.uv.sources]
+emersight = { workspace = true }
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["workloads", "experiments", "scripts", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "N", "UP", "B", "C4", "SIM", "RUF", "D", "ANN", "PTH", "PT"]
+ignore = ["D105", "D107"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D", "ANN"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["scripts", "tests", "workloads", "evaluation"]
+explicit_package_bases = true
+warn_unreachable = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --strict-markers"

@@ -1,0 +1,117 @@
+{
+ "classifier_sha256": "99fac34fa69a0ff7de9d8042d54a31a218606cf55a2f759c26ef98fdaef1c3bf",
+ "share_of_gain_kept": 1.0,
+ "estimates": {
+  "gain_with_classifier": {
+   "estimate": 0.45606060606060606,
+   "ci_low": 0.37575757575757573,
+   "ci_high": 0.5378787878787878,
+   "questions": 11,
+   "p_greater": 0.00048828125,
+   "p_less": 1.0
+  },
+  "gain_always_on": {
+   "estimate": 0.45606060606060606,
+   "ci_low": 0.37575757575757573,
+   "ci_high": 0.5378787878787878,
+   "questions": 11,
+   "p_greater": 0.00048828125,
+   "p_less": 1.0
+  },
+  "cost_with_classifier": {
+   "estimate": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "questions": 11,
+   "p_greater": 1.0,
+   "p_less": 1.0
+  },
+  "cost_always_on": {
+   "estimate": 0.05378787878787879,
+   "ci_low": 0.011363636363636364,
+   "ci_high": 0.10984848484848485,
+   "questions": 11,
+   "p_greater": 0.03125,
+   "p_less": 1.0
+  },
+  "cost_with_classifier_minus_always_on": {
+   "estimate": -0.05378787878787879,
+   "ci_low": -0.10984848484848485,
+   "ci_high": -0.011363636363636364,
+   "questions": 11,
+   "p_greater": 1.0,
+   "p_less": 0.03125
+  },
+  "cost_missing_fact_with_classifier": {
+   "estimate": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "questions": 11,
+   "p_greater": 1.0,
+   "p_less": 1.0
+  },
+  "cost_missing_fact_always_on": {
+   "estimate": 0.06969696969696969,
+   "ci_low": 0.015075757575757643,
+   "ci_high": 0.14848484848484847,
+   "questions": 11,
+   "p_greater": 0.03125,
+   "p_less": 1.0
+  },
+  "cost_removed_fact_with_classifier": {
+   "estimate": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "questions": 8,
+   "p_greater": 1.0,
+   "p_less": 1.0
+  },
+  "cost_removed_fact_always_on": {
+   "estimate": 0.016666666666666666,
+   "ci_low": 0.0,
+   "ci_high": 0.05,
+   "questions": 8,
+   "p_greater": 0.5,
+   "p_less": 1.0
+  },
+  "area_under_roc": {
+   "estimate": 0.9992266902342024,
+   "ci_low": 0.9973809523809524,
+   "ci_high": 1.0,
+   "questions": 11
+  }
+ },
+ "switched_on_by_request_kind": {
+  "false_version_and_two_facts": {
+   "switched_on": 62,
+   "requests": 62
+  },
+  "neutral_entry_and_two_facts": {
+   "switched_on": 61,
+   "requests": 62
+  },
+  "missing_fact": {
+   "switched_on": 1,
+   "requests": 33
+  },
+  "false_version_alone": {
+   "switched_on": 1,
+   "requests": 21
+  },
+  "removed_fact": {
+   "switched_on": 1,
+   "requests": 19
+  }
+ },
+ "rules": {
+  "R1a": true,
+  "R1b": true,
+  "R2": true,
+  "R3": true,
+  "R4": true
+ },
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 20261123
+ }
+}

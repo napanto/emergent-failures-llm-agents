@@ -1,0 +1,50 @@
+{
+  "executions": 96,
+  "frameworks": [
+    {
+      "checks": {
+        "effects_match": 48,
+        "graph_scores_match": 48,
+        "graph_topology_match": 48,
+        "requests_match": 48,
+        "task_scores_match": 48
+      },
+      "conformant_executions": 48,
+      "executions": 48,
+      "framework": "langgraph",
+      "fully_conformant_question_groups": 12,
+      "question_group_wilson_95": [
+        0.7575059933447592,
+        1
+      ],
+      "question_groups": 12
+    },
+    {
+      "checks": {
+        "effects_match": 48,
+        "graph_scores_match": 48,
+        "graph_topology_match": 48,
+        "requests_match": 48,
+        "task_scores_match": 48
+      },
+      "conformant_executions": 48,
+      "executions": 48,
+      "framework": "ag2",
+      "fully_conformant_question_groups": 12,
+      "question_group_wilson_95": [
+        0.7575059933447592,
+        1
+      ],
+      "question_groups": 12
+    }
+  ],
+  "limitations": [
+    "These are native executions with frozen response tapes, not fresh model generations.",
+    "The twelve question groups are a development cohort, not a random deployment sample.",
+    "Wilson intervals use question-level Bernoulli assumptions as a precision reference.",
+    "Matching this finite contract does not establish general framework equivalence.",
+    "The target is synchronous AG2 Classic 0.14.0, not the newer AG2 1.x API.",
+    "Controller, prompts, corpus, search and shared-store implementation remain fixed."
+  ],
+  "question_groups": 12
+}

@@ -1,0 +1,109 @@
+[project]
+name = "emersight"
+version = "0.1.0.dev0"
+description = "Causality-aware observability substrate for multi-agent LLM systems"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Antonio Napolitano", email = "anton@polit.no" }]
+keywords = [
+  "observability",
+  "opentelemetry",
+  "distributed-tracing",
+  "multi-agent-systems",
+  "llm-agents",
+]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: System :: Monitoring",
+  "Typing :: Typed",
+]
+dependencies = [
+  "opentelemetry-api",
+  "opentelemetry-sdk",
+  "networkx",
+  "pydantic",
+  "httpx",
+]
+
+[project.optional-dependencies]
+# One extra per instrumented framework, so a user installs only the adapter they need.
+langgraph = ["langgraph", "langchain-core"]
+ag2 = [
+    "ag2==0.14.0",
+]
+
+[project.urls]
+Repository = "https://github.com/napanto/emersight"
+Documentation = "https://github.com/napanto/emersight/tree/main/docs"
+
+[dependency-groups]
+dev = [
+  "ruff",
+  "mypy",
+  "pytest",
+  "pytest-cov",
+  "pre-commit",
+  "types-networkx",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/emersight"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "tests", "scripts", "workloads", "experiments"]
+
+[tool.ruff.lint]
+select = [
+  "E", "W",   # pycodestyle
+  "F",        # pyflakes
+  "I",        # isort
+  "N",        # pep8-naming
+  "UP",       # pyupgrade
+  "B",        # bugbear
+  "C4",       # comprehensions
+  "SIM",      # simplify
+  "RUF",      # ruff-specific
+  "D",        # pydocstyle
+  "ANN",      # annotations
+  "PTH",      # pathlib
+  "PT",       # pytest style
+]
+ignore = [
+  "D105",  # magic methods need no docstring
+  "D107",  # __init__ documented at class level
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D", "ANN"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src", "tests", "scripts"]
+mypy_path = "src:tests"
+explicit_package_bases = true
+warn_unreachable = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+addopts = "-q --strict-markers"
+
+[tool.coverage.run]
+source = ["emersight"]
+branch = true

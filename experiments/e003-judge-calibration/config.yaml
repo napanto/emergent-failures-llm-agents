@@ -1,0 +1,20 @@
+protocol_version: 1
+phase: initial_repeatability_diagnostic
+source_revision: f4d2b6da464a826580e59b3a0eae15ea2d642d7c
+tasks_per_source_stratum: 3
+selection_namespace: judge-pilot-v1
+models: [gpt-5.6-sol, gpt-6-astra]
+replicates: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+provider_seed: null
+endpoint: responses
+reasoning_effort: medium
+max_output_tokens: 4096
+processing: standard
+ground_truth_answer_visible: false
+source_owner_mismatch_policy: exclude_before_calibration
+score: exact_agent_and_integer_step
+resampling_unit: question
+bootstrap_strata: source_system_type
+bootstrap_seed: 20260914
+bootstrap_samples: 10000
+confidence_level: 0.95

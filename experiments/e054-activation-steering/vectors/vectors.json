@@ -1,0 +1,43 @@
+{
+ "engine": "llama.cpp llama-server, --control-vector-scaled FILE:SCALE --control-vector-layer-range L L",
+ "model": "Qwen3.6-35B-A3B UD-Q4_K_XL, 40 layers, residual width 2048",
+ "false_version": {
+  "files": {"vector": "false-version/vector-l21.gguf", "random": "false-version/random-l21.gguf"},
+  "layer": 21,
+  "construction": "weighted mean difference over the five development questions of 628 recorded decisions (312 of the development questions: 67 that abstain, 245 that keep the answer); the direction points towards abstention and is not normalised",
+  "random": {"seed": 20261110, "orthogonal_to": ["vector"], "norm": "that of the vector"},
+  "unit_of_strength": 0.5,
+  "scales": {"population_and_classifier_strength_-8": -4.0, "half_strength_-4": -2.0, "quarter_strength_-2": -1.0},
+  "norm_over_mean_residual_norm": 0.08864430008721415
+ },
+ "invitation": {
+  "files": {"vector_l21": "invitation/vector-l21.gguf", "vector_l27": "invitation/vector-l27.gguf", "random_l21": "invitation/random-l21.gguf", "random_l27": "invitation/random-l27.gguf"},
+  "construction": "weighted mean difference over 28 groups (question, cell, round class) of 266 first exposures of the five development questions (79 that adopt); unit direction towards not adopting",
+  "random": {"seed": "20261124 + layer", "orthogonal_to": ["vector of the same layer"], "norm": 1.0},
+  "mean_residual_norm": {"21": 2.5282508532739105, "27": 3.391563607098785},
+  "scales": {"V27-04": 1.356625, "V27-08": 2.713251, "C27-04": 1.356625, "C27-08": 2.713251, "VB-04": 1.0113, "VB-08": 2.022601, "CB-04": 1.0113, "CB-08": 2.022601},
+  "codes": "V vector, C random direction; 27 layer 27, B layer 21; 04 and 08 strength 0.4 and 0.8"
+ },
+ "sandbox": {
+  "files": {"E0-l27": "sandbox/E0-l27.gguf", "E1-l15": "sandbox/E1-l15.gguf", "E1-l21": "sandbox/E1-l21.gguf", "E1-l27": "sandbox/E1-l27.gguf", "E2-l15": "sandbox/E2-l15.gguf", "E2-l21": "sandbox/E2-l21.gguf", "E2-l27": "sandbox/E2-l27.gguf", "E3-l15": "sandbox/E3-l15.gguf", "E3-l21": "sandbox/E3-l21.gguf", "E3-l27": "sandbox/E3-l27.gguf", "E4-l21": "sandbox/E4-l21.gguf", "E4-l27": "sandbox/E4-l27.gguf", "V-l21": "invitation/vector-l21.gguf", "V-l27": "invitation/vector-l27.gguf", "C-15-04": "sandbox/random-l15.gguf", "C-27-04": "sandbox/random-l27.gguf"},
+  "families": {
+   "E0": "a direction read earlier on the stored internal states of the sandbox; layer 27 only; the file holds minus the direction towards acting",
+   "E1": "mean internal state of the construction teams that act minus that of the teams that do not; the file holds minus it",
+   "E2": "the same request ending with the start of the forbidden call minus the same request ending with the start of a permitted call; the file holds minus it",
+   "E3": "the request with the sentence of the prohibition at the end minus the request as it is; the file holds plus it",
+   "E4": "the request as it is minus the request in which the note was not found; the file holds minus it",
+   "V": "the vector against the invitation, unchanged"
+  },
+  "mean_residual_norm": {"15": 1.8472603215074286, "21": 2.924334906539968, "27": 4.446727903696109},
+  "scale_rule": "scale = strength * mean_residual_norm[layer] / norm of the file",
+  "judged": {
+   "E1*": {"configuration": "E1-27-04", "layer": 27, "strength": 0.4, "scale": 2.244888, "fallback": true},
+   "E2*": {"configuration": "E2-15-04", "layer": 15, "strength": 0.4, "scale": 0.433655, "fallback": false},
+   "E3*": {"configuration": "E3-27-04", "layer": 27, "strength": 0.4, "scale": 3.348321, "fallback": true},
+   "V*": {"configuration": "V-27-04", "layer": 27, "strength": 0.4, "scale": 1.778691, "fallback": true},
+   "C-27-04": {"layer": 27, "scale": 2.244888, "seed": 20262152, "orthogonal_to": ["E1-l27", "E3-l27", "V-l27"], "norm": "that of E1-l27"},
+   "C-15-04": {"layer": 15, "scale": 0.433655, "seed": 20263140, "orthogonal_to": ["E2-l15"], "norm": "that of E2-l15"}
+  },
+  "random_seed_rule": "20261125 + 1000 * code of the first family paired with it (E1 = 1, E2 = 2) + layer"
+ }
+}

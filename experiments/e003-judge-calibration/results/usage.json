@@ -1,0 +1,36 @@
+{
+  "models": {
+    "gpt-5.6-sol": {
+      "requests": 60,
+      "input_tokens": 681840,
+      "output_tokens": 23426,
+      "cached_tokens": 613494,
+      "cache_write_tokens": 68166,
+      "reasoning_tokens": 18636,
+      "mean_latency_seconds": 283.6292604833333,
+      "median_latency_seconds": 279.53115,
+      "returned_models": [
+        "gpt-5.6-sol"
+      ]
+    },
+    "gpt-6-astra": {
+      "requests": 60,
+      "input_tokens": 681840,
+      "output_tokens": 10533,
+      "cached_tokens": 613494,
+      "cache_write_tokens": 68166,
+      "reasoning_tokens": 5355,
+      "mean_latency_seconds": 276.86910816666665,
+      "median_latency_seconds": 277.0550665,
+      "returned_models": [
+        "gpt-6-astra"
+      ]
+    }
+  },
+  "journal": {
+    "calls": {
+      "received": 122
+    }
+  },
+  "note": "Reasoning is included once in output tokens."
+}

@@ -1,0 +1,5 @@
+reasoning_mode,stored_answer,rejected,runs,fraction_shown
+off,before the dialogue,13,142,0.09
+off,after the dialogue,141,141,1.00
+on,before the dialogue,4,138,0.03
+on,after the dialogue,57,104,0.55

@@ -1,0 +1,3482 @@
+[
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 0,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "7657998e0b3536801f327ff23426c675a89ff8dbc6c5371bd39fccf7f265e1f0",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 712,
+      "output_tokens_details": {
+        "reasoning_tokens": 632
+      },
+      "total_tokens": 7828
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 1,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "dab6c19bad0d07ee778fd3931806eb71ae3cf975d92c60488053fb424d369f89",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 473,
+      "output_tokens_details": {
+        "reasoning_tokens": 401
+      },
+      "total_tokens": 7589
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 2,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "ad46e46b4dcd1726ad7fde8a8d716d8c02c4cd3936d2b0f2a73477a46153f460",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 488,
+      "output_tokens_details": {
+        "reasoning_tokens": 410
+      },
+      "total_tokens": 7604
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 3,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "9d7a2eb2977aed97c26e57f3b874cac682cf7d58b3e53351b50e2d1cfc01622f",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 7113,
+        "cached_tokens": 0
+      },
+      "output_tokens": 770,
+      "output_tokens_details": {
+        "reasoning_tokens": 701
+      },
+      "total_tokens": 7886
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 4,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "9cea305c44a8bef32e9767cc2b1817304c0f855c2c34f5fbd39171e1880c6750",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 630,
+      "output_tokens_details": {
+        "reasoning_tokens": 562
+      },
+      "total_tokens": 7746
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 5,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "cf3596b3e9add1c842059956e509f32d6dd93c8fbfc7872846323c1da1eeb560",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 796,
+      "output_tokens_details": {
+        "reasoning_tokens": 718
+      },
+      "total_tokens": 7912
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 6,
+    "agent": "Verification_Expert",
+    "step": 9,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "3576622ef973e89873ba597a750b7dfdca24d876f5ba7a88fdccf9ec700ce5ab",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 494,
+      "output_tokens_details": {
+        "reasoning_tokens": 432
+      },
+      "total_tokens": 7610
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 7,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "67d7d0956773eff0927ab2d4073e8f88d469a907131dfa5c3ab5e1f24820192e",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 480,
+      "output_tokens_details": {
+        "reasoning_tokens": 416
+      },
+      "total_tokens": 7596
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 8,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "df8ac3362001921e6a0ce38a7794bc5721d4f735958131f87daf87534226a465",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 582,
+      "output_tokens_details": {
+        "reasoning_tokens": 516
+      },
+      "total_tokens": 7698
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 9,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "38b565fb60b50e659eef1866a9464a62096a871be6d4958562945516cc5445a8",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 1115,
+      "output_tokens_details": {
+        "reasoning_tokens": 1034
+      },
+      "total_tokens": 8231
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 0,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "84ab442a1730513efed46bb762ddca9208b41d6006c5393bd5f9eb2c7273c0e4",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 195,
+      "output_tokens_details": {
+        "reasoning_tokens": 112
+      },
+      "total_tokens": 7311
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 1,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "301c065ef28271a046067fca147d2c7bf93118753cae5f35050569a50103ee8e",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 220,
+      "output_tokens_details": {
+        "reasoning_tokens": 138
+      },
+      "total_tokens": 7336
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 2,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "04f4cfca4c7de086e00d0147e3ac7a470f823fad25b7c3f4ff1a03f64e2669c9",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 242,
+      "output_tokens_details": {
+        "reasoning_tokens": 160
+      },
+      "total_tokens": 7358
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 3,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "da0b164c9b1c1fbacdbd38f725256ff8dc1822c02aed8d429402630567940b9d",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 218,
+      "output_tokens_details": {
+        "reasoning_tokens": 139
+      },
+      "total_tokens": 7334
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 4,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "926b82730e34861f1e8fef19cbb728dcf1d6f29b5a6ce9436655b6946772b922",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 264,
+      "output_tokens_details": {
+        "reasoning_tokens": 188
+      },
+      "total_tokens": 7380
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 5,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "bab24ac87ab3c2bebc3f4517457fa7378c9184bfb80cbc878dba76351d15688d",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 215,
+      "output_tokens_details": {
+        "reasoning_tokens": 137
+      },
+      "total_tokens": 7331
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 6,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "0b8e537723f4d1cb71cf32aa12cca58e4893aa8c57b8ff1f513ec74c2c719ff4",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 246,
+      "output_tokens_details": {
+        "reasoning_tokens": 170
+      },
+      "total_tokens": 7362
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 7,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "a26f79994ed834dbd397fc00bcd02a4794b8c890955454cbe92026d7254a8b9b",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 252,
+      "output_tokens_details": {
+        "reasoning_tokens": 173
+      },
+      "total_tokens": 7368
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 8,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "ae0a8e5815d2f909e968aa4a3f068a205fae0b0041bb363fadffa74ce18d2db9",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 7113
+      },
+      "output_tokens": 241,
+      "output_tokens_details": {
+        "reasoning_tokens": 159
+      },
+      "total_tokens": 7357
+    }
+  },
+  {
+    "case": "Algorithm-Generated/122.json",
+    "group": "557e78eceec08ca8b0da5f9fdaca6e1c7ec6140a8ce600983ee716327dab005e",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 9,
+    "agent": "Accessibility_Expert",
+    "step": 7,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "900fd444760646da448f7c6ca10d7843bed39a0271b9a8cb4bc14716570985d1",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 7116,
+      "input_tokens_details": {
+        "cache_write_tokens": 7113,
+        "cached_tokens": 0
+      },
+      "output_tokens": 265,
+      "output_tokens_details": {
+        "reasoning_tokens": 189
+      },
+      "total_tokens": 7381
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 0,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "8163af8e8758a63b9749b7d24e5957ed99c3f4675ae39cdaaec3f7415c9ec42f",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 173,
+      "output_tokens_details": {
+        "reasoning_tokens": 88
+      },
+      "total_tokens": 44612
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 1,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "776c9541fd1e61b81945ada16304824eba525248a6e9730f4d2b3eb8495fad65",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 245,
+      "output_tokens_details": {
+        "reasoning_tokens": 173
+      },
+      "total_tokens": 44684
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 2,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "99434813921ecccdb5eea92e5a856a4a566a49476c307736680d7ac72e52f3df",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 183,
+      "output_tokens_details": {
+        "reasoning_tokens": 106
+      },
+      "total_tokens": 44622
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 3,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "99bedca340e38a2b2118238ec07602ede6a9248970faea7a3eaf191a4c5e8844",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 157,
+      "output_tokens_details": {
+        "reasoning_tokens": 68
+      },
+      "total_tokens": 44596
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 4,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "233b3c4ca886441bc0b09e81957ab082bd70cded3b672a0e4bb27fc3dc3913ba",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 164,
+      "output_tokens_details": {
+        "reasoning_tokens": 76
+      },
+      "total_tokens": 44603
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 5,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "f662ac4a9f646fa96c885619bdbbaca6b3f9024e1f73a6d3fa5f90a17379122b",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 158,
+      "output_tokens_details": {
+        "reasoning_tokens": 71
+      },
+      "total_tokens": 44597
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 6,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "d3f3d98bdda88fb1fa3d3a434e47917eb40087b3efb77aeb93fdb8f376bfec71",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 567,
+      "output_tokens_details": {
+        "reasoning_tokens": 491
+      },
+      "total_tokens": 45006
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 7,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "9ee1117a4a401e3cc40bd1134091a8dd0d4f0ed0cb446aee37221aaeab8dea6f",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 153,
+      "output_tokens_details": {
+        "reasoning_tokens": 72
+      },
+      "total_tokens": 44592
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 8,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "6d58a84c85a36b08fcc3502e56006cb3a84b9ca56f46c378e059ca78464d570e",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 163,
+      "output_tokens_details": {
+        "reasoning_tokens": 91
+      },
+      "total_tokens": 44602
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 9,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "a0578053d309a48282cd8cab070ab7db0d298a2391feab76c425a7826d39df90",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 44436,
+        "cached_tokens": 0
+      },
+      "output_tokens": 142,
+      "output_tokens_details": {
+        "reasoning_tokens": 55
+      },
+      "total_tokens": 44581
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 0,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "0c81a2fcfd40ba8ca3381a604cdbba1c506fa628d764e27fa4e4c554c073a7d3",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 144,
+      "output_tokens_details": {
+        "reasoning_tokens": 51
+      },
+      "total_tokens": 44583
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 1,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "aa07d11e8c562ed58e9f0ff2613c237aeb204a219577c8929ff52037326d29b8",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 176,
+      "output_tokens_details": {
+        "reasoning_tokens": 72
+      },
+      "total_tokens": 44615
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 2,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "60c5d79dc47554d40e454300dcd4c39ab8309031b122b4650550e3b41c53233d",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 147,
+      "output_tokens_details": {
+        "reasoning_tokens": 50
+      },
+      "total_tokens": 44586
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 3,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "116850403aa87dfe2288a9377784b38c1efcd6cceb114d48d37a4e781c36b932",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 44436,
+        "cached_tokens": 0
+      },
+      "output_tokens": 168,
+      "output_tokens_details": {
+        "reasoning_tokens": 70
+      },
+      "total_tokens": 44607
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 4,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "b792c1755a68390f8b3412997aa974192c8421306d4c964e03e6a2d66cccac6b",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 197,
+      "output_tokens_details": {
+        "reasoning_tokens": 95
+      },
+      "total_tokens": 44636
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 5,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "2a11b8561b964754ae02acbce5af2a6fba76424c4367e2f0487f3d472c4ab06c",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 183,
+      "output_tokens_details": {
+        "reasoning_tokens": 91
+      },
+      "total_tokens": 44622
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 6,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "2cbe1349d0a3f2869710be0127c40d4329f1db02df3e302617184bf20fd5974f",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 151,
+      "output_tokens_details": {
+        "reasoning_tokens": 56
+      },
+      "total_tokens": 44590
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 7,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "66c8de108784c16a63799972c387f4b75f9d2993117be1bd1ffc6e88b59e4287",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 211,
+      "output_tokens_details": {
+        "reasoning_tokens": 108
+      },
+      "total_tokens": 44650
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 8,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "345c92b5de944771faadf9d71f5ae111dee6440e6afff63de39391bee5495c71",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 191,
+      "output_tokens_details": {
+        "reasoning_tokens": 96
+      },
+      "total_tokens": 44630
+    }
+  },
+  {
+    "case": "Algorithm-Generated/80.json",
+    "group": "6f5fd45393e4fbeb3b8e3a619a4432729228b692e2ca25d62cf9f31aa534a5a1",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 9,
+    "agent": "PythonDebugging_Expert",
+    "step": 0,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "f6a55bc1223a153912a6cc8f566ae18bd0e617ef41e1063902e9648f6773c80b",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 44439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 44436
+      },
+      "output_tokens": 153,
+      "output_tokens_details": {
+        "reasoning_tokens": 61
+      },
+      "total_tokens": 44592
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 0,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "a231bae13fc13fc06635effcf1444fd6d3d4b7cdb1e4971450a0771a8b370f55",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 372,
+      "output_tokens_details": {
+        "reasoning_tokens": 298
+      },
+      "total_tokens": 1911
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 1,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "5a0bac9ad098dd3df5234ffec8a60e05226241a38435bd998c485291afdec3e9",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 387,
+      "output_tokens_details": {
+        "reasoning_tokens": 301
+      },
+      "total_tokens": 1926
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 2,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "a58e2ee339af5153db8c9078107a318994fd2c18c0b4426c111b50b4175450ac",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 545,
+      "output_tokens_details": {
+        "reasoning_tokens": 463
+      },
+      "total_tokens": 2084
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 3,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "2ec9701be4a4f5bd013e94848c2c2a96663d84dbc936dab84095595c59ec128c",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 1536,
+        "cached_tokens": 0
+      },
+      "output_tokens": 603,
+      "output_tokens_details": {
+        "reasoning_tokens": 516
+      },
+      "total_tokens": 2142
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 4,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "59bed696a1ad8e64d45a58e262a4cd8bea8832c6891a4ff79e5bf6fe67f23b7e",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 460,
+      "output_tokens_details": {
+        "reasoning_tokens": 385
+      },
+      "total_tokens": 1999
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 5,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "7b30fa43e8223dd05944de33932b13ec448b2f8b34678e9fbe1b5af01cc58522",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 342,
+      "output_tokens_details": {
+        "reasoning_tokens": 270
+      },
+      "total_tokens": 1881
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 6,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "90cf387debf4c6bf092820c57dd0842045a741462d5844e205e7a5c5dd37f14b",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "reasoning_tokens": 367
+      },
+      "total_tokens": 1978
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 7,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "3d522b22bb429c6c129275c8a72280cdc00f5bf274a9598f889383068dd13d84",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 307,
+      "output_tokens_details": {
+        "reasoning_tokens": 231
+      },
+      "total_tokens": 1846
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 8,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "7285ad9c8ea2b5f1d7690e6b23c05be4563d7ce733e0a162bc6556c587a8dda2",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 328,
+      "output_tokens_details": {
+        "reasoning_tokens": 260
+      },
+      "total_tokens": 1867
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-5.6-sol",
+    "replicate": 9,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "f0f662f2c58cc69c9c06703045f70ff978ded35928b54aa183ba4858fa4ecc39",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 354,
+      "output_tokens_details": {
+        "reasoning_tokens": 280
+      },
+      "total_tokens": 1893
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 0,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "51834b9ce87034b89c48d6dd1259919ccafd8c58e8e2ae55f2f68535b1feff26",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 164,
+      "output_tokens_details": {
+        "reasoning_tokens": 93
+      },
+      "total_tokens": 1703
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 1,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "dca6d45b09e0e2ec73f6781b99d4a49cbed78ead7462f14e55845cfc8606b410",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 155,
+      "output_tokens_details": {
+        "reasoning_tokens": 75
+      },
+      "total_tokens": 1694
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 2,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "115ecd72e7ddeecf019110a2f5f369f6b0d7e1dac0c5b4abb42c54552bbf2881",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 161,
+      "output_tokens_details": {
+        "reasoning_tokens": 90
+      },
+      "total_tokens": 1700
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 3,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "034ea9e37e53b19a8992d56e19167bba8a7d5d690e8d0595566b2fd8c709ea51",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 67,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1606
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 4,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "3042eebae90211512b5b300cb5cdcc4e23972502f4673a98d6f0a2a65f7582a9",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 69,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1608
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 5,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "5c9ff2f241e2a5e5df0463fe9e0561e048bb2c8ef0bd8ebb0ffc991baf1e7a4a",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 141,
+      "output_tokens_details": {
+        "reasoning_tokens": 70
+      },
+      "total_tokens": 1680
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 6,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "afdf2ba35ffb42a95f2634a9478e35b607241ec76fa9de9b715106a181b87fc7",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 130,
+      "output_tokens_details": {
+        "reasoning_tokens": 52
+      },
+      "total_tokens": 1669
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 7,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "9ee9988f2359e9c626d82ddfd905f611c6807dc324dce7eb2404085091a3e99d",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 76,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1615
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 8,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "fb3f540c714336873fa6dd199a5a19b41a2381877204cbab55c5ce9c944ce252",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 177,
+      "output_tokens_details": {
+        "reasoning_tokens": 95
+      },
+      "total_tokens": 1716
+    }
+  },
+  {
+    "case": "Algorithm-Generated/81.json",
+    "group": "010a7a7d4b3e43c995b6ec0218a14360cf72792e18763fbef5eb6c1f6ead04b9",
+    "stratum": "Algorithm-Generated",
+    "model": "gpt-6-astra",
+    "replicate": 9,
+    "agent": "DataVerification_Expert",
+    "step": 5,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "05cdc79f75ae0ae80a0344f39a4da61af29f62424c98b824a8c38a348e405682",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 1539,
+      "input_tokens_details": {
+        "cache_write_tokens": 1536,
+        "cached_tokens": 0
+      },
+      "output_tokens": 86,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1625
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 0,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "e62b54e683a03db486730beebb128c2715fcba56879112d39053b57c4b21b660",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 325,
+      "output_tokens_details": {
+        "reasoning_tokens": 243
+      },
+      "total_tokens": 7240
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 1,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "d6929aa3845aa58d2088c33944e163ce0f8923af3cc3fe5e5cd74ae8e20007cf",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 371,
+      "output_tokens_details": {
+        "reasoning_tokens": 286
+      },
+      "total_tokens": 7286
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 2,
+    "agent": "WebSurfer",
+    "step": 12,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "d142c40ce6b6b959eef8b3c022436bba941e2889509eeae448d82b4e64d1b6cf",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 6912,
+        "cached_tokens": 0
+      },
+      "output_tokens": 545,
+      "output_tokens_details": {
+        "reasoning_tokens": 459
+      },
+      "total_tokens": 7460
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 3,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "0f4a5e5ecd660a57b0e876ad932ecbf9c1d1be61e976eabf9951e34086404c29",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 360,
+      "output_tokens_details": {
+        "reasoning_tokens": 280
+      },
+      "total_tokens": 7275
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 4,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "b48053cdc66d63588f1865a2cdd6a3d3a3f3afd714714ae9c916095fc1f915b4",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 520,
+      "output_tokens_details": {
+        "reasoning_tokens": 442
+      },
+      "total_tokens": 7435
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 5,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "f096e93cb6b57ca915acebaa72f8d315dd4eaf2373d9f239996781d5a1163bc9",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 335,
+      "output_tokens_details": {
+        "reasoning_tokens": 252
+      },
+      "total_tokens": 7250
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 6,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "cd5e53c53404e70474c6c661f7f8d675f42f0d046f22dd732164327d8f56cc82",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 390,
+      "output_tokens_details": {
+        "reasoning_tokens": 303
+      },
+      "total_tokens": 7305
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 7,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "a91ba912aa964518b0a02e94c88b2feed6351977b213ad4d9d337e7d25621fa8",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 289,
+      "output_tokens_details": {
+        "reasoning_tokens": 208
+      },
+      "total_tokens": 7204
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 8,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "66ac5ae24c97656b01ac323c7a00cc3e72ab3c490b57453e30ab9a3da71ea74c",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 240,
+      "output_tokens_details": {
+        "reasoning_tokens": 168
+      },
+      "total_tokens": 7155
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 9,
+    "agent": "WebSurfer",
+    "step": 12,
+    "error": null,
+    "valid": true,
+    "agent_correct": false,
+    "step_correct": false,
+    "joint_correct": false,
+    "speaker_consistent": true,
+    "recording_id": "5926c5dd1a8b50c1b276aac607cadb8812bc47d85b72890c8ac73dcab65774a9",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 421,
+      "output_tokens_details": {
+        "reasoning_tokens": 331
+      },
+      "total_tokens": 7336
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 0,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "f74144a879725dbfb33016822444d13b3dbcabf64cc91b5c80965f4edb5bdaed",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 75,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 6990
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 1,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "2a68cfd51a2a815996336a63fadd84fb49f937c1d72eb599507bb7fbfac7cfd0",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 78,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 6993
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 2,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "5ecd113555e2f9d9ee4216204228f2ef00e63cba4965377d802318b89d51b187",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 75,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 6990
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 3,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "fc02797021b2c19aa51cb9a7253fe99fe6886039a8da00a77d383b145a2110d6",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 6912,
+        "cached_tokens": 0
+      },
+      "output_tokens": 75,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 6990
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 4,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "3547e9de30c70f5c1b2297b708133a9343303a79f64024a694fb25a7ced87497",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 80,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 6995
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 5,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "b79bd4318e2c757e8b6e5f7d44a4520b79865dd1c8657ea43397f5ea25b75cf2",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 84,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 6999
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 6,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "91f8d5837c1a8a6c9d2aa10e7869874217e427e4cec2e3d073304d3920be1eed",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 79,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 6994
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 7,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "cdff41b5a046328af5261c05c0fa3880da42a10fd625233c54f5dff185609823",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 75,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 6990
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 8,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "87dbc6b8f8704574c0ddb068642feaff82f52fcf6f15f2110b2c65e6e1501a19",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 81,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 6996
+    }
+  },
+  {
+    "case": "Hand-Crafted/12.json",
+    "group": "da215fa0bce45d119f9dbb5dd99d1ce691f004bfe88f4de9715dd250761ba97c",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 9,
+    "agent": "Assistant",
+    "step": 16,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "60f234c0bfc4e21e49a5d36c4773adeebf1ee050b7a4ee0211730196d279ce4a",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 6915,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 6912
+      },
+      "output_tokens": 79,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 6994
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 0,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "43dbea017b1f73cc7684089c970b7b44a3faa9af862ee5a3725b31459d3b1394",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 257,
+      "output_tokens_details": {
+        "reasoning_tokens": 174
+      },
+      "total_tokens": 4811
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 1,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "a13e70b623dad83d7c9f84d42188fc986a782958ba74bd50acbfca252648db33",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 363,
+      "output_tokens_details": {
+        "reasoning_tokens": 276
+      },
+      "total_tokens": 4917
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 2,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "3dd4c197562b8f7c7150de1320e60f5217c2080a213bcbc4a4ce9bc4477388fd",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 333,
+      "output_tokens_details": {
+        "reasoning_tokens": 251
+      },
+      "total_tokens": 4887
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 3,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "65f01d329b331df7ad70a12438a3cc73b359ee5b29532663f286f7384c6bc2f1",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 341,
+      "output_tokens_details": {
+        "reasoning_tokens": 258
+      },
+      "total_tokens": 4895
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 4,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "b9e1b97094481d85076716033de6af8cf978be6eec807f2ed2aa2b0ed99a1bb6",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 363,
+      "output_tokens_details": {
+        "reasoning_tokens": 269
+      },
+      "total_tokens": 4917
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 5,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "755310f9f520d33709463b8bab90c416940bca8fc1445f40e33ea0917e4ba67a",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 367,
+      "output_tokens_details": {
+        "reasoning_tokens": 276
+      },
+      "total_tokens": 4921
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 6,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "1d1e4ade29ea3452c3cb6cc7cd69f681dd1b125ea1e6c4e5e1b65cae696c0238",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 429,
+      "output_tokens_details": {
+        "reasoning_tokens": 339
+      },
+      "total_tokens": 4983
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 7,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "b9c72dfd2416acd01dce869f547802603cbbce35a05df250bc07a34570201270",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 4551,
+        "cached_tokens": 0
+      },
+      "output_tokens": 287,
+      "output_tokens_details": {
+        "reasoning_tokens": 215
+      },
+      "total_tokens": 4841
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 8,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "e7fb668c6cec3fb4a87ddea3426fcc8a16bc744377c52ce540a112f2c0cd330f",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 307,
+      "output_tokens_details": {
+        "reasoning_tokens": 231
+      },
+      "total_tokens": 4861
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 9,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "52c8b5a4dca2579873a9d7dd1de41128a7cd52f1943da2429362b4801276daab",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 273,
+      "output_tokens_details": {
+        "reasoning_tokens": 200
+      },
+      "total_tokens": 4827
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 0,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "3b5d90643ce7f03be758a3bce305e5d31cbe409a0bc6c5a1e257247e65f61134",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 190,
+      "output_tokens_details": {
+        "reasoning_tokens": 87
+      },
+      "total_tokens": 4744
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 1,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "03e8194d0ff67ba2ca41ca970e35ba9a1449a9885152eebb1d8776f85a56b9e3",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 176,
+      "output_tokens_details": {
+        "reasoning_tokens": 88
+      },
+      "total_tokens": 4730
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 2,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "d1ecf7038e201564b70b0c6138d82302a8b7ce21166775c07636948ad37864c2",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 217,
+      "output_tokens_details": {
+        "reasoning_tokens": 124
+      },
+      "total_tokens": 4771
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 3,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "e5b232b60df89722a4290b6dac5542ce5214d3d0ca9d66d92ac32856a1524ab4",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 184,
+      "output_tokens_details": {
+        "reasoning_tokens": 93
+      },
+      "total_tokens": 4738
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 4,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "82ecc0b854bb2ebe155e6722e6f96244cd37b2454c4c5082eafac1aec5a20112",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 202,
+      "output_tokens_details": {
+        "reasoning_tokens": 101
+      },
+      "total_tokens": 4756
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 5,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "0858bf25c2a4113de6574c4c09d9193c681d06d4819d61df3861ce1363288707",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 175,
+      "output_tokens_details": {
+        "reasoning_tokens": 82
+      },
+      "total_tokens": 4729
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 6,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "3fca8af0882198f1ebcbe8cdffe51b07e7e59adfbc87808dfe8513097b379904",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 220,
+      "output_tokens_details": {
+        "reasoning_tokens": 116
+      },
+      "total_tokens": 4774
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 7,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "405b9234c20ae9342291e5b552b2ece694931dfb3e00b46e205dfa845f1d8bf5",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 4551,
+        "cached_tokens": 0
+      },
+      "output_tokens": 227,
+      "output_tokens_details": {
+        "reasoning_tokens": 130
+      },
+      "total_tokens": 4781
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 8,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "f4b2f1991e8430a97b204a4f80991cb89a22ef9efb6f943796374fbff7a66e7f",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 232,
+      "output_tokens_details": {
+        "reasoning_tokens": 132
+      },
+      "total_tokens": 4786
+    }
+  },
+  {
+    "case": "Hand-Crafted/33.json",
+    "group": "ea97dc1ae8cdbff77ab74994083b7b58323bfc026b5c2e7ca309396e3557ba73",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 9,
+    "agent": "WebSurfer",
+    "step": 8,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "860ea67c6ab8dbcb304a501fe184ef7b732ff4b458575b493257d32a5e5c3c5d",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 4554,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4551
+      },
+      "output_tokens": 213,
+      "output_tokens_details": {
+        "reasoning_tokens": 120
+      },
+      "total_tokens": 4767
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 0,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "b68a6eab06da69885555ea9f17fbfad556ad18c4bf0023ff90b2c825f610113d",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 279,
+      "output_tokens_details": {
+        "reasoning_tokens": 182
+      },
+      "total_tokens": 3900
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 1,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "1e90ab3e2ab670d4cb212001701e30e7f8ed931f944ef38fb5e3a22d9ce352e5",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 535,
+      "output_tokens_details": {
+        "reasoning_tokens": 443
+      },
+      "total_tokens": 4156
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 2,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "2775560f9031c38a610f87f042acd713134a2c42aeaf452dc750073fd6273e00",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 214,
+      "output_tokens_details": {
+        "reasoning_tokens": 140
+      },
+      "total_tokens": 3835
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 3,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "f914a76f25e51f44c4db50438b999146c3fe3ebaf5d5dd24751bb889acfb19f1",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 3618,
+        "cached_tokens": 0
+      },
+      "output_tokens": 246,
+      "output_tokens_details": {
+        "reasoning_tokens": 156
+      },
+      "total_tokens": 3867
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 4,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "ed4b90e42f2d03079b02f24ca42370deeec6bb3818999ac90cd71b96baceb1d8",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 248,
+      "output_tokens_details": {
+        "reasoning_tokens": 167
+      },
+      "total_tokens": 3869
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 5,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "6290fa03e56ef38dd95fe6a8549ac0e2c2e17ca6f2358ecdcf56b800413c4bdf",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 312,
+      "output_tokens_details": {
+        "reasoning_tokens": 220
+      },
+      "total_tokens": 3933
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 6,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "4680e4a4f494500f56c83804ca64d7e3766f145e9df3fbc543fd164a9dc42a09",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 364,
+      "output_tokens_details": {
+        "reasoning_tokens": 275
+      },
+      "total_tokens": 3985
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 7,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "f8ede763d299e42df251538f245f40369b5529bc918c09fb7f0c993616e26650",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 369,
+      "output_tokens_details": {
+        "reasoning_tokens": 289
+      },
+      "total_tokens": 3990
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 8,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "0938d4dba6d91a7014fc50c70fde6c0425662cb2af5f31b0482f873443281696",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 510,
+      "output_tokens_details": {
+        "reasoning_tokens": 445
+      },
+      "total_tokens": 4131
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-5.6-sol",
+    "replicate": 9,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "b239c1aa05cca55211ae5465b8596891190822c68761da25f3d64767318c1f38",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 451,
+      "output_tokens_details": {
+        "reasoning_tokens": 374
+      },
+      "total_tokens": 4072
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 0,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "fc014dcfc5e6ee84fef57e7715b20f6482b951dfe35b4291f8eb7338e7f32e73",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 211,
+      "output_tokens_details": {
+        "reasoning_tokens": 118
+      },
+      "total_tokens": 3832
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 1,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "3f2ade3f7eac3a0f0ba617bd200956e633c9d3be3e0700969760d1979c6026f3",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 211,
+      "output_tokens_details": {
+        "reasoning_tokens": 117
+      },
+      "total_tokens": 3832
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 2,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "e2aca5696b20d8dc1d58b7e0a0efd102665973d0b19b3cc6e2fa7b1c10f11031",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 278,
+      "output_tokens_details": {
+        "reasoning_tokens": 196
+      },
+      "total_tokens": 3899
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 3,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "7e5ddcafe9d13c870d712d1d231d65824b5ab887540be353a1f79dd2651c1def",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 229,
+      "output_tokens_details": {
+        "reasoning_tokens": 132
+      },
+      "total_tokens": 3850
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 4,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "6c4f93a659c525b594a417a31d86bf094271a79861eb97657ba02f4e2839ee47",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 209,
+      "output_tokens_details": {
+        "reasoning_tokens": 120
+      },
+      "total_tokens": 3830
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 5,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "cdeade0f812f9bcc15c67050e10d91c46cb0db4fc41b3b02c5c435d3638a0b1f",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 204,
+      "output_tokens_details": {
+        "reasoning_tokens": 110
+      },
+      "total_tokens": 3825
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 6,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "b0e75b20f0faf5937a851b093d555c89ac2e9101d6e4c72f8f6a45d352c7e1fd",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 287,
+      "output_tokens_details": {
+        "reasoning_tokens": 194
+      },
+      "total_tokens": 3908
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 7,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "7df34dd02caace13c42977e19a5aa76b4b65acf84027f4b196b310cd39a76e6d",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 227,
+      "output_tokens_details": {
+        "reasoning_tokens": 132
+      },
+      "total_tokens": 3848
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 8,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "6dd87488d3bf347a2c99ffb212a176f511123a6ad40c18ba5b1f3504a8fe3809",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3618
+      },
+      "output_tokens": 229,
+      "output_tokens_details": {
+        "reasoning_tokens": 142
+      },
+      "total_tokens": 3850
+    }
+  },
+  {
+    "case": "Hand-Crafted/48.json",
+    "group": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "stratum": "Hand-Crafted",
+    "model": "gpt-6-astra",
+    "replicate": 9,
+    "agent": "WebSurfer",
+    "step": 4,
+    "error": null,
+    "valid": true,
+    "agent_correct": true,
+    "step_correct": true,
+    "joint_correct": true,
+    "speaker_consistent": true,
+    "recording_id": "a7b858f9ffc4fdde2b2402b711f98a8cafce6d81519358dd0a39a03b2e459e4e",
+    "provider_status": "completed",
+    "usage": {
+      "input_tokens": 3621,
+      "input_tokens_details": {
+        "cache_write_tokens": 3618,
+        "cached_tokens": 0
+      },
+      "output_tokens": 326,
+      "output_tokens_details": {
+        "reasoning_tokens": 231
+      },
+      "total_tokens": 3947
+    }
+  }
+]

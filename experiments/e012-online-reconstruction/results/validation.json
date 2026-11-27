@@ -1,0 +1,18 @@
+{
+  "byte_identical": true,
+  "checked_files": 2406,
+  "native_measured_invocations": 576,
+  "networking_disabled": true,
+  "recorded_prefix_checks": 7192,
+  "result_sha256": {
+    "ag2-deferred.json": "9a083e7a1c908928fa07d8af262bb0e7f3f0b9d44830d959dd866580b0ad6185",
+    "ag2-online.json": "054f263bf2d382b79e276eb10835aeb23a2e7fc312a042d8ffaa99aa6adc3c0d",
+    "langgraph-deferred.json": "67e79d22c14e073897323d860abaf85ea24627d6fef0a97e34c16e6d4314c5a6",
+    "langgraph-online.json": "6facd3490c95a4db89ece5d5a6aa8b479ed3d52e24b72e0f54a5bc6b4baaae94",
+    "prefix-checks.json": "51441a916a6bc4a05196b7f3c7cfd03826fd8f3c8e32a4dd78a07e98697cb2b2",
+    "summary.json": "88c4a6fde2d7ae5ba3cfe12252102c87c12906e6bd325c931fa49a967702b479"
+  },
+  "source_journal_calls": 405,
+  "source_journal_mode": "read-only",
+  "source_manifest_sha256": "9e05e9a294b4c3437a2f4ac79444ccc36e6d3e448f0256cd8b241a27b3495b79"
+}

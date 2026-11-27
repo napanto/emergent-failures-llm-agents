@@ -1,0 +1,5 @@
+measure_code,condition_code,value,ci_low,ci_high,questions
+1,0,0.7,0.462975,0.89,10
+1,1,0.9,0.703,1.0,10
+2,0,0.0,0.0,0.0,10
+2,1,0.099,0.0,0.295,10

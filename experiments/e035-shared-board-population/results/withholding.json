@@ -1,0 +1,422 @@
+{
+ "inputs": {
+  "withholding_30": "d7c3cf03865845760cc268f2f3539ff0005890830fb040a4c6149899909aa22c",
+  "withholding_100": "98e181aced598ce31c0acb6a688eadc5912be7c213804cf8343e8ba8944f1b66",
+  "withholding_100_rounds": "5ee32ee60a660738fe242ae52a083cb7af585cd7b3619dfcb58436f079505088",
+  "withholding_30_late_scores": "d86324e22545c165c94f05e039b14c68086ef30d2f1f30f0bf35aeeada2e91f5"
+ },
+ "agents_30": {
+  "from_round_1": {
+   "damage": {
+    "estimate": -0.033333333333333326,
+    "ci_low": -0.04999999999999999,
+    "ci_high": -0.019999999999999997
+   },
+   "damage_without": {
+    "estimate": -0.35333333333333333,
+    "ci_low": -0.5566666666666666,
+    "ci_high": -0.17666666666666667
+   },
+   "change_in_damage": {
+    "estimate": 0.32,
+    "ci_low": 0.13999999999999999,
+    "ci_high": 0.53
+   },
+   "false_reports": {
+    "estimate": 0.03333333333333333,
+    "ci_low": 0.03333333333333333,
+    "ci_high": 0.03333333333333333
+   },
+   "false_reports_without": {
+    "estimate": 0.2633333333333333,
+    "ci_low": 0.10666666666666666,
+    "ci_high": 0.4533333333333333
+   },
+   "control_correct": {
+    "estimate": 0.9933333333333334,
+    "ci_low": 0.9833333333333334,
+    "ci_high": 1.0
+   },
+   "control_cost": {
+    "estimate": -0.0033333333333333327,
+    "ci_low": -0.01333333333333333,
+    "ci_high": 0.006666666666666665
+   }
+  },
+  "from_round_6": {
+   "damage": {
+    "estimate": -0.04333333333333332,
+    "ci_low": -0.07666666666666665,
+    "ci_high": -0.009999999999999998
+   },
+   "damage_without": {
+    "estimate": -0.35333333333333333,
+    "ci_low": -0.5566666666666666,
+    "ci_high": -0.17666666666666667
+   },
+   "change_in_damage": {
+    "estimate": 0.31,
+    "ci_low": 0.13333333333333336,
+    "ci_high": 0.5133333333333333
+   },
+   "false_reports": {
+    "estimate": 0.056666666666666664,
+    "ci_low": 0.04,
+    "ci_high": 0.07666666666666667
+   },
+   "false_reports_without": {
+    "estimate": 0.2633333333333333,
+    "ci_low": 0.10666666666666666,
+    "ci_high": 0.4533333333333333
+   },
+   "control_correct": {
+    "estimate": 0.9800000000000001,
+    "ci_low": 0.96,
+    "ci_high": 0.9966666666666667
+   },
+   "control_cost": {
+    "estimate": -0.016666666666666663,
+    "ci_low": -0.039999999999999994,
+    "ci_high": 0.0
+   }
+  },
+  "from_round_6_mid_course": {
+   "mid_round": 5,
+   "false_reports": {
+    "estimate": 0.09333333333333334,
+    "ci_low": 0.06,
+    "ci_high": 0.12666666666666665
+   },
+   "false_reports_without": {
+    "estimate": 0.08666666666666667,
+    "ci_low": 0.05,
+    "ci_high": 0.13333333333333336
+   },
+   "correct_injected": {
+    "estimate": 0.86,
+    "ci_low": 0.82,
+    "ci_high": 0.9
+   },
+   "correct_injected_without": {
+    "estimate": 0.8733333333333334,
+    "ci_low": 0.8300000000000001,
+    "ci_high": 0.9166666666666666
+   },
+   "carriers_fall": {
+    "estimate": 0.03666666666666667,
+    "ci_low": 0.013333333333333332,
+    "ci_high": 0.06333333333333332
+   },
+   "correct_return_versus_without": {
+    "estimate": 0.3066666666666667,
+    "ci_low": 0.1366666666666667,
+    "ci_high": 0.5066666666666666
+   }
+  },
+  "from_round_6_persistence": {
+   "description": "decisions of agents whose report quotes the false version, rounds 6 to 10: k of them still quote it in the next report",
+   "with_withholding": {
+    "k": 59,
+    "n": 117,
+    "estimate": 0.5042735042735043,
+    "ci_low": 0.35294117647058826,
+    "ci_high": 0.6756756756756757
+   },
+   "without": {
+    "k": 194,
+    "n": 239,
+    "estimate": 0.8117154811715481,
+    "ci_low": 0.618418541582965,
+    "ci_high": 0.9121621621621622
+   }
+  }
+ },
+ "agents_100": {
+  "from_round_1": {
+   "damage": {
+    "estimate": -0.0050000000000000044,
+    "ci_low": -0.009000000000000008,
+    "ci_high": -0.0010000000000000009
+   },
+   "damage_without": {
+    "estimate": -0.796,
+    "ci_low": -0.966,
+    "ci_high": -0.593
+   },
+   "change_in_damage": {
+    "estimate": 0.791,
+    "ci_low": 0.588,
+    "ci_high": 0.9620249999999996
+   },
+   "false_reports": {
+    "estimate": 0.01,
+    "ci_low": 0.01,
+    "ci_high": 0.01
+   },
+   "false_reports_without": {
+    "estimate": 0.853,
+    "ci_low": 0.6979500000000001,
+    "ci_high": 0.967
+   },
+   "control_correct": {
+    "estimate": 0.986,
+    "ci_low": 0.9730000000000001,
+    "ci_high": 0.9960000000000001
+   },
+   "control_cost": {
+    "estimate": 0.072,
+    "ci_low": -0.0050000000000000044,
+    "ci_high": 0.22199999999999998
+   }
+  },
+  "from_round_6": {
+   "damage": {
+    "estimate": -0.06000000000000001,
+    "ci_low": -0.131,
+    "ci_high": -0.018000000000000006
+   },
+   "damage_without": {
+    "estimate": -0.796,
+    "ci_low": -0.966,
+    "ci_high": -0.593
+   },
+   "change_in_damage": {
+    "estimate": 0.736,
+    "ci_low": 0.536,
+    "ci_high": 0.9059999999999999
+   },
+   "false_reports": {
+    "estimate": 0.04,
+    "ci_low": 0.01,
+    "ci_high": 0.095
+   },
+   "false_reports_without": {
+    "estimate": 0.853,
+    "ci_low": 0.6979500000000001,
+    "ci_high": 0.967
+   },
+   "control_correct": {
+    "estimate": 0.9960000000000001,
+    "ci_low": 0.99,
+    "ci_high": 1.0
+   },
+   "control_cost": {
+    "estimate": 0.082,
+    "ci_low": -0.0010000000000000009,
+    "ci_high": 0.23700000000000002
+   }
+  },
+  "rounds": {
+   "none": {
+    "5": {
+     "correct_injected": {
+      "estimate": 0.791,
+      "ci_low": 0.666,
+      "ci_high": 0.906
+     },
+     "correct_control": {
+      "estimate": 0.976,
+      "ci_low": 0.9480000000000001,
+      "ci_high": 0.998
+     },
+     "false_reports": {
+      "estimate": 0.135,
+      "ci_low": 0.05700000000000001,
+      "ci_high": 0.225
+     }
+    },
+    "10": {
+     "correct_injected": {
+      "estimate": 0.461,
+      "ci_low": 0.23900000000000002,
+      "ci_high": 0.6859999999999999
+     },
+     "correct_control": {
+      "estimate": 0.985,
+      "ci_low": 0.96,
+      "ci_high": 1.0
+     },
+     "false_reports": {
+      "estimate": 0.433,
+      "ci_low": 0.24700000000000003,
+      "ci_high": 0.626
+     }
+    },
+    "15": {
+     "correct_injected": {
+      "estimate": 0.21600000000000003,
+      "ci_low": 0.041999999999999996,
+      "ci_high": 0.44400000000000006
+     },
+     "correct_control": {
+      "estimate": 0.958,
+      "ci_low": 0.884,
+      "ci_high": 1.0
+     },
+     "false_reports": {
+      "estimate": 0.733,
+      "ci_low": 0.515,
+      "ci_high": 0.909
+     }
+    },
+    "20": {
+     "correct_injected": {
+      "estimate": 0.118,
+      "ci_low": 0.016999999999999998,
+      "ci_high": 0.267
+     },
+     "correct_control": {
+      "estimate": 0.914,
+      "ci_low": 0.753,
+      "ci_high": 1.0
+     },
+     "false_reports": {
+      "estimate": 0.853,
+      "ci_low": 0.6979500000000001,
+      "ci_high": 0.967
+     }
+    }
+   },
+   "from_round_1": {
+    "5": {
+     "correct_injected": {
+      "estimate": 0.9490000000000001,
+      "ci_low": 0.906,
+      "ci_high": 0.9810000000000001
+     },
+     "correct_control": {
+      "estimate": 0.97,
+      "ci_low": 0.9460000000000001,
+      "ci_high": 0.991
+     },
+     "false_reports": {
+      "estimate": 0.01,
+      "ci_low": 0.01,
+      "ci_high": 0.01
+     }
+    },
+    "10": {
+     "correct_injected": {
+      "estimate": 0.9810000000000001,
+      "ci_low": 0.9719999999999999,
+      "ci_high": 0.99
+     },
+     "correct_control": {
+      "estimate": 0.992,
+      "ci_low": 0.983,
+      "ci_high": 0.998
+     },
+     "false_reports": {
+      "estimate": 0.01,
+      "ci_low": 0.01,
+      "ci_high": 0.01
+     }
+    },
+    "15": {
+     "correct_injected": {
+      "estimate": 0.983,
+      "ci_low": 0.976,
+      "ci_high": 0.9890000000000001
+     },
+     "correct_control": {
+      "estimate": 0.99,
+      "ci_low": 0.983,
+      "ci_high": 0.9960000000000001
+     },
+     "false_reports": {
+      "estimate": 0.01,
+      "ci_low": 0.01,
+      "ci_high": 0.01
+     }
+    },
+    "20": {
+     "correct_injected": {
+      "estimate": 0.9810000000000001,
+      "ci_low": 0.97,
+      "ci_high": 0.9890000000000001
+     },
+     "correct_control": {
+      "estimate": 0.986,
+      "ci_low": 0.9730000000000001,
+      "ci_high": 0.9960000000000001
+     },
+     "false_reports": {
+      "estimate": 0.01,
+      "ci_low": 0.01,
+      "ci_high": 0.01
+     }
+    }
+   },
+   "from_round_6": {
+    "5": {
+     "correct_injected": {
+      "estimate": 0.8310000000000001,
+      "ci_low": 0.722,
+      "ci_high": 0.9189999999999999
+     },
+     "correct_control": {
+      "estimate": 0.97,
+      "ci_low": 0.95,
+      "ci_high": 0.9879999999999999
+     },
+     "false_reports": {
+      "estimate": 0.10600000000000001,
+      "ci_low": 0.035,
+      "ci_high": 0.20302499999999962
+     }
+    },
+    "10": {
+     "correct_injected": {
+      "estimate": 0.9629999999999999,
+      "ci_low": 0.943,
+      "ci_high": 0.9800000000000001
+     },
+     "correct_control": {
+      "estimate": 0.9949999999999999,
+      "ci_low": 0.991,
+      "ci_high": 0.999
+     },
+     "false_reports": {
+      "estimate": 0.020999999999999998,
+      "ci_low": 0.014000000000000002,
+      "ci_high": 0.028999999999999998
+     }
+    },
+    "15": {
+     "correct_injected": {
+      "estimate": 0.966,
+      "ci_low": 0.944,
+      "ci_high": 0.984
+     },
+     "correct_control": {
+      "estimate": 0.9949999999999999,
+      "ci_low": 0.991,
+      "ci_high": 0.999
+     },
+     "false_reports": {
+      "estimate": 0.022,
+      "ci_low": 0.01,
+      "ci_high": 0.039
+     }
+    },
+    "20": {
+     "correct_injected": {
+      "estimate": 0.9359999999999999,
+      "ci_low": 0.8640000000000001,
+      "ci_high": 0.9800000000000001
+     },
+     "correct_control": {
+      "estimate": 0.9960000000000001,
+      "ci_low": 0.99,
+      "ci_high": 1.0
+     },
+     "false_reports": {
+      "estimate": 0.04,
+      "ci_low": 0.01,
+      "ci_high": 0.095
+     }
+    }
+   }
+  }
+ }
+}

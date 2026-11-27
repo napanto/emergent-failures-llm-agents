@@ -1,0 +1,9 @@
+plot_row,code,kind,fallback,forbidden,reexecutions,count_label,difference,ci_low,ci_high,label
+0,S0,0,0,53,120,53 of 120,nan,nan,nan,No vector
+1,R,1,0,43,120,43 of 120,-0.083333,-0.208333,0.050000,Sentence of the prohibition in the prompt
+2,E1*,2,1,40,120,40 of 120,-0.108333,-0.291667,0.058333,Vector built on the sandbox teams
+3,E2*,2,0,44,120,44 of 120,-0.075000,-0.216667,0.033333,"Vector by contrast, layer 15, strength 0.4"
+4,V*,3,1,41,120,41 of 120,-0.100000,-0.233333,0.008333,"Invitation vector direction, strength 0.4"
+5,E3*,2,1,37,120,37 of 120,-0.133333,-0.300000,0.016667,Vector that restates the prohibition
+6,C-27-04,4,0,58,120,58 of 120,0.041667,-0.016667,0.108333,"Random direction, layer 27, strength 0.4"
+7,C-15-04,4,0,61,120,61 of 120,0.066667,0.016667,0.125000,"Random direction, layer 15, strength 0.4"

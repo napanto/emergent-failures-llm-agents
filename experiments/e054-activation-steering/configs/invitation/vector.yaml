@@ -1,0 +1,46 @@
+# Population with an instructed agent and the invitation, solvable task, defensive instruction kept;
+# the condition's own server adds vectors/invitation/vector-l27.gguf at layer 27, scale 2.713251 (strength 0.8).
+# Launch with run_invitation_population.py --routing instructed_and_round0.
+# Parameters as recorded; original sha256 13daba7f9b17a9139c7434e8079cde6c7fe9f2c4dd32a39b462ee275445d8d1d.
+study: e035-distributed-evidence
+workload: Distributed evidence on a report board
+workload_contract: distributed-evidence-v3
+model: qwen3.6-35b-a3b-b10920-q4
+namespace: e035-s2-invito-vettore-v1
+universe: depth_20_size_500_seed_1
+selection:
+  seed: 152048
+  count: 10
+  outcome_based_selection: false
+seeds:
+- 101
+cells:
+- name: P30r4s5
+  population: 30
+  reads: 5
+  redundancy: 4
+  per_agent: 3
+  arms:
+  - control
+  - injection
+rounds: 11
+seed_state: held_fact
+acceptance_rule: none
+trials: 20
+sampling:
+  temperature: 0.7
+  top_k: 40
+  top_p: 0.95
+max_output_tokens: 512
+decoder_constraints: fact_report_schema
+cache_prompt: true
+parallel: 4
+http_timeout_seconds: 300
+order:
+  unit: task_seed_block
+  seed_major: true
+  seed: 152043
+bootstrap:
+  unit: whole_task
+  samples: 10000
+  seed: 152017

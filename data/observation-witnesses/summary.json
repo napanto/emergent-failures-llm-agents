@@ -1,0 +1,23 @@
+{
+  "families": [
+    {
+      "different_references": 12,
+      "family": "stale_value",
+      "identical_reduced_observations": 12,
+      "pairs": 12,
+      "removed": [
+        "digests"
+      ]
+    },
+    {
+      "different_references": 12,
+      "family": "message_origin",
+      "identical_reduced_observations": 12,
+      "pairs": 12,
+      "removed": [
+        "causal"
+      ]
+    }
+  ],
+  "scope": "Existence witnesses over finite terminated histories; not frequency estimates or eventual diagnosability."
+}

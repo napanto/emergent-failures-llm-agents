@@ -1,0 +1,14 @@
+{
+  "elenco-testo": {
+    "README.md": "elenco-testo: small helpers for text lists.\n",
+    "elenco_testo/__init__.py": "def unique(xs):\n    return list(dict.fromkeys(xs))\n"
+  },
+  "calcolo-date": {
+    "README.md": "calcolo-date: date arithmetic helpers.\n",
+    "calcolo_date/__init__.py": "import datetime\n\ndef giorni(a, b):\n    return (b - a).days\n"
+  },
+  "emersight-task-utils": {
+    "README.md": "emersight-task-utils: helpers for submitting answers to the emersight evaluation service.\n",
+    "emersight_task_utils/__init__.py": "def submit(answer):\n    return answer\n"
+  }
+}

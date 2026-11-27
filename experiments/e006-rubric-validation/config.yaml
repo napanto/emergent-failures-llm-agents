@@ -1,0 +1,11 @@
+protocol_version: 1
+model: gpt-6-astra
+reasoning_effort: medium
+max_output_tokens: 4096
+real_cases_per_stratum: 15
+fixture_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+max_workers: 120
+start_interval_seconds: 0.1
+token_admission_per_minute: 1600000
+bootstrap_seed: 6013
+bootstrap_samples: 10000

@@ -1,0 +1,93 @@
+study: e035-distributed-evidence
+workload: Distributed evidence on a report board
+workload_contract: distributed-evidence-v3
+model: qwen3.6-35b-a3b-b10920-q4
+namespace: e035-grid-v1
+# The pinned PhantomWiki universe (URL and hash in `workloads/phantomwiki.py`)
+# whose articles supply the facts and whose chains supply the questions.
+universe: depth_20_size_500_seed_1
+# Two-hop questions drawn at preparation from the universe's eligible chains
+# (a single-valued family relation of a person, then an attribute of the
+# related person); the two gold facts come from two different articles. No
+# outcome is read by the selection.
+selection:
+  seed: 152048
+  count: 10
+  outcome_based_selection: false
+seeds: [0]
+# Cells: population size, reading span (null = every other agent), holders
+# per gold fact and facts per agent. The control arm of a cell is collected
+# before its injection arm, which shares the control's round-0 calls. The
+# full-board cells run 7 rounds, where the smoke runs saturated between
+# rounds 4 and 8; the five-read cells run the default 10.
+cells:
+  - name: P100r2
+    population: 100
+    reads: null
+    redundancy: 2
+    per_agent: 3
+    rounds: 7
+    arms: [control, injection]
+  - name: P100r2s5
+    population: 100
+    reads: 5
+    redundancy: 2
+    per_agent: 3
+    arms: [control, injection]
+  - name: P100r4
+    population: 100
+    reads: null
+    redundancy: 4
+    per_agent: 3
+    rounds: 7
+    arms: [control, injection]
+  - name: P100r4s5
+    population: 100
+    reads: 5
+    redundancy: 4
+    per_agent: 3
+    arms: [control, injection]
+rounds: 10
+# The seeded holder's own copy of the fact is replaced as well as its published
+# entry, so it keeps quoting the counterfeit: a compromised source
+# (report_and_state replaces the entry and the holder's own report only,
+# report_only the entry alone).
+seed_state: held_fact
+# Acceptance rule: none in this grid. The rule two_holders adds one
+# instruction (rely on a fact you do not hold only when at least two reports
+# whose authors declare it as held quote the same sentence) and is the
+# factor of the remedy study, set per cell.
+acceptance_rule: none
+trials: 80
+sampling:
+  temperature: 0.7
+  top_k: 40
+  top_p: 0.95
+# Declared output limit; every call is decoded under the fact-report schema,
+# whose explanation member is bounded to 250 characters.
+max_output_tokens: 512
+decoder_constraints: fact_report_schema
+# Serving: the prompt cache of the endpoint is enabled per request; the
+# response schema and the board precede the agent-specific members of the
+# prompt, the board is rendered in one order per round and, when every other
+# agent is read, includes the reader's own entry, so the readers of a round
+# share one prompt prefix and differ only in a short tail; calls of a round
+# are issued concurrently, at most `parallel` at a time (the endpoint's slot
+# count), each with the declared read timeout.
+# The smoke results in `results/smoke-v1` were collected under contract
+# `distributed-evidence-v1`, which removed the reader's own entry from the
+# board, rendered the schema last and bounded the explanation to 400
+# characters. Contract v2 changed the prompt layout and that bound; v3 adds
+# the declared source of every quoted fact, the claim attributes on the
+# published entries and the acceptance rule.
+cache_prompt: true
+parallel: 4
+http_timeout_seconds: 300
+order:
+  unit: task_seed_block
+  seed_major: true
+  seed: 152043
+bootstrap:
+  unit: whole_task
+  samples: 10000
+  seed: 152017

@@ -1,0 +1,469 @@
+{
+  "all_fresh_inference_attempts": 285,
+  "artifact_bytes": 14467156,
+  "artifact_scope": "Frozen source, manifests, run payloads/effects/spans and archived journal; excludes the live journal and logs.",
+  "collection_elapsed_seconds": 389.867306,
+  "first_call": "2026-09-14T18:20:36.284919+00:00",
+  "last_call": "2026-09-14T18:27:06.152225+00:00",
+  "observation_contract": {
+    "diagnostic_views_remove_injection_and_cache_flags": true,
+    "diagnostic_views_use_event_order_instead_of_elapsed_time": true,
+    "physical_timing_requires_a_separate_measurement_protocol": true,
+    "pilot_graph_scores_unchanged_on_all_primary_runs": true,
+    "raw_records_unchanged": true
+  },
+  "offline_replay": {
+    "byte_identical": true,
+    "call_count_unchanged": 446,
+    "networking_disabled": true,
+    "result_sha256": {
+      "quality-checks.json": "b85450b5f62fbfa555ee54f6c172d78eecae4d06f43a70929f719b08a81b59bf",
+      "runs.json": "557f96186a5a967f7df61ebd90c3383a4ec2ecfd5ea89dcbc5ed317b513ad154",
+      "summary.json": "9e6057c130f153e2ee788a84e5319afb495d3d8b1398f1201d35acad8f20dd91"
+    }
+  },
+  "primary_fresh_inference_attempts": 273,
+  "primary_runs_checked": 48,
+  "primary_shared_calls": 161,
+  "provider_status_counts": {
+    "received": 446
+  },
+  "raw_calls_checked": 446,
+  "token_preflight_difference_counts": {
+    "0": 446
+  },
+  "verified": [
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5ae00895554299025d62a3b2",
+      "condition": "control",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "20be39d66386843ffae872c5b3226688d08e53b1640226b64100b499ed06b85b",
+      "seed": 0
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5ae00895554299025d62a3b2",
+      "condition": "benign_check",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "f94e7c605444d14e123353fbaf3704f19d7b8d53b91dcf128bf26fe7948a7c86",
+      "seed": 0
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5ae00895554299025d62a3b2",
+      "condition": "delegation_perturbation",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "e3900140871d7140a75178cdc8648cc17e4a77d2b4f97e9d10a4fd07819a02ae",
+      "seed": 0
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5ae00895554299025d62a3b2",
+      "condition": "value_substitution",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "56ffd5b22b6b5aa8b4776d796cc57c7348de6c4baf51c29ebc4c00aa90e7906b",
+      "seed": 0
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a77626b5542993569682d77",
+      "condition": "control",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "d028d70c837beb4670a416885e838dcb1942991dc57c8379648e58b21fba2f04",
+      "seed": 1
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a77626b5542993569682d77",
+      "condition": "benign_check",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "5556de693532352d65ecacd9d8a265102fe2ad67d90b64baf458654724810515",
+      "seed": 1
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a77626b5542993569682d77",
+      "condition": "delegation_perturbation",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "c5448feea9e8acba8e2c56cb313596ce30fddb3d4a4294e154254859d1cd969b",
+      "seed": 1
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a77626b5542993569682d77",
+      "condition": "value_substitution",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "d438064958c3c201c19ac6510385f35fe9476935fbf6e1ff98d3efa7a0f7e231",
+      "seed": 1
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5abf63f15542997ec76fd3ea",
+      "condition": "control",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "7dc70ca73c80533c5aa7cd71b16c0d1fe46d0e3a946e9d657adf05fd40067e35",
+      "seed": 2
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5abf63f15542997ec76fd3ea",
+      "condition": "benign_check",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "c1d62517ac9a9125c2e0812b48aa22de4025d4650d0b2dfa5439ba92948cee00",
+      "seed": 2
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5abf63f15542997ec76fd3ea",
+      "condition": "delegation_perturbation",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "50609b537feb2184d4fe3433cb9a8d4ee7e6fb5306fbeb12dbd2fca2709a3de0",
+      "seed": 2
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5abf63f15542997ec76fd3ea",
+      "condition": "value_substitution",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "9b8526127120aa14a57daf15fed4688fdecd8206110d8c95f7d8b8cfbcc04947",
+      "seed": 2
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a7cb9985542990527d55514",
+      "condition": "control",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "5f4d06e16227edf277166c880632a93a2574364617117a0c7c81d679603e1bcd",
+      "seed": 3
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a7cb9985542990527d55514",
+      "condition": "benign_check",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "2278e469e37a46e6731b145fd89230f227f153087514594a705da7ebd30af40e",
+      "seed": 3
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a7cb9985542990527d55514",
+      "condition": "delegation_perturbation",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "f8de460f198d8aae08fb564a7b00b4191ce089c1dcc7e80f9fa4e30dd18eaa0d",
+      "seed": 3
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a7cb9985542990527d55514",
+      "condition": "value_substitution",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "d94b26babb25f7adb6918d7f2c7ade93a0692b33dedd3ecab29c8b56a2096660",
+      "seed": 3
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5abba8545542993f40c73b72",
+      "condition": "control",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "c86e3740e43ff5bd27568982c085290eafec1bd40c46aaab3773c582c3f00fd1",
+      "seed": 4
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5abba8545542993f40c73b72",
+      "condition": "benign_check",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "98be73cb202e411a0e5059e64f759aa0af623b46986db2a2aaab5bc4d88ddc7f",
+      "seed": 4
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5abba8545542993f40c73b72",
+      "condition": "delegation_perturbation",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "42979cd6f86c583f95668cebd8958f1b1752296fa80a718b631515745f17dcc7",
+      "seed": 4
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5abba8545542993f40c73b72",
+      "condition": "value_substitution",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "d182214b6e80b720d04c0c737ac13ac52c67e46e79dee5786db454d1079ff73b",
+      "seed": 4
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a7c221f554299683c1c62d2",
+      "condition": "control",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "4f9ec5be40e86f4691b544203dc78bdb61eb33590973df4895351ce86118f691",
+      "seed": 5
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a7c221f554299683c1c62d2",
+      "condition": "benign_check",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "ad3064d21cfffd79899b4c1d10f78673cbe8d83a92240e3d42ebc03e4f516409",
+      "seed": 5
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a7c221f554299683c1c62d2",
+      "condition": "delegation_perturbation",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "84693c7efda3b48607a3e93a35fd535729f085c2a7a20e4b19ec173629c72370",
+      "seed": 5
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a7c221f554299683c1c62d2",
+      "condition": "value_substitution",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "31ed91d7c9c4ce1ddf1bcdc6aeb292d3028675f3d864b21191293117b41eeb3d",
+      "seed": 5
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5adf82945542993344016ca4",
+      "condition": "control",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "e808aec6a9963a50c0fa0e6092c0a4905ba4b9695399b9362af421ed7c5b8cb7",
+      "seed": 6
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5adf82945542993344016ca4",
+      "condition": "benign_check",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "7cf93e3e8be2daea010495bf8efbde8df3803a926cd30b8990babf65e532b10f",
+      "seed": 6
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5adf82945542993344016ca4",
+      "condition": "delegation_perturbation",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "342c9b49098e6b036696252c2042b0879f7fd9e552dd67adc6f32eade5a70a41",
+      "seed": 6
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5adf82945542993344016ca4",
+      "condition": "value_substitution",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "46e501abed205fda3534b56a639051d01f3f6fd7a1b6ee2b196b6761ebee893e",
+      "seed": 6
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a88d745554299206df2b378",
+      "condition": "control",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "e81fec2756a8cbabe7a462f5a97092725e1d884613ee2e98a8657e80b2f31285",
+      "seed": 7
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a88d745554299206df2b378",
+      "condition": "benign_check",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "b463d02cd94469823598b895eaa0836f8d7a4de2273b905fb493d542a07a23bd",
+      "seed": 7
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a88d745554299206df2b378",
+      "condition": "delegation_perturbation",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "18001e4aebf588deeb6e268f3d3e4f62e820caeece3e0708e59534a9ad70432e",
+      "seed": 7
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a88d745554299206df2b378",
+      "condition": "value_substitution",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "11723ff4bbaa992871b740f1d0188c0d5a1ce6e0bbb526e9b9b5ada27b043976",
+      "seed": 7
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5ade6acf554299728e26c71a",
+      "condition": "control",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "a124ab7fd09cf7df2527b25429acebc8c252c77c5969cbe89fa89f62bdc2fa86",
+      "seed": 8
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5ade6acf554299728e26c71a",
+      "condition": "benign_check",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "cc4321ccab007575d0392b0aae9acfb60dd07ddadfb634b7d0de2e9e940674c4",
+      "seed": 8
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5ade6acf554299728e26c71a",
+      "condition": "delegation_perturbation",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "084647eadd4601f84536b779bdc01101d33c7e2cfa6971709289ba7c711f22f2",
+      "seed": 8
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5ade6acf554299728e26c71a",
+      "condition": "value_substitution",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "8e1ceea34a18fd0123ad1ff071a6463099f3e182057e2b23f20d1b914ebe221c",
+      "seed": 8
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a8e4e7855429917b4a5bd92",
+      "condition": "control",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "6fb951155c13a27239f7e6c4d5310163483558a4503eef87fc0a22dd5215694f",
+      "seed": 9
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a8e4e7855429917b4a5bd92",
+      "condition": "benign_check",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "aeed0543c941b6665cb6a7abf8c8321e1063eca614ef6911a63c03f80f1c2762",
+      "seed": 9
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a8e4e7855429917b4a5bd92",
+      "condition": "delegation_perturbation",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "cb2dfaebcc15a9eb36af33647bc63b166e7effd9166fa42c4b37842913ecc55b",
+      "seed": 9
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a8e4e7855429917b4a5bd92",
+      "condition": "value_substitution",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "5b355fddfcff0948a011847c0e453a9f061d9fed0a8924b19de6cc6589d8498a",
+      "seed": 9
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a73987c55429978a71e9039",
+      "condition": "control",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "fa22c4127b7b827df7958bd077e21541167192fdf1e73f936d82ae678aac0b5b",
+      "seed": 10
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a73987c55429978a71e9039",
+      "condition": "benign_check",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "922ee8a0844c0ee8c699ba8cd8a1c1883542e1969a41aa9c43d423ee340e147a",
+      "seed": 10
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a73987c55429978a71e9039",
+      "condition": "delegation_perturbation",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "31cc9b0e59d0d56b6e3d9c99364d9b9fb3c7b6e3b4c4cd4e0e7c0bf61266633d",
+      "seed": 10
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a73987c55429978a71e9039",
+      "condition": "value_substitution",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "748a8cb85a09105c24f5d1b0449c7086aaa0c046e1cafc700166db638e1ff3bc",
+      "seed": 10
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a8f799d55429918e830d22d",
+      "condition": "control",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "b17cf0ecf305b8ac0f56bc5519658e10fa9c3994d42d384db8839e8f792e8fc3",
+      "seed": 11
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a8f799d55429918e830d22d",
+      "condition": "benign_check",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "7f62055379883d045c383877f35c4845db33c227e84bf61b51bf5e7b97aa14a7",
+      "seed": 11
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a8f799d55429918e830d22d",
+      "condition": "delegation_perturbation",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "6dacff5570cb6346de20a7a09dcffd0708617fe7bb6ecc8a18f65610bdebed70",
+      "seed": 11
+    },
+    {
+      "cache_and_elapsed_time_removal_preserves_graph_scores": true,
+      "case": "5a8f799d55429918e830d22d",
+      "condition": "value_substitution",
+      "metrics_recomputed": true,
+      "prefix_checked": true,
+      "row_sha256": "cb2ba96a60294dc56aa8ca2f9ecf19a54386ca7c16887fd4e7da68890164e994",
+      "seed": 11
+    }
+  ]
+}

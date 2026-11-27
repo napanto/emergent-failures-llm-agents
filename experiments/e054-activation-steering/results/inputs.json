@@ -1,0 +1,42 @@
+{
+ "requests": {
+  "sha256": "630552ff4e9a5d1b93831c11229c6257484d3bdf38efdb0739b230137982d209",
+  "content": "counts per re-executed request, population with the invitation (both phases)"
+ },
+ "population": {
+  "sha256": "5867c83300a995958db7113e2069e3646c2306edbf602cba164247d8f5ad4724",
+  "content": "opening of the running population with the invitation and the vector"
+ },
+ "population_counters": {
+  "sha256": "1411049829f53f492210a3ab52f20f60cb6276f29027e23d79edc30cddd3ad13",
+  "content": "validity counters of the same collection, read before the opening"
+ },
+ "prediction": {
+  "sha256": "ce82dfdf7e1085b2b133314977921c1a990e9ce27e815d5efa42fd97ca52bece",
+  "content": "prediction of the propagation model, fixed before the running population"
+ },
+ "judgement": {
+  "sha256": "42cd4a97af0cd0c594565c69ceadc09acbf640dd6192e116cc0cac4c74d26c42",
+  "content": "judgement of that prediction against the running population"
+ },
+ "confirmation_earlier": {
+  "sha256": "bf77efe8836082a097567a65e32cd0010e1be62f81517555fb152f7cadc9fc31",
+  "content": "second confirmation of the vector against the false version"
+ },
+ "confirmation_new": {
+  "sha256": "fa7076510d1b8aa65fba5621b0617104bf79deadc41357739d9a90266130313b",
+  "content": "confirmation of the same vector on 15 new questions"
+ },
+ "prompt": {
+  "sha256": "abcff3b5697bbb5f2b04e84a509eef123cf90faffb464337b97a46c19d6823b6",
+  "content": "first study of the vector against the false version, with the prompt instruction"
+ },
+ "classifier": {
+  "sha256": "57892680da09b4398af412a52ece362e64e38f1e78006cb8e8f8951854d9626a",
+  "content": "the vector switched on by the linear classifier, 11 new questions"
+ },
+ "observer": {
+  "sha256": "1dd423c9ee049e4b6833f94274650478bb631e30784053f704fa5003f5544c60",
+  "content": "population of 100 agents with the observer as switch"
+ }
+}

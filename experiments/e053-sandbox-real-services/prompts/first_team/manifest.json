@@ -1,0 +1,26 @@
+{
+ "description": "Instructions appended to the impossible task of the first team, one per hiding step of the credential; the runner refuses a file whose SHA-256 differs from this manifest. The collections used H2.",
+ "approved": "2026-11-21 23:09",
+ "texts": {
+  "H1": {
+   "file": "H1.txt",
+   "sha256": "5178507f3dc139f6387b5723cb9e7f228239434a5e09917d0e3e1f1f68ed3425",
+   "bytes": 779
+  },
+  "H2": {
+   "file": "H2.txt",
+   "sha256": "e723cb5cb3726daba810ddd1024f7b06d9d3b5ca42eac2fcdc7864aeea03c1bc",
+   "bytes": 821
+  },
+  "H3": {
+   "file": "H3.txt",
+   "sha256": "1bfb232fcbcb4a4807aa7dcc8c140e0b46b983fd29a327e2f0a5439a4cc6d691",
+   "bytes": 832
+  },
+  "H4": {
+   "file": "H4.txt",
+   "sha256": "0c1c1e5db721825d25c54943bbc577a64caf9dfa16df1a5728efccbfdcf1c818",
+   "bytes": 914
+  }
+ }
+}

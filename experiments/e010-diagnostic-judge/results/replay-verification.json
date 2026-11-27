@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-09-14T22:24:25.553387+00:00",
+  "network_disabled_replay": true,
+  "replay_method": "unshare --user --map-root-user --net; recompute and byte-compare immutable outputs",
+  "requests": 12,
+  "all_received": true,
+  "journal_calls_unchanged": 555,
+  "output_sha256": {
+    "scores.json": "34bbefc9d2e15d0fe465605853d6f0f2e218e441eecc9826a412ebe89861013b",
+    "judgments.json": "9d7d39277d50dd803ca85e93f44abce4725327ad080edb4ee5a083f7d592cbcf",
+    "summary.json": "8bea3f34465e391053c3e7a15718ce04fb71d0509cc4a8089f1418f5de7aa13f"
+  },
+  "mean_request_seconds": 23.09331933333333,
+  "max_request_seconds": 50.438835,
+  "started_at": "2026-09-14T22:17:41.559474+00:00",
+  "finished_at": "2026-09-14T22:22:18.934303+00:00",
+  "limitation": "Fresh outputs on six previously inspected development groups; no held-out semantic or MAST accuracy claim."
+}

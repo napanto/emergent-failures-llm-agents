@@ -1,0 +1,90 @@
+{
+  "interpretation": "Post-hoc diagnostic; original scores and predictions remain unchanged.",
+  "strata": [
+    {
+      "stratum": "Algorithm-Generated",
+      "method": "structured",
+      "judgments": 30,
+      "covered": 0,
+      "joint_matches": 0,
+      "selective_joint_agreement": null
+    },
+    {
+      "stratum": "Hand-Crafted",
+      "method": "structured",
+      "judgments": 30,
+      "covered": 10,
+      "joint_matches": 10,
+      "selective_joint_agreement": 1.0
+    }
+  ],
+  "cause_status_counts": {
+    "insufficient_evidence": 50,
+    "supported_single": 10
+  },
+  "frozen_coherence_passes": 50,
+  "coherence_without_action_unique_inventory": 60,
+  "flagged_judgments": [
+    {
+      "id": "development/Algorithm-Generated/80.json/repeat-0",
+      "issues": [
+        "duplicate_error_location"
+      ]
+    },
+    {
+      "id": "development/Algorithm-Generated/80.json/repeat-1",
+      "issues": [
+        "duplicate_error_location"
+      ]
+    },
+    {
+      "id": "development/Algorithm-Generated/80.json/repeat-2",
+      "issues": [
+        "duplicate_error_location"
+      ]
+    },
+    {
+      "id": "development/Algorithm-Generated/80.json/repeat-3",
+      "issues": [
+        "duplicate_error_location"
+      ]
+    },
+    {
+      "id": "development/Algorithm-Generated/80.json/repeat-4",
+      "issues": [
+        "duplicate_error_location"
+      ]
+    },
+    {
+      "id": "development/Algorithm-Generated/80.json/repeat-7",
+      "issues": [
+        "duplicate_error_location"
+      ]
+    },
+    {
+      "id": "development/Algorithm-Generated/80.json/repeat-9",
+      "issues": [
+        "duplicate_error_location"
+      ]
+    },
+    {
+      "id": "development/Algorithm-Generated/81.json/repeat-0",
+      "issues": [
+        "duplicate_error_location"
+      ]
+    },
+    {
+      "id": "development/Algorithm-Generated/81.json/repeat-3",
+      "issues": [
+        "duplicate_error_location"
+      ]
+    },
+    {
+      "id": "development/Algorithm-Generated/81.json/repeat-4",
+      "issues": [
+        "duplicate_error_location"
+      ]
+    }
+  ],
+  "scope": "Several distinct errors at one step need not be contradictory. Removing that constraint validates location/evidence structure only, not semantic correctness."
+}

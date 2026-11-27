@@ -1,0 +1,285 @@
+{
+  "independent_question_groups": 6,
+  "requests": 120,
+  "per_task": [
+    {
+      "case": "Algorithm-Generated/122.json",
+      "model": "gpt-5.6-sol",
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 0.0,
+      "step_correct": 0.0,
+      "joint_correct": 0.0,
+      "speaker_consistent": 1.0,
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 9,
+      "repeat_disagreement": 0.2
+    },
+    {
+      "case": "Algorithm-Generated/122.json",
+      "model": "gpt-6-astra",
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 0.0,
+      "step_correct": 0.0,
+      "joint_correct": 0.0,
+      "speaker_consistent": 1.0,
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Algorithm-Generated/80.json",
+      "model": "gpt-5.6-sol",
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0,
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Algorithm-Generated/80.json",
+      "model": "gpt-6-astra",
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0,
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Algorithm-Generated/81.json",
+      "model": "gpt-5.6-sol",
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0,
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Algorithm-Generated/81.json",
+      "model": "gpt-6-astra",
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0,
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Hand-Crafted/12.json",
+      "model": "gpt-5.6-sol",
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 0.8,
+      "step_correct": 0.8,
+      "joint_correct": 0.8,
+      "speaker_consistent": 1.0,
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 16,
+      "repeat_disagreement": 0.35555555555555557
+    },
+    {
+      "case": "Hand-Crafted/12.json",
+      "model": "gpt-6-astra",
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0,
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Hand-Crafted/33.json",
+      "model": "gpt-5.6-sol",
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0,
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Hand-Crafted/33.json",
+      "model": "gpt-6-astra",
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0,
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Hand-Crafted/48.json",
+      "model": "gpt-5.6-sol",
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0,
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    },
+    {
+      "case": "Hand-Crafted/48.json",
+      "model": "gpt-6-astra",
+      "requests": 10,
+      "valid": 1.0,
+      "agent_correct": 1.0,
+      "step_correct": 1.0,
+      "joint_correct": 1.0,
+      "speaker_consistent": 1.0,
+      "valid_repeat_pairs": 45,
+      "disagreeing_repeat_pairs": 0,
+      "repeat_disagreement": 0.0
+    }
+  ],
+  "estimates": [
+    {
+      "model": "gpt-5.6-sol",
+      "metric": "valid",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "degenerate_interval": true
+    },
+    {
+      "model": "gpt-6-astra",
+      "metric": "valid",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "degenerate_interval": true
+    },
+    {
+      "model": "astra_minus_sol",
+      "metric": "valid",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "degenerate_interval": true
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "metric": "agent_correct",
+      "mean": 0.8,
+      "ci_low": 0.4666666666666667,
+      "ci_high": 1.0,
+      "degenerate_interval": false
+    },
+    {
+      "model": "gpt-6-astra",
+      "metric": "agent_correct",
+      "mean": 0.8333333333333334,
+      "ci_low": 0.5,
+      "ci_high": 1.0,
+      "degenerate_interval": false
+    },
+    {
+      "model": "astra_minus_sol",
+      "metric": "agent_correct",
+      "mean": 0.033333333333333326,
+      "ci_low": 0.0,
+      "ci_high": 0.09999999999999998,
+      "degenerate_interval": false
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "metric": "step_correct",
+      "mean": 0.8,
+      "ci_low": 0.4666666666666667,
+      "ci_high": 1.0,
+      "degenerate_interval": false
+    },
+    {
+      "model": "gpt-6-astra",
+      "metric": "step_correct",
+      "mean": 0.8333333333333334,
+      "ci_low": 0.5,
+      "ci_high": 1.0,
+      "degenerate_interval": false
+    },
+    {
+      "model": "astra_minus_sol",
+      "metric": "step_correct",
+      "mean": 0.033333333333333326,
+      "ci_low": 0.0,
+      "ci_high": 0.09999999999999998,
+      "degenerate_interval": false
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "metric": "joint_correct",
+      "mean": 0.8,
+      "ci_low": 0.4666666666666667,
+      "ci_high": 1.0,
+      "degenerate_interval": false
+    },
+    {
+      "model": "gpt-6-astra",
+      "metric": "joint_correct",
+      "mean": 0.8333333333333334,
+      "ci_low": 0.5,
+      "ci_high": 1.0,
+      "degenerate_interval": false
+    },
+    {
+      "model": "astra_minus_sol",
+      "metric": "joint_correct",
+      "mean": 0.033333333333333326,
+      "ci_low": 0.0,
+      "ci_high": 0.09999999999999998,
+      "degenerate_interval": false
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "metric": "speaker_consistent",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "degenerate_interval": true
+    },
+    {
+      "model": "gpt-6-astra",
+      "metric": "speaker_consistent",
+      "mean": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "degenerate_interval": true
+    },
+    {
+      "model": "astra_minus_sol",
+      "metric": "speaker_consistent",
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "degenerate_interval": true
+    }
+  ],
+  "limitation": "Six question groups support a diagnostic, not general judge validation."
+}

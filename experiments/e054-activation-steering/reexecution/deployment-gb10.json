@@ -1,0 +1,42 @@
+{
+ "content": "Expected identities of the deployment of the re-executions on the GB10 workstation (llama.cpp b10920, commit eafe15a; build_info is the value that the server reports), settings of the residual reader and timeouts. Add the paths engine, weights, include (llama.cpp headers at the engine's commit) and reader_source before use.",
+ "port": 8080,
+ "expected": {
+  "architecture": "qwen35moe",
+  "n_layer": 40,
+  "n_embd": 2048,
+  "driver": "580.126.09",
+  "build_info": "b1-eafe15a",
+  "engine_sha256": {
+   "llama-server": "1507d25c90224aa0d38694daddba220e709e80450331765d41f7d784f70d53d8",
+   "libggml-base.so.0.23.0": "a2cbd2711b706f9340803f896d123ca7479b9dc57aeaae894d30a7c27fab06df",
+   "libggml-cpu.so.0.23.0": "b806a9334dadf56d83226f192fb18de20621e78dc5cee1363ba027bc00674d37",
+   "libggml-cuda.so.0.23.0": "5c4098a82a05badc2df932125ba3a2dc65c5f6675db307e49d9d358b124d504f",
+   "libggml.so.0.23.0": "c464c2829e768717fb2c3aad8683c0cf9bedcce9494e3f6789d9a3d5810491bd",
+   "libllama-common.so.0.4.0": "e70fd788a37839be7ad00375e6d8197f50ab795f99697dccf15cdd3253777a45",
+   "libllama.so.0.4.0": "2bf56e6d93581bced74a4a292d4e7b35e0e796b32ac176abac1bcb1a7c34f1a2",
+   "libmtmd.so.0.4.0": "a1ea03e53ba435e6b5d220d87a31d10a9108d27dab8e45e92c3dfda457b5b22c",
+   "libllama-server-impl.so": "44ff824160d55fee306aee51d7e8fae641f196e5bab6d9e30d9d1b70a65e8270"
+  },
+  "template_tail_no_thinking": "<think>\n\n</think>\n\n",
+  "weights_sha256": "55983c5a75a1ab969824077b3bb3de4146e82a9234072b48ad4e8f92ad3fe9f1",
+  "weights_bytes": 22853663008
+ },
+ "tool": {
+  "threads": 8,
+  "ctx": 8192,
+  "ubatch": 512,
+  "ngl": 999,
+  "flash_attn": 1,
+  "compiler": "g++",
+  "link": [
+   "libllama.so.0.4.0",
+   "libggml.so.0.23.0",
+   "libggml-base.so.0.23.0"
+  ]
+ },
+ "timeouts": {
+  "server_start": 900,
+  "call": 600
+ }
+}

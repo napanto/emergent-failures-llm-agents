@@ -1,0 +1,142 @@
+{
+ "prediction": {
+  "chain": "B2",
+  "rule": "odds",
+  "judged_arm": "random_direction"
+ },
+ "seed": 152017,
+ "resamples": 10000,
+ "all_questions": {
+  "questions": [
+   "q0000",
+   "q0001",
+   "q0002",
+   "q0003",
+   "q0004",
+   "q0005",
+   "q0006",
+   "q0007",
+   "q0008",
+   "q0009"
+  ],
+  "difference_random_direction_minus_no_vector": {
+   "observed": -0.23793103448275862,
+   "observed_ci95": [
+    -0.4275862068965517,
+    -0.06896551724137932
+   ],
+   "predicted": -0.03834861712373139,
+   "interval90": [
+    -0.17931034482758612,
+    0.07931034482758625
+   ],
+   "inside_interval": false,
+   "predicted_direction": true,
+   "references_with_observed_base": {
+    "no change": 0.0,
+    "single agent reduction": -0.057692307692307696
+   },
+   "errors": {
+    "model": 0.19958241735902724,
+    "no change": 0.23793103448275862,
+    "single agent reduction": 0.18023872679045094
+   },
+   "verdict": "refuted",
+   "not_discriminating_before_the_data": true,
+   "references_inside_the_interval_before_the_data": {
+    "no_change": true,
+    "single_agent_reduction": true
+   }
+  },
+  "level_with_random_direction": {
+   "observed": 0.6931034482758621,
+   "observed_ci95": [
+    0.4517241379310345,
+    0.9068965517241379
+   ],
+   "predicted": 0.9160326025016088,
+   "interval90": [
+    0.789655172413793,
+    0.9896551724137931
+   ],
+   "inside_interval": false
+  },
+  "level_without_vector": {
+   "observed": 0.9310344827586207,
+   "observed_ci95": [
+    0.8620689655172413,
+    0.993103448275862
+   ],
+   "predicted": 0.9543812196253402,
+   "interval90": [
+    0.8620689655172414,
+    1.0
+   ],
+   "inside_interval": true
+  }
+ },
+ "held_out": {
+  "questions": [
+   "q0000",
+   "q0002",
+   "q0004",
+   "q0005",
+   "q0008"
+  ],
+  "difference_random_direction_minus_no_vector": {
+   "observed": -0.2482758620689655,
+   "observed_ci95": [
+    -0.503448275862069,
+    -0.048275862068965524
+   ],
+   "predicted": -0.02317498709448096,
+   "interval90": [
+    -0.14482758620689662,
+    0.03448275862068962
+   ],
+   "inside_interval": false,
+   "predicted_direction": true,
+   "references_with_observed_base": {
+    "no change": 0.0,
+    "single agent reduction": -0.056837606837606844
+   },
+   "errors": {
+    "model": 0.22510087497448455,
+    "no change": 0.2482758620689655,
+    "single agent reduction": 0.19143825523135866
+   },
+   "verdict": "refuted",
+   "not_discriminating_before_the_data": true,
+   "references_inside_the_interval_before_the_data": {
+    "no_change": true,
+    "single_agent_reduction": true
+   }
+  },
+  "level_with_random_direction": {
+   "observed": 0.6689655172413793,
+   "observed_ci95": [
+    0.3448275862068965,
+    0.9517241379310345
+   ],
+   "predicted": 0.9612201875925399,
+   "interval90": [
+    0.8344827586206897,
+    1.0
+   ],
+   "inside_interval": false
+  },
+  "level_without_vector": {
+   "observed": 0.9172413793103449,
+   "observed_ci95": [
+    0.8206896551724137,
+    1.0
+   ],
+   "predicted": 0.9843951746870209,
+   "interval90": [
+    0.9172413793103449,
+    1.0
+   ],
+   "inside_interval": true
+  }
+ }
+}

@@ -1,0 +1,10 @@
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+turns: [20, 200, 2000, 20000]
+methods: [full, without_causal, genai_memory_ordering]
+agents: 4
+keys: 8
+repetitions: 3
+memory_passes_per_cell: 1
+bootstrap_samples: 10000
+bootstrap_seed: 20260915
+arrival_order: completion

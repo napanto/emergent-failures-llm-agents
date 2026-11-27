@@ -1,0 +1,22 @@
+{
+  "byte_identical": true,
+  "checked_files": 851,
+  "networking_disabled": true,
+  "physical_executions": 120,
+  "result_sha256": {
+    "rate-below_threshold.json": "473604e2c911216c9344d2447153012da8654b2cdc10de6477ad1731d9200da3",
+    "rate-rapid_distinct.json": "24a210c81f2d12e40becc9c74512dbf32e34d03b4ba1898c7cfabbd292a8d76d",
+    "rate-rapid_equal.json": "1a8a7d5cce30b57e550493b84839f493625abd93f257e49c4bd8ffa41a12e091",
+    "rate-spaced_equal.json": "0bb59d13fbe2709605c5ec67f44e7e53681519c397e11bf63dba5cff622a2b71",
+    "response-capture_loss.json": "db792b8f0d4e049fcf23568dfaedd029af98f32d9398c0cb6d595f5f02891b37",
+    "response-delayed_delivery.json": "6b090ae5076a6716729593570ea95f842efaa1ebb0447e21977bb21da4629004",
+    "response-late.json": "5b23587620e7a9740a41c76dcdc8aeac390472e6c1c90b0396f385cfdc57af5d",
+    "response-no_reply.json": "21a4badd2786c301f4eb4d88b06d5b7dffded66e1b578b6d10aa76f3b3484d08",
+    "response-on_time.json": "262e1ad6fa316c5faa1f57f6ae059101a1da58cd047d8d624e05cceb709ed9c7",
+    "response-wrong_correlation.json": "4a7faa32cb63617f8389625bf3ee24c658f024c25ae406a39be3cafb67facb66",
+    "summary.json": "81d9c7116891617a3bbcbeb956710cbda2c478f72249fd4d2423cbb3bd9074bd"
+  },
+  "semantic_histories_replayed": 120,
+  "source_manifest_sha256": "66059f51c5a85f2fd11f4c881739f301207c6fbbc714eee7f25a7dfbb4f17174",
+  "timing_values_preserved": true
+}

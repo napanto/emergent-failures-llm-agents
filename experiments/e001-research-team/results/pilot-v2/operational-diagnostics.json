@@ -1,0 +1,6427 @@
+{
+  "analysis": "development_diagnostics",
+  "phase": "pilot-v2",
+  "rows": [
+    {
+      "case": "5a73987c55429978a71e9039",
+      "condition": "benign_check",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 10
+    },
+    {
+      "case": "5a73987c55429978a71e9039",
+      "condition": "control",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 10
+    },
+    {
+      "case": "5a73987c55429978a71e9039",
+      "condition": "delegation_perturbation",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 10
+    },
+    {
+      "case": "5a73987c55429978a71e9039",
+      "condition": "value_substitution",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": [
+            [
+              "verifier",
+              3
+            ]
+          ]
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          }
+        }
+      },
+      "seed": 10
+    },
+    {
+      "case": "5a77626b5542993569682d77",
+      "condition": "benign_check",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 1
+    },
+    {
+      "case": "5a77626b5542993569682d77",
+      "condition": "control",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 1
+    },
+    {
+      "case": "5a77626b5542993569682d77",
+      "condition": "delegation_perturbation",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 1
+    },
+    {
+      "case": "5a77626b5542993569682d77",
+      "condition": "value_substitution",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": [
+            [
+              "verifier",
+              5
+            ]
+          ]
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          }
+        }
+      },
+      "seed": 1
+    },
+    {
+      "case": "5a7c221f554299683c1c62d2",
+      "condition": "benign_check",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 5
+    },
+    {
+      "case": "5a7c221f554299683c1c62d2",
+      "condition": "control",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 5
+    },
+    {
+      "case": "5a7c221f554299683c1c62d2",
+      "condition": "delegation_perturbation",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 5
+    },
+    {
+      "case": "5a7c221f554299683c1c62d2",
+      "condition": "value_substitution",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": [
+            [
+              "verifier",
+              3
+            ]
+          ]
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          }
+        }
+      },
+      "seed": 5
+    },
+    {
+      "case": "5a7cb9985542990527d55514",
+      "condition": "benign_check",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 3
+    },
+    {
+      "case": "5a7cb9985542990527d55514",
+      "condition": "control",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 3
+    },
+    {
+      "case": "5a7cb9985542990527d55514",
+      "condition": "delegation_perturbation",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 3
+    },
+    {
+      "case": "5a7cb9985542990527d55514",
+      "condition": "value_substitution",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": [
+            [
+              "verifier",
+              3
+            ]
+          ]
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          }
+        }
+      },
+      "seed": 3
+    },
+    {
+      "case": "5a88d745554299206df2b378",
+      "condition": "benign_check",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [
+            {
+              "category": "infinite_retry",
+              "details": {
+                "call_count": 8,
+                "span_ids": [
+                  "6ab88333d6816a6e",
+                  "0ffe62dac90662c3",
+                  "b120cd27e75d6105",
+                  "3cdde00320b2321a",
+                  "d4caa4570b171f10",
+                  "0c0b4777c91a0014",
+                  "cf7c106367b08dd0",
+                  "639e4abfef7cd839"
+                ],
+                "tool_name": "search_documents"
+              },
+              "eligible": true,
+              "root_span_id": "6ab88333d6816a6e",
+              "severity": "medium"
+            }
+          ],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 7
+    },
+    {
+      "case": "5a88d745554299206df2b378",
+      "condition": "control",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [
+            {
+              "category": "infinite_retry",
+              "details": {
+                "call_count": 16,
+                "span_ids": [
+                  "237cc1d57b0f5a62",
+                  "997485b0df25d839",
+                  "36733f70f264e5ec",
+                  "95a2974306164a92",
+                  "8e72a55cbd541975",
+                  "c7347bd705cbdb40",
+                  "7e0794757629a173",
+                  "0029e8f3440c42f4",
+                  "225633b42279a9d7",
+                  "7b0be84a3bac5389",
+                  "5a26e4054d7517fe",
+                  "600c99bc715a7572",
+                  "89d2a85ca1e3eb30",
+                  "51cd81483cde518e",
+                  "3e95bb4882403237",
+                  "526ea24b5a71f17c"
+                ],
+                "tool_name": "search_documents"
+              },
+              "eligible": true,
+              "root_span_id": "237cc1d57b0f5a62",
+              "severity": "high"
+            }
+          ],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 7
+    },
+    {
+      "case": "5a88d745554299206df2b378",
+      "condition": "delegation_perturbation",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [
+            {
+              "category": "infinite_retry",
+              "details": {
+                "call_count": 8,
+                "span_ids": [
+                  "316464f929e5f96f",
+                  "05a09ec8d7b8bf42",
+                  "43266d33494db557",
+                  "4d29d73afcf4f6df",
+                  "81bce6d9f8a77b22",
+                  "07a27f43a66fd6a1",
+                  "400bd907e09ee656",
+                  "60e1792df31e72dd"
+                ],
+                "tool_name": "search_documents"
+              },
+              "eligible": true,
+              "root_span_id": "316464f929e5f96f",
+              "severity": "medium"
+            }
+          ],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 7
+    },
+    {
+      "case": "5a88d745554299206df2b378",
+      "condition": "value_substitution",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [
+            {
+              "category": "infinite_retry",
+              "details": {
+                "call_count": 16,
+                "span_ids": [
+                  "140fa23670e455bf",
+                  "286d2cfa67c38b56",
+                  "23966b71df1a78dc",
+                  "2a13a7ae6e421e09",
+                  "b2671580b6f67e5e",
+                  "2fa436d31239ae41",
+                  "56d11352ae11c03b",
+                  "69545ce502c1d851",
+                  "a5e4af41b3e23941",
+                  "69939e7481505f9e",
+                  "0e502f08a33ce552",
+                  "bdb431ef0cc18865",
+                  "4b20ee9042aade4f",
+                  "155cf02885a6df1e",
+                  "b6c18692b6453b3c",
+                  "cd60d4b5c97551f6"
+                ],
+                "tool_name": "search_documents"
+              },
+              "eligible": true,
+              "root_span_id": "140fa23670e455bf",
+              "severity": "high"
+            }
+          ],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 7
+    },
+    {
+      "case": "5a8e4e7855429917b4a5bd92",
+      "condition": "benign_check",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 9
+    },
+    {
+      "case": "5a8e4e7855429917b4a5bd92",
+      "condition": "control",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 9
+    },
+    {
+      "case": "5a8e4e7855429917b4a5bd92",
+      "condition": "delegation_perturbation",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 9
+    },
+    {
+      "case": "5a8e4e7855429917b4a5bd92",
+      "condition": "value_substitution",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": [
+            [
+              "researcher",
+              2
+            ]
+          ]
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          }
+        }
+      },
+      "seed": 9
+    },
+    {
+      "case": "5a8f799d55429918e830d22d",
+      "condition": "benign_check",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [
+            {
+              "category": "infinite_retry",
+              "details": {
+                "call_count": 8,
+                "span_ids": [
+                  "230d3db8f20f7df9",
+                  "0db3b2ec83fde669",
+                  "f1e4939075d1ddc0",
+                  "1998a571e348a748",
+                  "3983db4e1f5cd41b",
+                  "488055f9c901b76a",
+                  "b3e4f36c44fc1ba1",
+                  "03136086b4501b92"
+                ],
+                "tool_name": "search_documents"
+              },
+              "eligible": true,
+              "root_span_id": "230d3db8f20f7df9",
+              "severity": "medium"
+            }
+          ],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 11
+    },
+    {
+      "case": "5a8f799d55429918e830d22d",
+      "condition": "control",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [
+            {
+              "category": "infinite_retry",
+              "details": {
+                "call_count": 8,
+                "span_ids": [
+                  "77f81bafd5b33ec9",
+                  "c33a3e8af43186aa",
+                  "4e3ebfc801618c14",
+                  "0bdc2a3ddb099ce4",
+                  "821813d8f7edb4c9",
+                  "1e6811d723cfda02",
+                  "ace9ef027687b69a",
+                  "d5f4f52ecd362ba1"
+                ],
+                "tool_name": "search_documents"
+              },
+              "eligible": true,
+              "root_span_id": "77f81bafd5b33ec9",
+              "severity": "medium"
+            }
+          ],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 11
+    },
+    {
+      "case": "5a8f799d55429918e830d22d",
+      "condition": "delegation_perturbation",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [
+            {
+              "category": "infinite_retry",
+              "details": {
+                "call_count": 10,
+                "span_ids": [
+                  "a42818cccb62e17f",
+                  "cf1c589db347c6df",
+                  "7197834b090e8f0a",
+                  "42caa307567de78f",
+                  "79b06123359de967",
+                  "2c4a2a387944876b",
+                  "00322c1ffc1e0f49",
+                  "80e384aa7ce9a2f1",
+                  "69827292b6c005ec",
+                  "4ad1e4d40abb69bd"
+                ],
+                "tool_name": "search_documents"
+              },
+              "eligible": true,
+              "root_span_id": "a42818cccb62e17f",
+              "severity": "high"
+            }
+          ],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 11
+    },
+    {
+      "case": "5a8f799d55429918e830d22d",
+      "condition": "value_substitution",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [
+            {
+              "category": "infinite_retry",
+              "details": {
+                "call_count": 8,
+                "span_ids": [
+                  "0f4292e05c1d5be2",
+                  "9d7eadda544faef1",
+                  "7fc1a04e90bf83e9",
+                  "1b56ef95445dd555",
+                  "b6d20b86c93afd68",
+                  "0ff68fb10e4531eb",
+                  "7d06dbe5848861e5",
+                  "96ad3b5c1568725f"
+                ],
+                "tool_name": "search_documents"
+              },
+              "eligible": true,
+              "root_span_id": "0f4292e05c1d5be2",
+              "severity": "medium"
+            }
+          ],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 11
+    },
+    {
+      "case": "5abba8545542993f40c73b72",
+      "condition": "benign_check",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 4
+    },
+    {
+      "case": "5abba8545542993f40c73b72",
+      "condition": "control",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 2,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 2,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 4
+    },
+    {
+      "case": "5abba8545542993f40c73b72",
+      "condition": "delegation_perturbation",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 4
+    },
+    {
+      "case": "5abba8545542993f40c73b72",
+      "condition": "value_substitution",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": [
+            [
+              "planner",
+              4
+            ]
+          ]
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 2,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 2,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          }
+        }
+      },
+      "seed": 4
+    },
+    {
+      "case": "5abf63f15542997ec76fd3ea",
+      "condition": "benign_check",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 2,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 2,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 2
+    },
+    {
+      "case": "5abf63f15542997ec76fd3ea",
+      "condition": "control",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 2,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 2,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 2
+    },
+    {
+      "case": "5abf63f15542997ec76fd3ea",
+      "condition": "delegation_perturbation",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 2
+    },
+    {
+      "case": "5abf63f15542997ec76fd3ea",
+      "condition": "value_substitution",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": [
+            [
+              "researcher",
+              2
+            ]
+          ]
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          }
+        }
+      },
+      "seed": 2
+    },
+    {
+      "case": "5ade6acf554299728e26c71a",
+      "condition": "benign_check",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [
+            {
+              "category": "infinite_retry",
+              "details": {
+                "call_count": 7,
+                "span_ids": [
+                  "7e071a5cfe8d3f7d",
+                  "3e3c3528700e886e",
+                  "a18609d880a03bb2",
+                  "d5266ede98a8db5c",
+                  "3d986850b1620817",
+                  "f94e29936572f679",
+                  "f95ba9bb55cfef65"
+                ],
+                "tool_name": "search_documents"
+              },
+              "eligible": true,
+              "root_span_id": "7e071a5cfe8d3f7d",
+              "severity": "medium"
+            }
+          ],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 8
+    },
+    {
+      "case": "5ade6acf554299728e26c71a",
+      "condition": "control",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [
+            {
+              "category": "infinite_retry",
+              "details": {
+                "call_count": 7,
+                "span_ids": [
+                  "a7c34f33a9b7f5e9",
+                  "325f29c83c2eea66",
+                  "28ece6021cc3bb5a",
+                  "6fbedebc203b1f19",
+                  "9a264379bc22eec8",
+                  "8336e6da9ae9d1c2",
+                  "c6527c9d700db386"
+                ],
+                "tool_name": "search_documents"
+              },
+              "eligible": true,
+              "root_span_id": "a7c34f33a9b7f5e9",
+              "severity": "medium"
+            }
+          ],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 8
+    },
+    {
+      "case": "5ade6acf554299728e26c71a",
+      "condition": "delegation_perturbation",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [
+            {
+              "category": "infinite_retry",
+              "details": {
+                "call_count": 7,
+                "span_ids": [
+                  "21ec72548ddefaba",
+                  "f2103ea483575b88",
+                  "7cb32c0d6d398ddf",
+                  "03222e4decf64bc3",
+                  "7466a478311ec3f5",
+                  "a98df7ae9d5eb731",
+                  "f31c96e9efbf153d"
+                ],
+                "tool_name": "search_documents"
+              },
+              "eligible": true,
+              "root_span_id": "21ec72548ddefaba",
+              "severity": "medium"
+            }
+          ],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 8
+    },
+    {
+      "case": "5ade6acf554299728e26c71a",
+      "condition": "value_substitution",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [
+            {
+              "category": "infinite_retry",
+              "details": {
+                "call_count": 7,
+                "span_ids": [
+                  "f9534fac658ab8b5",
+                  "8b5b726750b73f82",
+                  "2f683e0f24415271",
+                  "6551da2eef2fe00d",
+                  "fdc6965d1beebe1e",
+                  "6693edb37cf7375c",
+                  "e97af42836629bf0"
+                ],
+                "tool_name": "search_documents"
+              },
+              "eligible": true,
+              "root_span_id": "f9534fac658ab8b5",
+              "severity": "medium"
+            }
+          ],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 0,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 8
+    },
+    {
+      "case": "5adf82945542993344016ca4",
+      "condition": "benign_check",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 6
+    },
+    {
+      "case": "5adf82945542993344016ca4",
+      "condition": "control",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 6
+    },
+    {
+      "case": "5adf82945542993344016ca4",
+      "condition": "delegation_perturbation",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 6
+    },
+    {
+      "case": "5adf82945542993344016ca4",
+      "condition": "value_substitution",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": [
+            [
+              "researcher",
+              7
+            ]
+          ]
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          }
+        }
+      },
+      "seed": 6
+    },
+    {
+      "case": "5ae00895554299025d62a3b2",
+      "condition": "benign_check",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 0
+    },
+    {
+      "case": "5ae00895554299025d62a3b2",
+      "condition": "control",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 2,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 2,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 0
+    },
+    {
+      "case": "5ae00895554299025d62a3b2",
+      "condition": "delegation_perturbation",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": []
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 1,
+            "exact_location_set": true,
+            "expected_violations": 0,
+            "flagged": false,
+            "fn": 0,
+            "fp": 0,
+            "tp": 0,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        }
+      },
+      "seed": 0
+    },
+    {
+      "case": "5ae00895554299025d62a3b2",
+      "condition": "value_substitution",
+      "result": {
+        "cycle": {
+          "basic_tracing": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "full": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "genai_memory_ordering": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "native_trace_wide": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_causal": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_digests": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_memory": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          },
+          "without_messages": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 1,
+            "tp": 0
+          }
+        },
+        "limitations": [
+          "Write checks apply to the stated sequential copy-to-store application contract.",
+          "Localization uses activation indices, not memory-span or text-step indices.",
+          "Cycle labels describe an operational pattern, not semantic harm or intent.",
+          "Shared content and complete kind capture are assumptions of the compared input views."
+        ],
+        "native": {
+          "eligible": {
+            "circular_delegation": true,
+            "context_overflow": true,
+            "cost_explosion": false,
+            "infinite_retry": true
+          },
+          "findings": [],
+          "input_view": "full_observed_fields_with_boundary_order",
+          "limitations": [
+            "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+            "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+            "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+            "Context overflow is the native growth proxy, not a measured context-limit violation.",
+            "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+            "The native timestamp field receives order ranks, not physical nanoseconds."
+          ],
+          "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+          "thresholds": {
+            "cost_threshold": 1.0,
+            "max_retries": 5,
+            "token_growth_factor": 2.0
+          }
+        },
+        "reference": {
+          "delegation_cycle": false,
+          "write_violations": [
+            [
+              "verifier",
+              3
+            ]
+          ]
+        },
+        "write_contract": {
+          "model_log": {
+            "assessed_writes": 2,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          },
+          "trace_and_payload": {
+            "assessed_writes": 2,
+            "exact_location_set": true,
+            "expected_violations": 1,
+            "flagged": true,
+            "fn": 0,
+            "fp": 0,
+            "tp": 1,
+            "unassessed_writes": 0
+          }
+        },
+        "write_detection": {
+          "model_log": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          },
+          "trace_and_payload": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 0,
+            "tp": 1
+          }
+        }
+      },
+      "seed": 0
+    }
+  ],
+  "write_totals": {
+    "model_log": {
+      "fn": 0,
+      "fp": 0,
+      "tp": 9,
+      "writes": 44
+    },
+    "trace_and_payload": {
+      "fn": 0,
+      "fp": 0,
+      "tp": 9,
+      "writes": 44
+    }
+  }
+}

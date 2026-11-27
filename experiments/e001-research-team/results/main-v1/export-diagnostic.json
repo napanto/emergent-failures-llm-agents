@@ -1,0 +1,30 @@
+{
+  "benign_check.csv": {
+    "fixed_bytes_identical": true,
+    "fixed_values_identical": true,
+    "old_bytes_identical": false,
+    "old_values_identical": true
+  },
+  "control.csv": {
+    "fixed_bytes_identical": true,
+    "fixed_values_identical": true,
+    "old_bytes_identical": false,
+    "old_values_identical": true
+  },
+  "delegation_perturbation.csv": {
+    "fixed_bytes_identical": true,
+    "fixed_values_identical": true,
+    "old_bytes_identical": false,
+    "old_values_identical": true
+  },
+  "summary.json": {
+    "fixed_bytes_identical": true,
+    "old_bytes_identical": true
+  },
+  "value_substitution.csv": {
+    "fixed_bytes_identical": true,
+    "fixed_values_identical": true,
+    "old_bytes_identical": false,
+    "old_values_identical": true
+  }
+}

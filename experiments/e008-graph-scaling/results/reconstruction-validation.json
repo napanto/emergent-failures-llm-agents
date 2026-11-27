@@ -1,0 +1,12 @@
+{
+  "runs": {
+    "pilot-v1": 48,
+    "pilot-v2": 48,
+    "pilot-v3": 48
+  },
+  "all_graph_scores_unchanged": true,
+  "implementation_sha256": {
+    "ordering": "1aa7dfee2aa992ff47ba8b1ce09a5153c8618229012465f982857dad6c509272",
+    "causal_graph": "9e94e4a88d7b6acb3a5b5b952edb6db5145e1fc8e952f4eaf8f01085836feddc"
+  }
+}

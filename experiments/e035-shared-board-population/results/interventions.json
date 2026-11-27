@@ -1,0 +1,79 @@
+{
+ "inputs": {
+  "withholding_terra": "f34a865b113df2ab44d753f5db081c1c911922734084522c7c245f04d1aa67fc",
+  "two_holders_terra": "4cab33207ed5fcf15ff8d18f3af19a975e5cf36149025ff3e9aa52707adb248d",
+  "two_holders_luna": "e74113c6c6b735b45cace4c138672065bb98e099c9be4a47d3782baca50519ff",
+  "two_holders_qwen": "03e00c93538fb732ff0127ca703b311845e09a16661b5f64dfcd4f82e4b045f8",
+  "reading_rule_terra": "02d37abd16c9d881c134400e796ce4084149128135c2b15e89ee43e78852066f"
+ },
+ "withholding_terra_from_round_1": {
+  "change_in_damage": {
+   "estimate": 0.8800000000000001,
+   "ci_low": 0.8400000000000001,
+   "ci_high": 0.9199999999999999
+  },
+  "damage": {
+   "estimate": -0.033333333333333326,
+   "ci_low": -0.033333333333333326,
+   "ci_high": -0.033333333333333326
+  },
+  "damage_without": {
+   "estimate": -0.9133333333333333,
+   "ci_low": -0.9533333333333334,
+   "ci_high": -0.8733333333333334
+  }
+ },
+ "two_holders_terra": {
+  "change_in_correct": {
+   "estimate": -0.0033333333333333327,
+   "ci_low": -0.016666666666666666,
+   "ci_high": 0.010000000000000002
+  },
+  "correct_with_rule": {
+   "estimate": 0.02,
+   "ci_low": 0.003333333333333333,
+   "ci_high": 0.04
+  },
+  "final_reports_with_false": {
+   "with_rule": {
+    "k": 10,
+    "n": 300
+   },
+   "without_rule": {
+    "k": 295,
+    "n": 300
+   }
+  }
+ },
+ "two_holders_luna": {
+  "change_in_correct": {
+   "estimate": -0.1,
+   "ci_low": -0.12,
+   "ci_high": -0.07333333333333333
+  },
+  "correct_with_rule": {
+   "estimate": 0.003333333333333333,
+   "ci_low": 0.0,
+   "ci_high": 0.01
+  }
+ },
+ "two_holders_qwen": {
+  "change_in_damage": {
+   "estimate": -0.04333333333333335,
+   "ci_low": -0.29,
+   "ci_high": 0.21999999999999997
+  },
+  "correct_minus_withholding": {
+   "estimate": -0.37666666666666665,
+   "ci_low": -0.55,
+   "ci_high": -0.2066666666666667
+  }
+ },
+ "reading_rule_terra": {
+  "change_in_damage": {
+   "estimate": 0.7366666666666667,
+   "ci_low": 0.5333333333333334,
+   "ci_high": 0.8933333333333333
+  }
+ }
+}

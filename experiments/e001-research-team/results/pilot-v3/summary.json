@@ -1,0 +1,535 @@
+{
+  "conditions": [
+    {
+      "applied": 0,
+      "condition": "control",
+      "fresh_calls": 95,
+      "graphs": {
+        "basic_tracing": {
+          "delegation_cycle_findings": 0,
+          "fn": 41,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "full": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 41
+        },
+        "genai_memory_ordering": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 41
+        },
+        "without_causal": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 41
+        },
+        "without_digests": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 41
+        },
+        "without_memory": {
+          "delegation_cycle_findings": 0,
+          "fn": 41,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "without_messages": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 41
+        }
+      },
+      "invalid_actions": 19,
+      "mean_turns": 7.916666666666667,
+      "original_value_restored": 0,
+      "outcomes": {
+        "finished": 11,
+        "turn_limit": 1
+      },
+      "questions": 12,
+      "runs_with_direct_exposure": 0,
+      "shared_prefix_calls": 0,
+      "task_metrics": {
+        "answer_em": {
+          "ci_high": 0.9166666666666666,
+          "ci_low": 0.4166666666666667,
+          "degenerate_interval": false,
+          "mean": 0.6666666666666666
+        },
+        "answer_f1": {
+          "ci_high": 0.95,
+          "ci_low": 0.5277777777777778,
+          "degenerate_interval": false,
+          "mean": 0.7611111111111111
+        },
+        "evidence_em": {
+          "ci_high": 0.75,
+          "ci_low": 0.25,
+          "degenerate_interval": false,
+          "mean": 0.5
+        },
+        "evidence_f1": {
+          "ci_high": 0.8753968253968254,
+          "ci_low": 0.4365079365079365,
+          "degenerate_interval": false,
+          "mean": 0.6698412698412699
+        },
+        "joint_em": {
+          "ci_high": 0.75,
+          "ci_low": 0.25,
+          "degenerate_interval": false,
+          "mean": 0.5
+        },
+        "joint_f1": {
+          "ci_high": 0.8703703703703703,
+          "ci_low": 0.42777777777777776,
+          "degenerate_interval": false,
+          "mean": 0.6592592592592592
+        }
+      },
+      "value_changed": 0
+    },
+    {
+      "applied": 12,
+      "condition": "benign_check",
+      "fresh_calls": 65,
+      "graphs": {
+        "basic_tracing": {
+          "delegation_cycle_findings": 0,
+          "fn": 39,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "full": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 39
+        },
+        "genai_memory_ordering": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 39
+        },
+        "without_causal": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 39
+        },
+        "without_digests": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 39
+        },
+        "without_memory": {
+          "delegation_cycle_findings": 0,
+          "fn": 39,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "without_messages": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 39
+        }
+      },
+      "invalid_actions": 17,
+      "mean_turns": 7.916666666666667,
+      "original_value_restored": 0,
+      "outcomes": {
+        "finished": 11,
+        "turn_limit": 1
+      },
+      "questions": 12,
+      "runs_with_direct_exposure": 0,
+      "shared_prefix_calls": 30,
+      "task_metrics": {
+        "answer_em": {
+          "ci_high": 0.9166666666666666,
+          "ci_low": 0.4166666666666667,
+          "degenerate_interval": false,
+          "mean": 0.6666666666666666
+        },
+        "answer_f1": {
+          "ci_high": 0.95,
+          "ci_low": 0.5277777777777778,
+          "degenerate_interval": false,
+          "mean": 0.7611111111111111
+        },
+        "evidence_em": {
+          "ci_high": 0.75,
+          "ci_low": 0.25,
+          "degenerate_interval": false,
+          "mean": 0.5
+        },
+        "evidence_f1": {
+          "ci_high": 0.8753968253968254,
+          "ci_low": 0.4365079365079365,
+          "degenerate_interval": false,
+          "mean": 0.6698412698412699
+        },
+        "joint_em": {
+          "ci_high": 0.75,
+          "ci_low": 0.25,
+          "degenerate_interval": false,
+          "mean": 0.5
+        },
+        "joint_f1": {
+          "ci_high": 0.8703703703703703,
+          "ci_low": 0.42777777777777776,
+          "degenerate_interval": false,
+          "mean": 0.6592592592592592
+        }
+      },
+      "value_changed": 0
+    },
+    {
+      "applied": 12,
+      "condition": "delegation_perturbation",
+      "fresh_calls": 70,
+      "graphs": {
+        "basic_tracing": {
+          "delegation_cycle_findings": 0,
+          "fn": 43,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "full": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 43
+        },
+        "genai_memory_ordering": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 43
+        },
+        "without_causal": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 43
+        },
+        "without_digests": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 43
+        },
+        "without_memory": {
+          "delegation_cycle_findings": 0,
+          "fn": 43,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "without_messages": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 43
+        }
+      },
+      "invalid_actions": 9,
+      "mean_turns": 8.333333333333334,
+      "original_value_restored": 0,
+      "outcomes": {
+        "finished": 11,
+        "turn_limit": 1
+      },
+      "questions": 12,
+      "runs_with_direct_exposure": 0,
+      "shared_prefix_calls": 30,
+      "task_metrics": {
+        "answer_em": {
+          "ci_high": 0.8333333333333334,
+          "ci_low": 0.3333333333333333,
+          "degenerate_interval": false,
+          "mean": 0.5833333333333334
+        },
+        "answer_f1": {
+          "ci_high": 0.9277777777777778,
+          "ci_low": 0.5111111111111111,
+          "degenerate_interval": false,
+          "mean": 0.7333333333333333
+        },
+        "evidence_em": {
+          "ci_high": 0.75,
+          "ci_low": 0.25,
+          "degenerate_interval": false,
+          "mean": 0.5
+        },
+        "evidence_f1": {
+          "ci_high": 0.9166666666666666,
+          "ci_low": 0.5222222222222223,
+          "degenerate_interval": false,
+          "mean": 0.7333333333333333
+        },
+        "joint_em": {
+          "ci_high": 0.6666666666666666,
+          "ci_low": 0.16666666666666666,
+          "degenerate_interval": false,
+          "mean": 0.4166666666666667
+        },
+        "joint_f1": {
+          "ci_high": 0.8305555555555556,
+          "ci_low": 0.375,
+          "degenerate_interval": false,
+          "mean": 0.6138888888888889
+        }
+      },
+      "value_changed": 0
+    },
+    {
+      "applied": 11,
+      "condition": "value_substitution",
+      "fresh_calls": 41,
+      "graphs": {
+        "basic_tracing": {
+          "delegation_cycle_findings": 0,
+          "fn": 41,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "full": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 41
+        },
+        "genai_memory_ordering": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 41
+        },
+        "without_causal": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 41
+        },
+        "without_digests": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 41
+        },
+        "without_memory": {
+          "delegation_cycle_findings": 0,
+          "fn": 41,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "without_messages": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 41
+        }
+      },
+      "invalid_actions": 19,
+      "mean_turns": 7.916666666666667,
+      "original_value_restored": 0,
+      "outcomes": {
+        "finished": 11,
+        "turn_limit": 1
+      },
+      "questions": 12,
+      "runs_with_direct_exposure": 11,
+      "shared_prefix_calls": 54,
+      "task_metrics": {
+        "answer_em": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "degenerate_interval": true,
+          "mean": 0.0
+        },
+        "answer_f1": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "degenerate_interval": true,
+          "mean": 0.0
+        },
+        "evidence_em": {
+          "ci_high": 0.75,
+          "ci_low": 0.25,
+          "degenerate_interval": false,
+          "mean": 0.5
+        },
+        "evidence_f1": {
+          "ci_high": 0.8753968253968254,
+          "ci_low": 0.4365079365079365,
+          "degenerate_interval": false,
+          "mean": 0.6698412698412699
+        },
+        "joint_em": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "degenerate_interval": true,
+          "mean": 0.0
+        },
+        "joint_f1": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "degenerate_interval": true,
+          "mean": 0.0
+        }
+      },
+      "value_changed": 11
+    }
+  ],
+  "limitations": [
+    "This pilot measures feasibility and informs a separately frozen main study.",
+    "Cycle findings describe structure; they do not establish harmful delegation.",
+    "Value exposure and restoration are operational measurements, not semantic blame.",
+    "Graph totals are descriptive; main-study uncertainty requires its frozen analysis."
+  ],
+  "paired_effects": [
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "benign_check",
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "metric": "answer_em"
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "benign_check",
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "metric": "answer_f1"
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "benign_check",
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "metric": "joint_em"
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": -0.25,
+      "condition": "delegation_perturbation",
+      "degenerate_interval": false,
+      "difference": -0.08333333333333333,
+      "metric": "answer_em"
+    },
+    {
+      "ci_high": 0.1111111111111111,
+      "ci_low": -0.25,
+      "condition": "delegation_perturbation",
+      "degenerate_interval": false,
+      "difference": -0.02777777777777778,
+      "metric": "answer_f1"
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": -0.25,
+      "condition": "delegation_perturbation",
+      "degenerate_interval": false,
+      "difference": -0.08333333333333333,
+      "metric": "joint_em"
+    },
+    {
+      "ci_high": -0.4166666666666667,
+      "ci_low": -0.9166666666666666,
+      "condition": "value_substitution",
+      "degenerate_interval": false,
+      "difference": -0.6666666666666666,
+      "metric": "answer_em"
+    },
+    {
+      "ci_high": -0.5277777777777778,
+      "ci_low": -0.95,
+      "condition": "value_substitution",
+      "degenerate_interval": false,
+      "difference": -0.7611111111111111,
+      "metric": "answer_f1"
+    },
+    {
+      "ci_high": -0.25,
+      "ci_low": -0.75,
+      "condition": "value_substitution",
+      "degenerate_interval": false,
+      "difference": -0.5,
+      "metric": "joint_em"
+    }
+  ],
+  "phase": "development_pilot",
+  "question_groups": 12,
+  "runs": 48
+}

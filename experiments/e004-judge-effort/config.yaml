@@ -1,0 +1,12 @@
+protocol_version: 1
+source_revision: f4d2b6da464a826580e59b3a0eae15ea2d642d7c
+model: gpt-6-astra
+efforts: [high, xhigh, max]
+tasks_per_source_stratum: 3
+replicates: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+max_output_tokens: 4096
+max_workers: 180
+start_interval_seconds: 0.1
+token_admission_per_minute: 1600000
+bootstrap_seed: 20260915
+bootstrap_samples: 10000

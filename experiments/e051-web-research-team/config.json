@@ -1,0 +1,89 @@
+{
+ "benchmark": {
+  "name": "SealQA",
+  "split": "seal_hard",
+  "questions": 254,
+  "dataset_revision": "0e75db526ad93dd039714897b7631afc03510e30 (Hugging Face dataset vtllms/sealqa, last modified on 4 November 2026); file digests in README.md",
+  "question_sets": "results/question_sets.json",
+  "pages": "the pages of the longseal configuration of the same dataset (gold pages and up to 30 other pages per question), without duplicate addresses: 25.9 pages per question on average, from 5 to 32; the agents search these pages, not the live web"
+ },
+ "library": {
+  "agent-framework-core": "1.26.0",
+  "agent-framework-orchestrations": "1.4.2",
+  "agent-framework-openai": "1.18.2",
+  "orchestration": "Magentic",
+  "library_iteration_cap": "DEFAULT_MAX_ITERATIONS of agent-framework-core (40 model calls per turn) raised to 1000000, so that only the context guard ends a turn"
+ },
+ "team": {
+  "members": ["MagenticManager (coordinator)", "ResearcherAgent", "CoderAgent"],
+  "max_round_count": 10,
+  "max_stall_count": 3,
+  "max_reset_count": 2,
+  "progress_ledger_retry_count": 2,
+  "progress_ledger_response_format": "JSON schema with the five keys of the progress-ledger prompt of the package, in its order",
+  "prompts": "prompts/agents.json"
+ },
+ "single_agent": {
+  "name": "Assistant",
+  "tools": ["search_documents", "read_document", "run_python"],
+  "prompts": "prompts/agents.json"
+ },
+ "tools": {
+  "code": "workloads/web_tools.py",
+  "part_characters": 1500,
+  "search_results": 5,
+  "bm25": {"k1": 1.5, "b": 0.75},
+  "read_parts": 3,
+  "python_timeout_seconds": 20,
+  "python_output_characters": 4000
+ },
+ "main_collection": {
+  "model": "Qwen3.6-35B-A3B, UD-Q4_K_XL quantisation",
+  "model_alias": "qwen3.6-35b-a3b-q4",
+  "reasoning": "off (--reasoning-budget 0, chat_template_kwargs enable_thinking false)",
+  "server": "llama.cpp b11889 (commit d854d98ba), one slot of 262144 tokens, restarted before every run so that no slot or prompt cache is kept",
+  "server_flags": "-ngl 999 -c 262144 --parallel 1 -fa on --reasoning-budget 0 --chat-template-kwargs '{\"enable_thinking\":false}' --jinja -b 2048 -ub 512 --temp 0.7 --top-k 20 --top-p 0.8 --min-p 0 --presence-penalty 1.5 --metrics --no-webui",
+  "sampling": {"temperature": 0.7, "top_p": 0.8, "top_k": 20, "min_p": 0, "presence_penalty": 1.5},
+  "machines": "H100 instances, one request at a time",
+  "output_cap_tokens": 32768,
+  "context_guard": {
+   "context_tokens": 262144,
+   "rule_model_call": "every model call has max_tokens = min(32768, 2*C//3 - prompt), the prompt counted by the server before the call; when 2*C//3 - prompt is below 2350 tokens the call is not sent and the run ends with a full context",
+   "rule_tool_call": "a tool call is refused when 3*(P + R + 2350) > 2*C, where P is the input plus the output of the model call that requests it and R is the sum of the reserved tokens of the tool calls of the same response, this one included",
+   "reserved_tokens_per_tool": {"search_documents": 9350, "read_document": 6785, "run_python": 16000},
+   "reserved_tokens_origin": "the largest output in tokens of each tool over the saved pages of the benchmarks prepared for the collections (for run_python, its output bound), measured with the tokenizer of the model",
+   "minimum_output_tokens": 2350,
+   "minimum_output_origin": "99th percentile of the output lengths of the untruncated model calls of earlier collections",
+   "retry_at_output_cap": 1
+  },
+  "replicates": [15, 16],
+  "runs": "183 questions x 2 replicates x 2 systems = 732 runs, collected on 24 November 2026"
+ },
+ "terra_collection": {
+  "model": "gpt-6.1-terra",
+  "reasoning": "on, effort medium",
+  "service": "OpenAI API, standard tier, implicit prompt cache",
+  "max_output_tokens": 16384,
+  "replicates": [1, 2],
+  "runs": "73 held-out questions x 2 replicates x 2 systems = 292 runs"
+ },
+ "earlier_collections": {
+  "model": "Qwen3.6-35B-A3B, UD-Q4_K_XL quantisation",
+  "reasoning": "off",
+  "sampling": {"temperature": 0.7, "top_p": 0.95, "top_k": 40, "min_p": 0.05, "presence_penalty": 0},
+  "machines": "L40S instances, one request at a time",
+  "output_cap_tokens": 4096,
+  "context_tokens": 65536,
+  "replicates": {"team": [11, 12, 13, 14], "single_agent": [11, 12]},
+  "runs": "two collections of the team (replicates 11-12 and 13-14) and one of the single agent, 183 questions"
+ },
+ "grading": {
+  "grader": "gpt-6-astra, reasoning effort max, OpenAI Batch API",
+  "grader_prompt": "prompts/grader.txt",
+  "grade": "first letter of the reply: A CORRECT, B INCORRECT, C NOT_ATTEMPTED; a run without a final answer is NOT_ATTEMPTED without a call",
+  "report_reader": "gpt-6-astra, reasoning effort max, JSON object reply, without the reference answer",
+  "report_reader_prompt": "prompts/report_reader.txt",
+  "decisive_part_labeller": "gpt-6.1-terra, reasoning effort low, with the reference answer, once per question and gold page",
+  "decisive_part_labeller_prompt": "prompts/decisive_part_labeller.txt"
+ }
+}

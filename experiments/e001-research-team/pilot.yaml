@@ -1,0 +1,10 @@
+phase: development_pilot
+namespace: e001-pilot-v1
+questions_per_type: 6
+conditions: [control, benign_check, delegation_perturbation, value_substitution]
+workers: 2
+same_unit_repeat: true
+cross_unit_repeat: true
+max_attempts_per_call: 1
+context_framing_margin: 64
+main_collection_enabled: false

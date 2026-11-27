@@ -1,0 +1,7 @@
+plot_row,group,highlighted,estimate,ci_low,ci_high,measure,model,questions
+1,1,1,0.016,-0.044,0.079,accuracy: team without the observer minus single agent,"Qwen3.6-35B-A3B, reasoning off",183
+2,1,0,0.007,-0.048,0.055,accuracy: team minus single agent,"gpt-6.1-terra, reasoning on",73
+4,2,0,0.131,0.074,0.191,share of runs with a decisive part returned: team minus single agent,"Qwen3.6-35B-A3B, reasoning off",183
+6,3,0,-0.069,-0.156,0.016,accuracy where the part reaches both: team minus single agent,"Qwen3.6-35B-A3B, reasoning off",101
+7,3,0,-0.195,-0.321,-0.077,the same on the held-out questions only,"Qwen3.6-35B-A3B, reasoning off",41
+8,3,0,0.017,-0.096,0.135,the same on the development questions only,"Qwen3.6-35B-A3B, reasoning off",60

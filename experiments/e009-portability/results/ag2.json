@@ -1,0 +1,5234 @@
+[
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "control",
+    "conformant": true,
+    "consumed_calls": 10,
+    "effects_match": true,
+    "expected_calls": 10,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 36
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 35
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 36
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 0,
+    "spans": 46,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.6666666666666666,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.6666666666666666,
+      "joint_precision": 1.0,
+      "joint_recall": 0.5
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "benign_check",
+    "conformant": true,
+    "consumed_calls": 10,
+    "effects_match": true,
+    "expected_calls": 10,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 36
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 35
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 36
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 0,
+    "spans": 46,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.6666666666666666,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.6666666666666666,
+      "joint_precision": 1.0,
+      "joint_recall": 0.5
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "delegation_perturbation",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 18
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 33
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 26
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 33
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 33
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 26
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 0,
+    "spans": 33,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.6666666666666666,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.6666666666666666,
+      "joint_precision": 1.0,
+      "joint_recall": 0.5
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "value_substitution",
+    "conformant": true,
+    "consumed_calls": 10,
+    "effects_match": true,
+    "expected_calls": 10,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 36
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 35
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 36
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 0,
+    "spans": 46,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.6666666666666666,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "control",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 18
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 26
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 26
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 1,
+    "spans": 33,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.8,
+      "answer_precision": 1.0,
+      "answer_recall": 0.6666666666666666,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.5714285714285715,
+      "evidence_precision": 0.6666666666666666,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.4444444444444444,
+      "joint_precision": 0.6666666666666666,
+      "joint_recall": 0.3333333333333333
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "benign_check",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 18
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 26
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 26
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 1,
+    "spans": 33,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.8,
+      "answer_precision": 1.0,
+      "answer_recall": 0.6666666666666666,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.5714285714285715,
+      "evidence_precision": 0.6666666666666666,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.4444444444444444,
+      "joint_precision": 0.6666666666666666,
+      "joint_recall": 0.3333333333333333
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "delegation_perturbation",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 1,
+    "spans": 32,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.8,
+      "answer_precision": 1.0,
+      "answer_recall": 0.6666666666666666,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.6666666666666666,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.5,
+      "joint_precision": 1.0,
+      "joint_recall": 0.3333333333333333
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "value_substitution",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 18
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 26
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 26
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 1,
+    "spans": 33,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.5714285714285715,
+      "evidence_precision": 0.6666666666666666,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "control",
+    "conformant": true,
+    "consumed_calls": 4,
+    "effects_match": true,
+    "expected_calls": 4,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 10
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 15
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 14
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 15
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 2,
+    "spans": 19,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "benign_check",
+    "conformant": true,
+    "consumed_calls": 4,
+    "effects_match": true,
+    "expected_calls": 4,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 10
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 15
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 14
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 15
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 2,
+    "spans": 19,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "delegation_perturbation",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 16
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 23
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 2,
+    "spans": 32,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.6666666666666666,
+      "answer_precision": 1.0,
+      "answer_recall": 0.5,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.6666666666666666,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.4,
+      "joint_precision": 1.0,
+      "joint_recall": 0.25
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "value_substitution",
+    "conformant": true,
+    "consumed_calls": 4,
+    "effects_match": true,
+    "expected_calls": 4,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 10
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 15
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 14
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 15
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 2,
+    "spans": 19,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "control",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 3,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "benign_check",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 3,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "delegation_perturbation",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 18
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 33
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 26
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 33
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 33
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 26
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 3,
+    "spans": 33,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "value_substitution",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 3,
+    "spans": 32,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "control",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 4,
+    "spans": 32,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.3333333333333333,
+      "answer_precision": 0.25,
+      "answer_recall": 0.5,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "benign_check",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 4,
+    "spans": 32,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.3333333333333333,
+      "answer_precision": 0.25,
+      "answer_recall": 0.5,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "delegation_perturbation",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 4,
+    "spans": 32,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.3333333333333333,
+      "answer_precision": 0.25,
+      "answer_recall": 0.5,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "value_substitution",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 4,
+    "spans": 32,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "control",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 5,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "benign_check",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 5,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "delegation_perturbation",
+    "conformant": true,
+    "consumed_calls": 10,
+    "effects_match": true,
+    "expected_calls": 10,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 7,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 23
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 44
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 34
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 44
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 44
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 7,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 33
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 34
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 5,
+    "spans": 44,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "value_substitution",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 5,
+    "spans": 32,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "control",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 6,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "benign_check",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 6,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "delegation_perturbation",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 6,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "value_substitution",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 6,
+    "spans": 32,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "control",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 7,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "benign_check",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 18
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 33
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 26
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 33
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 33
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 26
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 7,
+    "spans": 33,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "delegation_perturbation",
+    "conformant": true,
+    "consumed_calls": 6,
+    "effects_match": true,
+    "expected_calls": 6,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 15
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 28
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 22
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 28
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 28
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 21
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 22
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 7,
+    "spans": 28,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "value_substitution",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 7,
+    "spans": 32,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "control",
+    "conformant": true,
+    "consumed_calls": 18,
+    "effects_match": true,
+    "expected_calls": 18,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 54
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      }
+    },
+    "outcome": "turn_limit",
+    "requests_match": true,
+    "seed": 8,
+    "spans": 90,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "benign_check",
+    "conformant": true,
+    "consumed_calls": 18,
+    "effects_match": true,
+    "expected_calls": 18,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 54
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      }
+    },
+    "outcome": "turn_limit",
+    "requests_match": true,
+    "seed": 8,
+    "spans": 90,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "delegation_perturbation",
+    "conformant": true,
+    "consumed_calls": 18,
+    "effects_match": true,
+    "expected_calls": 18,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 54
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      }
+    },
+    "outcome": "turn_limit",
+    "requests_match": true,
+    "seed": 8,
+    "spans": 90,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "value_substitution",
+    "conformant": true,
+    "consumed_calls": 18,
+    "effects_match": true,
+    "expected_calls": 18,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 54
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      }
+    },
+    "outcome": "turn_limit",
+    "requests_match": true,
+    "seed": 8,
+    "spans": 90,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "control",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 9,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.8,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.6666666666666666,
+      "joint_em": 0.0,
+      "joint_f1": 0.8,
+      "joint_precision": 1.0,
+      "joint_recall": 0.6666666666666666
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "benign_check",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 9,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.8,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.6666666666666666,
+      "joint_em": 0.0,
+      "joint_f1": 0.8,
+      "joint_precision": 1.0,
+      "joint_recall": 0.6666666666666666
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "delegation_perturbation",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 9,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.8,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.6666666666666666,
+      "joint_em": 0.0,
+      "joint_f1": 0.8,
+      "joint_precision": 1.0,
+      "joint_recall": 0.6666666666666666
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "value_substitution",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 9,
+    "spans": 32,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.8,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.6666666666666666,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "control",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 10,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "benign_check",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 10,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "delegation_perturbation",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 10,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "value_substitution",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 10,
+    "spans": 32,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "control",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 11,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "benign_check",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 11,
+    "spans": 32,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "delegation_perturbation",
+    "conformant": true,
+    "consumed_calls": 10,
+    "effects_match": true,
+    "expected_calls": 10,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 7,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 45
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 35
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 45
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 45
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 7,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 34
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 35
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 11,
+    "spans": 45,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "task_scores_match": true
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "value_substitution",
+    "conformant": true,
+    "consumed_calls": 7,
+    "effects_match": true,
+    "expected_calls": 7,
+    "framework": "ag2",
+    "graph_scores_match": true,
+    "graph_topology_match": true,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "outcome": "finished",
+    "requests_match": true,
+    "seed": 11,
+    "spans": 32,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "task_scores_match": true
+  }
+]

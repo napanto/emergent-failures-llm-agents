@@ -1,0 +1,65 @@
+{
+  "interpretation": "Post-hoc diagnostic; original scores and predictions remain unchanged.",
+  "strata": [
+    {
+      "stratum": "Algorithm-Generated",
+      "method": "baseline",
+      "judgments": 15,
+      "covered": 15,
+      "joint_matches": 10,
+      "selective_joint_agreement": 0.6666666666666666
+    },
+    {
+      "stratum": "Algorithm-Generated",
+      "method": "structured",
+      "judgments": 15,
+      "covered": 7,
+      "joint_matches": 6,
+      "selective_joint_agreement": 0.8571428571428571
+    },
+    {
+      "stratum": "Hand-Crafted",
+      "method": "baseline",
+      "judgments": 15,
+      "covered": 15,
+      "joint_matches": 4,
+      "selective_joint_agreement": 0.26666666666666666
+    },
+    {
+      "stratum": "Hand-Crafted",
+      "method": "structured",
+      "judgments": 15,
+      "covered": 4,
+      "joint_matches": 2,
+      "selective_joint_agreement": 0.5
+    }
+  ],
+  "cause_status_counts": {
+    "insufficient_evidence": 18,
+    "supported_single": 11,
+    "joint": 1
+  },
+  "frozen_coherence_passes": 27,
+  "coherence_without_action_unique_inventory": 30,
+  "flagged_judgments": [
+    {
+      "id": "Algorithm-Generated/10.json",
+      "issues": [
+        "duplicate_error_location"
+      ]
+    },
+    {
+      "id": "Algorithm-Generated/29.json",
+      "issues": [
+        "duplicate_error_location"
+      ]
+    },
+    {
+      "id": "Algorithm-Generated/34.json",
+      "issues": [
+        "duplicate_error_location"
+      ]
+    }
+  ],
+  "scope": "Several distinct errors at one step need not be contradictory. Removing that constraint validates location/evidence structure only, not semantic correctness."
+}

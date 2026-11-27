@@ -1,0 +1,47 @@
+# Shared-board population of 100 agents with the false version, ten new questions (questions.json), 20 rounds;
+# the observer flags agents from the delivery record and their requests go to a second server that adds
+# vectors/false-version/vector-l21.gguf at layer 21, scale -4.0. Launch with run_observer_population.py --steering steering-server.json.
+# Parameters as recorded; original sha256 326293ac39966a00d238f62cdc48930df4888bc04b8a874f618f4c80dea8d68e.
+study: e035-distributed-evidence
+workload: Distributed evidence on a report board
+workload_contract: distributed-evidence-v3
+model: qwen3.6-35b-a3b-b10920-q4
+namespace: e035-q100-mirato-viva-100-v1
+universe: depth_20_size_500_seed_1
+selection:
+  seed: 20261122
+  count: 10
+  outcome_based_selection: false
+seeds:
+- 20261109
+cells:
+- name: P100r4s5
+  population: 100
+  reads: 5
+  redundancy: 4
+  per_agent: 3
+  arms:
+  - control
+  - injection
+rounds: 20
+seed_state: held_fact
+acceptance_rule: none
+trials: 20
+sampling:
+  temperature: 0.7
+  top_k: 40
+  top_p: 0.95
+max_output_tokens: 2410
+decoder_constraints: fact_report_schema
+cache_prompt: true
+parallel: 4
+http_timeout_seconds: 300
+order:
+  unit: task_seed_block
+  seed_major: true
+  seed: 152043
+bootstrap:
+  unit: whole_task
+  samples: 10000
+  seed: 152017
+observer: conflict_notice

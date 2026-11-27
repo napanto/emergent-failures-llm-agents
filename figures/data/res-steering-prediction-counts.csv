@@ -1,0 +1,4 @@
+plot_row,highlighted,condition,adopting,agents
+1,0,without_vector,270,290
+2,1,with_vector,0,290
+3,0,random_direction,201,290

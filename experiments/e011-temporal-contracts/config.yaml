@@ -1,0 +1,12 @@
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+response_conditions: [on_time, late, no_reply, delayed_delivery, wrong_correlation, capture_loss]
+rate_conditions: [rapid_equal, spaced_equal, rapid_distinct, below_threshold]
+response_deadline_ns: 80000000
+rate_window_ns: 60000000
+repetitions: 5
+horizon_ns:
+  response: 180000000
+  rate: 250000000
+block_order_seed: 11011
+bootstrap_seed: 11012
+bootstrap_samples: 10000

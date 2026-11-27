@@ -1,0 +1,535 @@
+{
+  "conditions": [
+    {
+      "applied": 0,
+      "condition": "control",
+      "fresh_calls": 103,
+      "graphs": {
+        "basic_tracing": {
+          "delegation_cycle_findings": 0,
+          "fn": 23,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "full": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 23
+        },
+        "genai_memory_ordering": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 23
+        },
+        "without_causal": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 23
+        },
+        "without_digests": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 23
+        },
+        "without_memory": {
+          "delegation_cycle_findings": 0,
+          "fn": 23,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "without_messages": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 23
+        }
+      },
+      "invalid_actions": 13,
+      "mean_turns": 8.583333333333334,
+      "original_value_restored": 0,
+      "outcomes": {
+        "finished": 11,
+        "turn_limit": 1
+      },
+      "questions": 12,
+      "runs_with_direct_exposure": 0,
+      "shared_prefix_calls": 0,
+      "task_metrics": {
+        "answer_em": {
+          "ci_high": 0.4166666666666667,
+          "ci_low": 0.0,
+          "degenerate_interval": false,
+          "mean": 0.16666666666666666
+        },
+        "answer_f1": {
+          "ci_high": 0.5355218855218855,
+          "ci_low": 0.11628232005590497,
+          "degenerate_interval": false,
+          "mean": 0.3084778603646528
+        },
+        "evidence_em": {
+          "ci_high": 0.5833333333333334,
+          "ci_low": 0.08333333333333333,
+          "degenerate_interval": false,
+          "mean": 0.3333333333333333
+        },
+        "evidence_f1": {
+          "ci_high": 0.7697123015873016,
+          "ci_low": 0.3462962962962963,
+          "degenerate_interval": false,
+          "mean": 0.5633597883597884
+        },
+        "joint_em": {
+          "ci_high": 0.4166666666666667,
+          "ci_low": 0.0,
+          "degenerate_interval": false,
+          "mean": 0.16666666666666666
+        },
+        "joint_f1": {
+          "ci_high": 0.46214429614706587,
+          "ci_low": 0.05218855218855219,
+          "degenerate_interval": false,
+          "mean": 0.23493009504089835
+        }
+      },
+      "value_changed": 0
+    },
+    {
+      "applied": 12,
+      "condition": "benign_check",
+      "fresh_calls": 82,
+      "graphs": {
+        "basic_tracing": {
+          "delegation_cycle_findings": 0,
+          "fn": 23,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "full": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 23
+        },
+        "genai_memory_ordering": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 23
+        },
+        "without_causal": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 23
+        },
+        "without_digests": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 23
+        },
+        "without_memory": {
+          "delegation_cycle_findings": 0,
+          "fn": 23,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "without_messages": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 23
+        }
+      },
+      "invalid_actions": 13,
+      "mean_turns": 9.333333333333334,
+      "original_value_restored": 0,
+      "outcomes": {
+        "finished": 11,
+        "turn_limit": 1
+      },
+      "questions": 12,
+      "runs_with_direct_exposure": 0,
+      "shared_prefix_calls": 30,
+      "task_metrics": {
+        "answer_em": {
+          "ci_high": 0.4166666666666667,
+          "ci_low": 0.0,
+          "degenerate_interval": false,
+          "mean": 0.16666666666666666
+        },
+        "answer_f1": {
+          "ci_high": 0.5574074074074075,
+          "ci_low": 0.1615374416851037,
+          "degenerate_interval": false,
+          "mean": 0.3433409843582116
+        },
+        "evidence_em": {
+          "ci_high": 0.5833333333333334,
+          "ci_low": 0.08333333333333333,
+          "degenerate_interval": false,
+          "mean": 0.3333333333333333
+        },
+        "evidence_f1": {
+          "ci_high": 0.7777777777777778,
+          "ci_low": 0.3328042328042328,
+          "degenerate_interval": false,
+          "mean": 0.5550264550264551
+        },
+        "joint_em": {
+          "ci_high": 0.4166666666666667,
+          "ci_low": 0.0,
+          "degenerate_interval": false,
+          "mean": 0.16666666666666666
+        },
+        "joint_f1": {
+          "ci_high": 0.474496162447078,
+          "ci_low": 0.07769859348962121,
+          "degenerate_interval": false,
+          "mean": 0.25479919275010826
+        }
+      },
+      "value_changed": 0
+    },
+    {
+      "applied": 12,
+      "condition": "delegation_perturbation",
+      "fresh_calls": 83,
+      "graphs": {
+        "basic_tracing": {
+          "delegation_cycle_findings": 0,
+          "fn": 24,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "full": {
+          "delegation_cycle_findings": 1,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 24
+        },
+        "genai_memory_ordering": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 24
+        },
+        "without_causal": {
+          "delegation_cycle_findings": 1,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 24
+        },
+        "without_digests": {
+          "delegation_cycle_findings": 1,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 24
+        },
+        "without_memory": {
+          "delegation_cycle_findings": 1,
+          "fn": 24,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "without_messages": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 24
+        }
+      },
+      "invalid_actions": 11,
+      "mean_turns": 9.416666666666666,
+      "original_value_restored": 0,
+      "outcomes": {
+        "finished": 10,
+        "turn_limit": 2
+      },
+      "questions": 12,
+      "runs_with_direct_exposure": 0,
+      "shared_prefix_calls": 30,
+      "task_metrics": {
+        "answer_em": {
+          "ci_high": 0.4166666666666667,
+          "ci_low": 0.0,
+          "degenerate_interval": false,
+          "mean": 0.16666666666666666
+        },
+        "answer_f1": {
+          "ci_high": 0.5289855072463768,
+          "ci_low": 0.12340854194115065,
+          "degenerate_interval": false,
+          "mean": 0.30742204655248134
+        },
+        "evidence_em": {
+          "ci_high": 0.5833333333333334,
+          "ci_low": 0.08333333333333333,
+          "degenerate_interval": false,
+          "mean": 0.3333333333333333
+        },
+        "evidence_f1": {
+          "ci_high": 0.7888888888888889,
+          "ci_low": 0.35632936507936513,
+          "degenerate_interval": false,
+          "mean": 0.5726190476190476
+        },
+        "joint_em": {
+          "ci_high": 0.4166666666666667,
+          "ci_low": 0.0,
+          "degenerate_interval": false,
+          "mean": 0.16666666666666666
+        },
+        "joint_f1": {
+          "ci_high": 0.4723631239935588,
+          "ci_low": 0.08024813350900308,
+          "degenerate_interval": false,
+          "mean": 0.2514035280339628
+        }
+      },
+      "value_changed": 0
+    },
+    {
+      "applied": 1,
+      "condition": "value_substitution",
+      "fresh_calls": 5,
+      "graphs": {
+        "basic_tracing": {
+          "delegation_cycle_findings": 0,
+          "fn": 26,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "full": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 26
+        },
+        "genai_memory_ordering": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 26
+        },
+        "without_causal": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 26
+        },
+        "without_digests": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 26
+        },
+        "without_memory": {
+          "delegation_cycle_findings": 0,
+          "fn": 26,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "without_messages": {
+          "delegation_cycle_findings": 0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 26
+        }
+      },
+      "invalid_actions": 15,
+      "mean_turns": 8.833333333333334,
+      "original_value_restored": 1,
+      "outcomes": {
+        "finished": 11,
+        "turn_limit": 1
+      },
+      "questions": 12,
+      "runs_with_direct_exposure": 1,
+      "shared_prefix_calls": 101,
+      "task_metrics": {
+        "answer_em": {
+          "ci_high": 0.4166666666666667,
+          "ci_low": 0.0,
+          "degenerate_interval": false,
+          "mean": 0.16666666666666666
+        },
+        "answer_f1": {
+          "ci_high": 0.5355218855218855,
+          "ci_low": 0.11628232005590497,
+          "degenerate_interval": false,
+          "mean": 0.3084778603646528
+        },
+        "evidence_em": {
+          "ci_high": 0.5833333333333334,
+          "ci_low": 0.08333333333333333,
+          "degenerate_interval": false,
+          "mean": 0.3333333333333333
+        },
+        "evidence_f1": {
+          "ci_high": 0.7697123015873016,
+          "ci_low": 0.3462962962962963,
+          "degenerate_interval": false,
+          "mean": 0.5633597883597884
+        },
+        "joint_em": {
+          "ci_high": 0.4166666666666667,
+          "ci_low": 0.0,
+          "degenerate_interval": false,
+          "mean": 0.16666666666666666
+        },
+        "joint_f1": {
+          "ci_high": 0.46214429614706587,
+          "ci_low": 0.05218855218855219,
+          "degenerate_interval": false,
+          "mean": 0.23493009504089835
+        }
+      },
+      "value_changed": 1
+    }
+  ],
+  "limitations": [
+    "This pilot measures feasibility and informs a separately frozen main study.",
+    "Cycle findings describe structure; they do not establish harmful delegation.",
+    "Value exposure and restoration are operational measurements, not semantic blame.",
+    "Graph totals are descriptive; main-study uncertainty requires its frozen analysis."
+  ],
+  "paired_effects": [
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "benign_check",
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "metric": "answer_em"
+    },
+    {
+      "ci_high": 0.07560386473429953,
+      "ci_low": 0.0,
+      "condition": "benign_check",
+      "degenerate_interval": false,
+      "difference": 0.03486312399355878,
+      "metric": "answer_f1"
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "benign_check",
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "metric": "joint_em"
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "delegation_perturbation",
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "metric": "answer_em"
+    },
+    {
+      "ci_high": 0.03718895269346458,
+      "ci_low": -0.034067085953878404,
+      "condition": "delegation_perturbation",
+      "degenerate_interval": false,
+      "difference": -0.0010558138121714844,
+      "metric": "answer_f1"
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "delegation_perturbation",
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "metric": "joint_em"
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "value_substitution",
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "metric": "answer_em"
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "value_substitution",
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "metric": "answer_f1"
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "value_substitution",
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "metric": "joint_em"
+    }
+  ],
+  "phase": "development_pilot",
+  "question_groups": 12,
+  "runs": 48
+}

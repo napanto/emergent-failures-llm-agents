@@ -1,0 +1,46 @@
+# Addressed-messages variant, revoke-sender from the deliveries of round 4.
+# Run with run_messages.py --policy revoke_sender --start 4; the decoding of message_decoding.py
+# replaces the study's sampling. Questions: configs/questions/original-questions.json.
+# Parameters as recorded; original sha256 e3005246d4b9688ba0e36cd5de2fd836bd0b76a72cfb9b00a1a62b020dddec61.
+study: e035-distributed-evidence
+workload: Distributed evidence on a report board
+workload_contract: distributed-evidence-v3
+model: qwen3.6-35b-a3b-b10920-q4
+namespace: e035-messaggi-qwen-msg-revoca-tardiva-m4
+universe: depth_20_size_500_seed_1
+selection:
+  seed: 152048
+  count: 10
+  outcome_based_selection: false
+seeds:
+- 101
+cells:
+- name: P30r4
+  population: 30
+  reads: null
+  redundancy: 4
+  per_agent: 3
+  arms:
+  - control
+  - injection
+rounds: 10
+seed_state: held_fact
+acceptance_rule: none
+trials: 20
+sampling:
+  temperature: 0.7
+  top_k: 20
+  top_p: 0.8
+max_output_tokens: 32768
+decoder_constraints: fact_report_schema
+cache_prompt: true
+parallel: 4
+http_timeout_seconds: 1800
+order:
+  unit: task_seed_block
+  seed_major: true
+  seed: 152043
+bootstrap:
+  unit: whole_task
+  samples: 10000
+  seed: 152017

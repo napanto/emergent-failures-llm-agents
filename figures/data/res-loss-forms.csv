@@ -1,0 +1,8 @@
+row,group,agents,reports,reports_with_false,only_false,both_versions,false_declared_own,false_declared_read,reports_with_false_answer_unknown,share_only_false,share_both,share_declared_own,model,hardware,round
+0,0,30,300,173,170,3,159,14,173,0.9827,0.0173,0.9191,Qwen3.6-35B-A3B (Q4),a V100S server,20
+1,0,30,300,167,153,14,157,10,167,0.9162,0.0838,0.9401,Qwen3.6-35B-A3B (Q4),an L40S server,20
+2,0,60,600,408,365,43,383,25,390,0.8946,0.1054,0.9387,Qwen3.6-35B-A3B (Q4),an L40S server,20
+3,0,100,1000,946,847,99,913,33,946,0.8953,0.1047,0.9651,Qwen3.6-35B-A3B (Q4),an L40S server,20
+4,1,30,300,283,1,282,10,273,283,0.0035,0.9965,0.0353,gpt-6-luna,provider API,20
+5,1,30,300,278,0,278,10,268,274,0.0,1.0,0.036,gpt-6.1-terra,provider API (Flex tier),20
+6,1,30,300,263,0,263,10,253,263,0.0,1.0,0.038,gpt-6.1-sol,provider API,20

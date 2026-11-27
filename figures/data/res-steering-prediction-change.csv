@@ -1,0 +1,3 @@
+plot_row,kind,estimate,low,high,level_percent
+0.7,prediction,-0.950,-0.997,-0.872,90
+1.3,observed,-0.931,-0.993,-0.862,95

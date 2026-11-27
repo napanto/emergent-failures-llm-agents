@@ -1,0 +1,7 @@
+source_phase: pilot-v3
+measurement_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+methods: [disabled, uncollected, full, full_payload]
+repetitions: 5
+warmup_passes: 1
+bootstrap_samples: 10000
+bootstrap_seed: 20260915

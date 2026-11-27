@@ -1,0 +1,243 @@
+{
+  "conditions": 4,
+  "configurations": [
+    {
+      "complete_question_groups": 12,
+      "conformant_executions": 144,
+      "executions": 144,
+      "framework": "langgraph",
+      "mode": "deferred",
+      "online_minus_deferred": {},
+      "question_group_wilson_95": [
+        0.7575059933447592,
+        1
+      ],
+      "timing": {
+        "application_ns": {
+          "ci_high": 15401644.618749999,
+          "ci_low": 10639803.613194443,
+          "mean": 12460327.534722222
+        },
+        "graph_finalize_ns": {
+          "ci_high": 466675.332986111,
+          "ci_low": 313079.69218749995,
+          "mean": 372460.9791666667
+        },
+        "ready_ns": {
+          "ci_high": 15866016.086631943,
+          "ci_low": 10954984.791493056,
+          "mean": 12832788.513888888
+        }
+      }
+    },
+    {
+      "complete_question_groups": 12,
+      "conformant_executions": 144,
+      "executions": 144,
+      "framework": "langgraph",
+      "mode": "online",
+      "online_minus_deferred": {
+        "application_ns": {
+          "ci_high": 2634501.0956597216,
+          "ci_low": 1689196.3404513889,
+          "difference": 2062320.1874999998
+        },
+        "graph_finalize_ns": {
+          "ci_high": 420657.8128472222,
+          "ci_low": 256316.62326388885,
+          "difference": 320170.7916666666
+        },
+        "ready_ns": {
+          "ci_high": 3055263.918055555,
+          "ci_low": 1944883.9362847223,
+          "difference": 2382490.9791666665
+        }
+      },
+      "question_group_wilson_95": [
+        0.7575059933447592,
+        1
+      ],
+      "timing": {
+        "application_ns": {
+          "ci_high": 18033240.513020832,
+          "ci_low": 12335516.162152776,
+          "mean": 14522647.722222222
+        },
+        "graph_finalize_ns": {
+          "ci_high": 887014.3607638888,
+          "ci_low": 569386.9296875,
+          "mean": 692631.7708333334
+        },
+        "ready_ns": {
+          "ci_high": 18920824.515451387,
+          "ci_low": 12906349.405381944,
+          "mean": 15215279.493055556
+        }
+      }
+    },
+    {
+      "complete_question_groups": 12,
+      "conformant_executions": 144,
+      "executions": 144,
+      "framework": "ag2",
+      "mode": "deferred",
+      "online_minus_deferred": {},
+      "question_group_wilson_95": [
+        0.7575059933447592,
+        1
+      ],
+      "timing": {
+        "application_ns": {
+          "ci_high": 13070195.723784722,
+          "ci_low": 7972071.042708334,
+          "mean": 9912999.38888889
+        },
+        "graph_finalize_ns": {
+          "ci_high": 467250.2760416666,
+          "ci_low": 310430.9949652777,
+          "mean": 370985.2013888889
+        },
+        "ready_ns": {
+          "ci_high": 13536493.447395831,
+          "ci_low": 8283264.597569444,
+          "mean": 10283984.590277778
+        }
+      }
+    },
+    {
+      "complete_question_groups": 12,
+      "conformant_executions": 144,
+      "executions": 144,
+      "framework": "ag2",
+      "mode": "online",
+      "online_minus_deferred": {
+        "application_ns": {
+          "ci_high": 2528715.7369791665,
+          "ci_low": 1595669.0083333333,
+          "difference": 1958053.3472222222
+        },
+        "graph_finalize_ns": {
+          "ci_high": 423475.065625,
+          "ci_low": 260604.89184027776,
+          "difference": 323994.28472222225
+        },
+        "ready_ns": {
+          "ci_high": 2951196.977430556,
+          "ci_low": 1856182.1711805556,
+          "difference": 2282047.631944445
+        }
+      },
+      "question_group_wilson_95": [
+        0.7575059933447592,
+        1
+      ],
+      "timing": {
+        "application_ns": {
+          "ci_high": 15607780.474826388,
+          "ci_low": 9578504.761284722,
+          "mean": 11871052.736111112
+        },
+        "graph_finalize_ns": {
+          "ci_high": 890162.293923611,
+          "ci_low": 571430.9592013889,
+          "mean": 694979.4861111111
+        },
+        "ready_ns": {
+          "ci_high": 16492499.314236108,
+          "ci_low": 10152819.8609375,
+          "mean": 12566032.222222222
+        }
+      }
+    }
+  ],
+  "native_executions": 576,
+  "prefix_configurations": [
+    {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 164,
+      "delivery": "direct",
+      "executions": 48,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending_max": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "framework": "langgraph",
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 21,
+        "data": 0
+      },
+      "prefixes": 1798,
+      "reference_data_edges": 164
+    },
+    {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 164,
+      "delivery": "reordered",
+      "executions": 48,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending_max": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "framework": "langgraph",
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 6,
+        "containment": 21,
+        "data": 3
+      },
+      "prefixes": 1798,
+      "reference_data_edges": 164
+    },
+    {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 164,
+      "delivery": "direct",
+      "executions": 48,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending_max": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "framework": "ag2",
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 20,
+        "data": 0
+      },
+      "prefixes": 1798,
+      "reference_data_edges": 164
+    },
+    {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 164,
+      "delivery": "reordered",
+      "executions": 48,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending_max": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "framework": "ag2",
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 6,
+        "containment": 20,
+        "data": 3
+      },
+      "prefixes": 1798,
+      "reference_data_edges": 164
+    }
+  ],
+  "question_groups": 12,
+  "scope": "Recorded-response native execution and explicit online relations; no fresh accuracy, bounded-memory or general framework-equivalence claim.",
+  "timing_repetitions": 3
+}

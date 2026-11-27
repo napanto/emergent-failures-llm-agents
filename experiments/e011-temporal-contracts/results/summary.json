@@ -1,0 +1,2583 @@
+{
+  "cells": [
+    {
+      "condition": "on_time",
+      "family": "response",
+      "methods": {
+        "arrival_clock": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 12874.247314673523,
+            "ci_low": 11671.48023091075,
+            "degenerate_interval": false,
+            "mean": 12229.844466371322
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "full": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 17508.541455915863,
+            "ci_low": 15646.518042287526,
+            "degenerate_interval": false,
+            "mean": 16540.6181069953
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "unkeyed_response": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 10797.83687097689,
+            "ci_low": 9834.176314063843,
+            "degenerate_interval": false,
+            "mean": 10316.435504125633
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_causal": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 10119.410224044974,
+            "ci_low": 9322.600365558139,
+            "degenerate_interval": false,
+            "mean": 9712.45724554316
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_messages": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 3610.438476841346,
+            "ci_low": 3349.8403985068544,
+            "degenerate_interval": false,
+            "mean": 3478.0702752443076
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_progress": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 11115.685077945547,
+            "ci_low": 10353.810711269498,
+            "degenerate_interval": false,
+            "mean": 10734.875930203221
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_time": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 5663.787585259127,
+            "ci_low": 5163.0803898672075,
+            "degenerate_interval": false,
+            "mean": 5417.10693923983
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        }
+      },
+      "native_counts": null,
+      "native_positive_runs": 0,
+      "paired_full_minus_comparator_agreement": {
+        "arrival_clock": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "difference": 0.0
+        },
+        "unkeyed_response": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "difference": 0.0
+        }
+      },
+      "reference_violations": 0,
+      "runs": 12
+    },
+    {
+      "condition": "late",
+      "family": "response",
+      "methods": {
+        "arrival_clock": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 9806.660999531434,
+            "ci_low": 9055.05862979163,
+            "degenerate_interval": false,
+            "mean": 9412.586496236587
+          },
+          "tn": 0,
+          "tp": 12,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 12,
+            "max": 2457247,
+            "mean": 1332205.6666666667,
+            "min": 313264
+          }
+        },
+        "full": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 12611.417593967015,
+            "ci_low": 11611.428006301074,
+            "degenerate_interval": false,
+            "mean": 12100.72633803142
+          },
+          "tn": 0,
+          "tp": 12,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 12,
+            "max": 2340057,
+            "mean": 1255484.25,
+            "min": 250474
+          }
+        },
+        "unkeyed_response": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 8528.837101614377,
+            "ci_low": 7825.505873015221,
+            "degenerate_interval": false,
+            "mean": 8163.329091218552
+          },
+          "tn": 0,
+          "tp": 12,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 12,
+            "max": 2471387,
+            "mean": 1341914,
+            "min": 321144
+          }
+        },
+        "without_causal": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 7421.365921866515,
+            "ci_low": 6924.322994389964,
+            "degenerate_interval": false,
+            "mean": 7178.610694813242
+          },
+          "tn": 0,
+          "tp": 12,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 12,
+            "max": 2400087,
+            "mean": 1305918.1666666667,
+            "min": 293304
+          }
+        },
+        "without_messages": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 3587.506305317289,
+            "ci_low": 3247.7845802393836,
+            "degenerate_interval": false,
+            "mean": 3407.0688264743458
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_progress": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 12,
+          "query_processing_ns": {
+            "ci_high": 7672.335895634497,
+            "ci_low": 7174.064147880646,
+            "degenerate_interval": false,
+            "mean": 7410.522525812336
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_time": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 5418.654005269957,
+            "ci_low": 4975.2526852253695,
+            "degenerate_interval": false,
+            "mean": 5199.134669377848
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        }
+      },
+      "native_counts": null,
+      "native_positive_runs": 0,
+      "paired_full_minus_comparator_agreement": {
+        "arrival_clock": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "difference": 0.0
+        },
+        "unkeyed_response": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "difference": 0.0
+        }
+      },
+      "reference_violations": 12,
+      "runs": 12
+    },
+    {
+      "condition": "no_reply",
+      "family": "response",
+      "methods": {
+        "arrival_clock": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 9010.994599008087,
+            "ci_low": 8308.104736062858,
+            "degenerate_interval": false,
+            "mean": 8645.025637467817
+          },
+          "tn": 0,
+          "tp": 12,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 12,
+            "max": 2341778,
+            "mean": 1426718,
+            "min": 392063
+          }
+        },
+        "full": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 11392.227998230852,
+            "ci_low": 10578.644109085757,
+            "degenerate_interval": false,
+            "mean": 10974.496139295967
+          },
+          "tn": 0,
+          "tp": 12,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 12,
+            "max": 2279498,
+            "mean": 1356803.1666666667,
+            "min": 300734
+          }
+        },
+        "unkeyed_response": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 7910.661998136948,
+            "ci_low": 7349.267467398253,
+            "degenerate_interval": false,
+            "mean": 7615.007963715964
+          },
+          "tn": 0,
+          "tp": 12,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 12,
+            "max": 2349718,
+            "mean": 1435556.25,
+            "min": 404163
+          }
+        },
+        "without_causal": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 6555.184830603546,
+            "ci_low": 6034.113274932264,
+            "degenerate_interval": false,
+            "mean": 6276.476336308909
+          },
+          "tn": 0,
+          "tp": 12,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 12,
+            "max": 2321568,
+            "mean": 1404261.3333333333,
+            "min": 362493
+          }
+        },
+        "without_messages": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 3490.822880233456,
+            "ci_low": 3211.7976978681922,
+            "degenerate_interval": false,
+            "mean": 3341.7388162794423
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_progress": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 12,
+          "query_processing_ns": {
+            "ci_high": 6894.653252506277,
+            "ci_low": 6459.591520801017,
+            "degenerate_interval": false,
+            "mean": 6673.8187562365
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_time": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 5384.872594256559,
+            "ci_low": 4909.266779603898,
+            "degenerate_interval": false,
+            "mean": 5132.711489114716
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        }
+      },
+      "native_counts": null,
+      "native_positive_runs": 0,
+      "paired_full_minus_comparator_agreement": {
+        "arrival_clock": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "difference": 0.0
+        },
+        "unkeyed_response": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "difference": 0.0
+        }
+      },
+      "reference_violations": 12,
+      "runs": 12
+    },
+    {
+      "condition": "delayed_delivery",
+      "family": "response",
+      "methods": {
+        "arrival_clock": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "fn": 0,
+          "fp": 12,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 9426.375324081608,
+            "ci_low": 8318.628039806923,
+            "degenerate_interval": false,
+            "mean": 8788.81485083582
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "full": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 11441.207227107172,
+            "ci_low": 10678.043223094523,
+            "degenerate_interval": false,
+            "mean": 11057.1387588834
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "unkeyed_response": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 8366.763895246533,
+            "ci_low": 7578.708885693321,
+            "degenerate_interval": false,
+            "mean": 7943.0174595614835
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_causal": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 6460.236730030978,
+            "ci_low": 6164.913467273458,
+            "degenerate_interval": false,
+            "mean": 6312.465331266243
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_messages": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 3398.4869729132615,
+            "ci_low": 3160.275164165867,
+            "degenerate_interval": false,
+            "mean": 3277.144198120676
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_progress": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 6785.888514536695,
+            "ci_low": 6392.432349533577,
+            "degenerate_interval": false,
+            "mean": 6587.034764143507
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_time": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 5131.4577155663565,
+            "ci_low": 4814.140946661204,
+            "degenerate_interval": false,
+            "mean": 4966.418789856447
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        }
+      },
+      "native_counts": null,
+      "native_positive_runs": 0,
+      "paired_full_minus_comparator_agreement": {
+        "arrival_clock": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "difference": 1.0
+        },
+        "unkeyed_response": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "difference": 0.0
+        }
+      },
+      "reference_violations": 0,
+      "runs": 12
+    },
+    {
+      "condition": "wrong_correlation",
+      "family": "response",
+      "methods": {
+        "arrival_clock": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 10668.627665260561,
+            "ci_low": 10020.130487389184,
+            "degenerate_interval": false,
+            "mean": 10352.24291610888
+          },
+          "tn": 0,
+          "tp": 12,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 12,
+            "max": 2227078,
+            "mean": 1434048.8333333333,
+            "min": 242704
+          }
+        },
+        "full": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 13952.237111049588,
+            "ci_low": 13195.474556842999,
+            "degenerate_interval": false,
+            "mean": 13581.419263473648
+          },
+          "tn": 0,
+          "tp": 12,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 12,
+            "max": 2097048,
+            "mean": 1347060.75,
+            "min": 172465
+          }
+        },
+        "unkeyed_response": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 10609.66479888615,
+            "ci_low": 10097.332071669694,
+            "degenerate_interval": false,
+            "mean": 10356.326332883476
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_causal": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 9623.908116801746,
+            "ci_low": 9006.28146901064,
+            "degenerate_interval": false,
+            "mean": 9313.13595242155
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_messages": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 3645.4610336823052,
+            "ci_low": 3287.1379720402233,
+            "degenerate_interval": false,
+            "mean": 3434.1069469083805
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_progress": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 12,
+          "query_processing_ns": {
+            "ci_high": 8903.455501976288,
+            "ci_low": 8343.25259369305,
+            "degenerate_interval": false,
+            "mean": 8630.13186183457
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_time": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 5442.381290518895,
+            "ci_low": 4967.556577786606,
+            "degenerate_interval": false,
+            "mean": 5195.643063521778
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        }
+      },
+      "native_counts": null,
+      "native_positive_runs": 0,
+      "paired_full_minus_comparator_agreement": {
+        "arrival_clock": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "difference": 0.0
+        },
+        "unkeyed_response": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "difference": 1.0
+        }
+      },
+      "reference_violations": 12,
+      "runs": 12
+    },
+    {
+      "condition": "capture_loss",
+      "family": "response",
+      "methods": {
+        "arrival_clock": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 8756.467771234024,
+            "ci_low": 8102.137142137073,
+            "degenerate_interval": false,
+            "mean": 8403.808201603879
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "full": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 11401.2803980479,
+            "ci_low": 10589.243861397748,
+            "degenerate_interval": false,
+            "mean": 10988.92682890949
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "unkeyed_response": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 7606.945423914007,
+            "ci_low": 7165.330354402511,
+            "degenerate_interval": false,
+            "mean": 7371.405079668267
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_causal": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 6437.759426087715,
+            "ci_low": 6036.40931794609,
+            "degenerate_interval": false,
+            "mean": 6227.398063418688
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_messages": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 3470.1632586239266,
+            "ci_low": 3203.1546553665303,
+            "degenerate_interval": false,
+            "mean": 3326.636468638783
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_progress": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 6741.646286153616,
+            "ci_low": 6262.7580626294375,
+            "degenerate_interval": false,
+            "mean": 6489.5086687992025
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_time": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 5266.871405260549,
+            "ci_low": 4977.693762856303,
+            "degenerate_interval": false,
+            "mean": 5131.383599976606
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        }
+      },
+      "native_counts": null,
+      "native_positive_runs": 0,
+      "paired_full_minus_comparator_agreement": {
+        "arrival_clock": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "difference": 0.0
+        },
+        "unkeyed_response": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "difference": 0.0
+        }
+      },
+      "reference_violations": 0,
+      "runs": 12
+    },
+    {
+      "condition": "rapid_equal",
+      "family": "rate",
+      "methods": {
+        "full": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 23540.58076288717,
+            "ci_low": 21816.325498600087,
+            "degenerate_interval": false,
+            "mean": 22680.2227622791
+          },
+          "tn": 0,
+          "tp": 12,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 12,
+            "max": 27456559,
+            "mean": 25053543.75,
+            "min": 22628245
+          }
+        },
+        "without_digests": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 12423.469204991121,
+            "ci_low": 11555.880826662422,
+            "degenerate_interval": false,
+            "mean": 11971.61701580733
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_progress": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 15697.63173922332,
+            "ci_low": 14666.938664668896,
+            "degenerate_interval": false,
+            "mean": 15176.89704730128
+          },
+          "tn": 0,
+          "tp": 12,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 12,
+            "max": 27603219,
+            "mean": 25163524.833333332,
+            "min": 22721604
+          }
+        },
+        "without_time": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 13415.14616736012,
+            "ci_low": 12508.421174062898,
+            "degenerate_interval": false,
+            "mean": 12963.733437534349
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_tools": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 12,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 5378.159938659701,
+            "ci_low": 4945.030786561022,
+            "degenerate_interval": false,
+            "mean": 5155.6370299939
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        }
+      },
+      "native_counts": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 0,
+        "tp": 12
+      },
+      "native_positive_runs": 12,
+      "paired_full_minus_comparator_agreement": {
+        "native_trace_count": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "difference": 0.0
+        }
+      },
+      "reference_violations": 12,
+      "runs": 12
+    },
+    {
+      "condition": "spaced_equal",
+      "family": "rate",
+      "methods": {
+        "full": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 19875.24557356527,
+            "ci_low": 18422.99652242077,
+            "degenerate_interval": false,
+            "mean": 19132.22259673768
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_digests": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 10717.077769317622,
+            "ci_low": 9892.161543094,
+            "degenerate_interval": false,
+            "mean": 10299.654323556711
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_progress": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 12,
+          "query_processing_ns": {
+            "ci_high": 12816.92127129643,
+            "ci_low": 11707.370246352853,
+            "degenerate_interval": false,
+            "mean": 12257.084219469505
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_time": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 12081.078250596534,
+            "ci_low": 11186.733316932323,
+            "degenerate_interval": false,
+            "mean": 11640.215839077004
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_tools": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 5362.28744122172,
+            "ci_low": 4953.167303999599,
+            "degenerate_interval": false,
+            "mean": 5155.930025244572
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        }
+      },
+      "native_counts": {
+        "fn": 0,
+        "fp": 12,
+        "tn": 0,
+        "tp": 0
+      },
+      "native_positive_runs": 12,
+      "paired_full_minus_comparator_agreement": {
+        "native_trace_count": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "difference": 1.0
+        }
+      },
+      "reference_violations": 0,
+      "runs": 12
+    },
+    {
+      "condition": "rapid_distinct",
+      "family": "rate",
+      "methods": {
+        "full": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 25517.043316394014,
+            "ci_low": 23929.33719514112,
+            "degenerate_interval": false,
+            "mean": 24714.56738503803
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_digests": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 12384.227416674257,
+            "ci_low": 11650.56009072577,
+            "degenerate_interval": false,
+            "mean": 12016.443541665305
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_progress": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 12,
+          "query_processing_ns": {
+            "ci_high": 16855.035838549673,
+            "ci_low": 15910.744062047528,
+            "degenerate_interval": false,
+            "mean": 16388.082942463556
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_time": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 14485.388375551292,
+            "ci_low": 13553.535640957758,
+            "degenerate_interval": false,
+            "mean": 14018.202659161527
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_tools": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 5364.275345549463,
+            "ci_low": 5014.736515651671,
+            "degenerate_interval": false,
+            "mean": 5190.986796218312
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        }
+      },
+      "native_counts": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 12,
+        "tp": 0
+      },
+      "native_positive_runs": 0,
+      "paired_full_minus_comparator_agreement": {
+        "native_trace_count": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "difference": 0.0
+        }
+      },
+      "reference_violations": 0,
+      "runs": 12
+    },
+    {
+      "condition": "below_threshold",
+      "family": "rate",
+      "methods": {
+        "full": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 19965.655371792243,
+            "ci_low": 18863.139033068226,
+            "degenerate_interval": false,
+            "mean": 19410.883557005956
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_digests": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 10812.837126580125,
+            "ci_low": 10289.90151986493,
+            "degenerate_interval": false,
+            "mean": 10555.70200676465
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_progress": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 12,
+          "query_processing_ns": {
+            "ci_high": 12838.599199493076,
+            "ci_low": 12195.770566725787,
+            "degenerate_interval": false,
+            "mean": 12524.413514983884
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_time": {
+          "assessed": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "correct": {
+            "ci_high": 1.0,
+            "ci_low": 1.0,
+            "degenerate_interval": true,
+            "mean": 1.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 12073.977312192003,
+            "ci_low": 11396.396713455757,
+            "degenerate_interval": false,
+            "mean": 11739.335070638605
+          },
+          "tn": 12,
+          "tp": 0,
+          "unassessed_runs": 0,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        },
+        "without_tools": {
+          "assessed": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "correct": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "ever_false_violation": {
+            "ci_high": 0.0,
+            "ci_low": 0.0,
+            "degenerate_interval": true,
+            "mean": 0.0
+          },
+          "fn": 0,
+          "fp": 0,
+          "pending_runs": 0,
+          "query_processing_ns": {
+            "ci_high": 5189.764625268113,
+            "ci_low": 4894.869959507357,
+            "degenerate_interval": false,
+            "mean": 5045.742638635424
+          },
+          "tn": 0,
+          "tp": 0,
+          "unassessed_runs": 12,
+          "violation_delay_ns": {
+            "defined_runs": 0,
+            "max": null,
+            "mean": null,
+            "min": null
+          }
+        }
+      },
+      "native_counts": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 12,
+        "tp": 0
+      },
+      "native_positive_runs": 0,
+      "paired_full_minus_comparator_agreement": {
+        "native_trace_count": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "difference": 0.0
+        }
+      },
+      "reference_violations": 0,
+      "runs": 12
+    }
+  ],
+  "physical_executions": 120,
+  "scope": "Finite timed seam contracts on one host; no permanent-deadlock, infinite-retry or semantic-harm claim.",
+  "seed_blocks": 12
+}

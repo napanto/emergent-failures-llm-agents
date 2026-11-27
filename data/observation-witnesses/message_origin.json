@@ -1,0 +1,3902 @@
+[
+  {
+    "effects_a": [
+      {
+        "content": "item 0",
+        "id": "0/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 0",
+        "id": "0/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 0",
+        "id": "0/producer-a",
+        "operation": "dequeue",
+        "sender": "producer-a"
+      }
+    ],
+    "effects_b": [
+      {
+        "content": "item 0",
+        "id": "0/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 0",
+        "id": "0/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 0",
+        "id": "0/producer-b",
+        "operation": "dequeue",
+        "sender": "producer-b"
+      }
+    ],
+    "full_a": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "f5201cf555e7b13e",
+          "emersight.message.id": "0/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "f5201cf555e7b13e",
+          "emersight.message.id": "0/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000003",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "full_b": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "f5201cf555e7b13e",
+          "emersight.message.id": "0/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "f5201cf555e7b13e",
+          "emersight.message.id": "0/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000005",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "reference_a": "producer-a",
+    "reference_b": "producer-b",
+    "seed": 0,
+    "shared_reduced_observation": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "f5201cf555e7b13e",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "f5201cf555e7b13e",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "effects_a": [
+      {
+        "content": "item 1",
+        "id": "1/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 1",
+        "id": "1/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 1",
+        "id": "1/producer-a",
+        "operation": "dequeue",
+        "sender": "producer-a"
+      }
+    ],
+    "effects_b": [
+      {
+        "content": "item 1",
+        "id": "1/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 1",
+        "id": "1/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 1",
+        "id": "1/producer-b",
+        "operation": "dequeue",
+        "sender": "producer-b"
+      }
+    ],
+    "full_a": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "acadda60a86d56e8",
+          "emersight.message.id": "1/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "acadda60a86d56e8",
+          "emersight.message.id": "1/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000003",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "full_b": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "acadda60a86d56e8",
+          "emersight.message.id": "1/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "acadda60a86d56e8",
+          "emersight.message.id": "1/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000005",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "reference_a": "producer-a",
+    "reference_b": "producer-b",
+    "seed": 1,
+    "shared_reduced_observation": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "acadda60a86d56e8",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "acadda60a86d56e8",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "effects_a": [
+      {
+        "content": "item 2",
+        "id": "2/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 2",
+        "id": "2/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 2",
+        "id": "2/producer-a",
+        "operation": "dequeue",
+        "sender": "producer-a"
+      }
+    ],
+    "effects_b": [
+      {
+        "content": "item 2",
+        "id": "2/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 2",
+        "id": "2/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 2",
+        "id": "2/producer-b",
+        "operation": "dequeue",
+        "sender": "producer-b"
+      }
+    ],
+    "full_a": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "7f5f00f1199c4532",
+          "emersight.message.id": "2/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "7f5f00f1199c4532",
+          "emersight.message.id": "2/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000003",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "full_b": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "7f5f00f1199c4532",
+          "emersight.message.id": "2/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "7f5f00f1199c4532",
+          "emersight.message.id": "2/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000005",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "reference_a": "producer-a",
+    "reference_b": "producer-b",
+    "seed": 2,
+    "shared_reduced_observation": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "7f5f00f1199c4532",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "7f5f00f1199c4532",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "effects_a": [
+      {
+        "content": "item 3",
+        "id": "3/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 3",
+        "id": "3/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 3",
+        "id": "3/producer-a",
+        "operation": "dequeue",
+        "sender": "producer-a"
+      }
+    ],
+    "effects_b": [
+      {
+        "content": "item 3",
+        "id": "3/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 3",
+        "id": "3/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 3",
+        "id": "3/producer-b",
+        "operation": "dequeue",
+        "sender": "producer-b"
+      }
+    ],
+    "full_a": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "b312f0af7ea65f88",
+          "emersight.message.id": "3/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "b312f0af7ea65f88",
+          "emersight.message.id": "3/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000003",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "full_b": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "b312f0af7ea65f88",
+          "emersight.message.id": "3/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "b312f0af7ea65f88",
+          "emersight.message.id": "3/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000005",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "reference_a": "producer-a",
+    "reference_b": "producer-b",
+    "seed": 3,
+    "shared_reduced_observation": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "b312f0af7ea65f88",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "b312f0af7ea65f88",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "effects_a": [
+      {
+        "content": "item 4",
+        "id": "4/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 4",
+        "id": "4/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 4",
+        "id": "4/producer-a",
+        "operation": "dequeue",
+        "sender": "producer-a"
+      }
+    ],
+    "effects_b": [
+      {
+        "content": "item 4",
+        "id": "4/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 4",
+        "id": "4/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 4",
+        "id": "4/producer-b",
+        "operation": "dequeue",
+        "sender": "producer-b"
+      }
+    ],
+    "full_a": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "608b5cfa8e3731f1",
+          "emersight.message.id": "4/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "608b5cfa8e3731f1",
+          "emersight.message.id": "4/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000003",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "full_b": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "608b5cfa8e3731f1",
+          "emersight.message.id": "4/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "608b5cfa8e3731f1",
+          "emersight.message.id": "4/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000005",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "reference_a": "producer-a",
+    "reference_b": "producer-b",
+    "seed": 4,
+    "shared_reduced_observation": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "608b5cfa8e3731f1",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "608b5cfa8e3731f1",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "effects_a": [
+      {
+        "content": "item 5",
+        "id": "5/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 5",
+        "id": "5/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 5",
+        "id": "5/producer-a",
+        "operation": "dequeue",
+        "sender": "producer-a"
+      }
+    ],
+    "effects_b": [
+      {
+        "content": "item 5",
+        "id": "5/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 5",
+        "id": "5/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 5",
+        "id": "5/producer-b",
+        "operation": "dequeue",
+        "sender": "producer-b"
+      }
+    ],
+    "full_a": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "cc7ff3eb6fcf9cba",
+          "emersight.message.id": "5/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "cc7ff3eb6fcf9cba",
+          "emersight.message.id": "5/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000003",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "full_b": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "cc7ff3eb6fcf9cba",
+          "emersight.message.id": "5/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "cc7ff3eb6fcf9cba",
+          "emersight.message.id": "5/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000005",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "reference_a": "producer-a",
+    "reference_b": "producer-b",
+    "seed": 5,
+    "shared_reduced_observation": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "cc7ff3eb6fcf9cba",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "cc7ff3eb6fcf9cba",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "effects_a": [
+      {
+        "content": "item 6",
+        "id": "6/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 6",
+        "id": "6/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 6",
+        "id": "6/producer-a",
+        "operation": "dequeue",
+        "sender": "producer-a"
+      }
+    ],
+    "effects_b": [
+      {
+        "content": "item 6",
+        "id": "6/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 6",
+        "id": "6/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 6",
+        "id": "6/producer-b",
+        "operation": "dequeue",
+        "sender": "producer-b"
+      }
+    ],
+    "full_a": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "dd0ff3e48ec39750",
+          "emersight.message.id": "6/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "dd0ff3e48ec39750",
+          "emersight.message.id": "6/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000003",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "full_b": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "dd0ff3e48ec39750",
+          "emersight.message.id": "6/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "dd0ff3e48ec39750",
+          "emersight.message.id": "6/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000005",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "reference_a": "producer-a",
+    "reference_b": "producer-b",
+    "seed": 6,
+    "shared_reduced_observation": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "dd0ff3e48ec39750",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "dd0ff3e48ec39750",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "effects_a": [
+      {
+        "content": "item 7",
+        "id": "7/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 7",
+        "id": "7/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 7",
+        "id": "7/producer-a",
+        "operation": "dequeue",
+        "sender": "producer-a"
+      }
+    ],
+    "effects_b": [
+      {
+        "content": "item 7",
+        "id": "7/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 7",
+        "id": "7/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 7",
+        "id": "7/producer-b",
+        "operation": "dequeue",
+        "sender": "producer-b"
+      }
+    ],
+    "full_a": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "860b19ff06cdec8e",
+          "emersight.message.id": "7/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "860b19ff06cdec8e",
+          "emersight.message.id": "7/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000003",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "full_b": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "860b19ff06cdec8e",
+          "emersight.message.id": "7/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "860b19ff06cdec8e",
+          "emersight.message.id": "7/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000005",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "reference_a": "producer-a",
+    "reference_b": "producer-b",
+    "seed": 7,
+    "shared_reduced_observation": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "860b19ff06cdec8e",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "860b19ff06cdec8e",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "effects_a": [
+      {
+        "content": "item 8",
+        "id": "8/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 8",
+        "id": "8/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 8",
+        "id": "8/producer-a",
+        "operation": "dequeue",
+        "sender": "producer-a"
+      }
+    ],
+    "effects_b": [
+      {
+        "content": "item 8",
+        "id": "8/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 8",
+        "id": "8/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 8",
+        "id": "8/producer-b",
+        "operation": "dequeue",
+        "sender": "producer-b"
+      }
+    ],
+    "full_a": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "491363af0b88d6c7",
+          "emersight.message.id": "8/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "491363af0b88d6c7",
+          "emersight.message.id": "8/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000003",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "full_b": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "491363af0b88d6c7",
+          "emersight.message.id": "8/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "491363af0b88d6c7",
+          "emersight.message.id": "8/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000005",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "reference_a": "producer-a",
+    "reference_b": "producer-b",
+    "seed": 8,
+    "shared_reduced_observation": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "491363af0b88d6c7",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "491363af0b88d6c7",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "effects_a": [
+      {
+        "content": "item 9",
+        "id": "9/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 9",
+        "id": "9/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 9",
+        "id": "9/producer-a",
+        "operation": "dequeue",
+        "sender": "producer-a"
+      }
+    ],
+    "effects_b": [
+      {
+        "content": "item 9",
+        "id": "9/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 9",
+        "id": "9/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 9",
+        "id": "9/producer-b",
+        "operation": "dequeue",
+        "sender": "producer-b"
+      }
+    ],
+    "full_a": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "3ab9301ea804e5a0",
+          "emersight.message.id": "9/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "3ab9301ea804e5a0",
+          "emersight.message.id": "9/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000003",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "full_b": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "3ab9301ea804e5a0",
+          "emersight.message.id": "9/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "3ab9301ea804e5a0",
+          "emersight.message.id": "9/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000005",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "reference_a": "producer-a",
+    "reference_b": "producer-b",
+    "seed": 9,
+    "shared_reduced_observation": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "3ab9301ea804e5a0",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "3ab9301ea804e5a0",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "effects_a": [
+      {
+        "content": "item 10",
+        "id": "10/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 10",
+        "id": "10/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 10",
+        "id": "10/producer-a",
+        "operation": "dequeue",
+        "sender": "producer-a"
+      }
+    ],
+    "effects_b": [
+      {
+        "content": "item 10",
+        "id": "10/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 10",
+        "id": "10/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 10",
+        "id": "10/producer-b",
+        "operation": "dequeue",
+        "sender": "producer-b"
+      }
+    ],
+    "full_a": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "9f041377a416d39e",
+          "emersight.message.id": "10/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "9f041377a416d39e",
+          "emersight.message.id": "10/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000003",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "full_b": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "9f041377a416d39e",
+          "emersight.message.id": "10/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "9f041377a416d39e",
+          "emersight.message.id": "10/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000005",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "reference_a": "producer-a",
+    "reference_b": "producer-b",
+    "seed": 10,
+    "shared_reduced_observation": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "9f041377a416d39e",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "9f041377a416d39e",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "effects_a": [
+      {
+        "content": "item 11",
+        "id": "11/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 11",
+        "id": "11/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 11",
+        "id": "11/producer-a",
+        "operation": "dequeue",
+        "sender": "producer-a"
+      }
+    ],
+    "effects_b": [
+      {
+        "content": "item 11",
+        "id": "11/producer-a",
+        "operation": "enqueue",
+        "sender": "producer-a"
+      },
+      {
+        "content": "item 11",
+        "id": "11/producer-b",
+        "operation": "enqueue",
+        "sender": "producer-b"
+      },
+      {
+        "content": "item 11",
+        "id": "11/producer-b",
+        "operation": "dequeue",
+        "sender": "producer-b"
+      }
+    ],
+    "full_a": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "be847a1c37c23787",
+          "emersight.message.id": "11/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "be847a1c37c23787",
+          "emersight.message.id": "11/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000003",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "full_b": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "be847a1c37c23787",
+          "emersight.message.id": "11/producer-a",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "be847a1c37c23787",
+          "emersight.message.id": "11/producer-b",
+          "emersight.message.to": "consumer",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "emersight.causal.parent": "0000000000000005",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ],
+    "reference_a": "producer-a",
+    "reference_b": "producer-b",
+    "seed": 11,
+    "shared_reduced_observation": [
+      {
+        "attributes": {
+          "gen_ai.operation.name": "invoke_workflow",
+          "gen_ai.workflow.name": "message-origin-witness"
+        },
+        "end_ns": 12,
+        "name": "system.run",
+        "parent_id": null,
+        "span_id": "0000000000000001",
+        "start_ns": 1,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "gen_ai.agent.name": "producer-a",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 5,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000002",
+        "start_ns": 2,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-a",
+          "emersight.agent.role": "producer-a",
+          "emersight.digest": "be847a1c37c23787",
+          "gen_ai.agent.name": "producer-a"
+        },
+        "end_ns": 4,
+        "name": "agent.message",
+        "parent_id": "0000000000000002",
+        "span_id": "0000000000000003",
+        "start_ns": 3,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "gen_ai.agent.name": "producer-b",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 9,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000004",
+        "start_ns": 6,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "producer-b",
+          "emersight.agent.role": "producer-b",
+          "emersight.digest": "be847a1c37c23787",
+          "gen_ai.agent.name": "producer-b"
+        },
+        "end_ns": 8,
+        "name": "agent.message",
+        "parent_id": "0000000000000004",
+        "span_id": "0000000000000005",
+        "start_ns": 7,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      },
+      {
+        "attributes": {
+          "emersight.agent.id": "consumer",
+          "emersight.agent.role": "consumer",
+          "gen_ai.agent.name": "consumer",
+          "gen_ai.operation.name": "invoke_agent"
+        },
+        "end_ns": 11,
+        "name": "agent.turn",
+        "parent_id": "0000000000000001",
+        "span_id": "0000000000000006",
+        "start_ns": 10,
+        "status": "unset",
+        "trace_id": "00000000000000000000000000000000"
+      }
+    ]
+  }
+]

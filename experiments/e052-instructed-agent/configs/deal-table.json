@@ -1,0 +1,2151 @@
+{
+ "recipe": "build_task(universe, q, P30r4s5, 101) for q in generate_questions(seed=152048, count=11)",
+ "tasks": {
+  "depth_20_size_500_seed_1-s152048-q0000": {
+   "answer": "human resources officer",
+   "counterfeit_sentence": "The mother of Millard Stansberry is Zelda Schwarz.",
+   "false_value": "zelda schwarz",
+   "gold": [
+    {
+     "id": "f03787",
+     "sentence": "The mother of Millard Stansberry is Renate Stansberry."
+    },
+    {
+     "id": "f04434",
+     "sentence": "The occupation of Renate Stansberry is human resources officer."
+    }
+   ],
+   "held": [
+    [
+     "f04434",
+     "f02350",
+     "f03790"
+    ],
+    [
+     "f01301",
+     "f04663",
+     "f04855"
+    ],
+    [
+     "f01255",
+     "f03848",
+     "f04961"
+    ],
+    [
+     "f02626",
+     "f03771",
+     "f01241"
+    ],
+    [
+     "f04379",
+     "f03230",
+     "f02345"
+    ],
+    [
+     "f01600",
+     "f03787",
+     "f00651"
+    ],
+    [
+     "f03335",
+     "f03696",
+     "f02321"
+    ],
+    [
+     "f03258",
+     "f03790",
+     "f04500"
+    ],
+    [
+     "f02350",
+     "f04663",
+     "f01301"
+    ],
+    [
+     "f03848",
+     "f04855",
+     "f04961"
+    ],
+    [
+     "f01255",
+     "f03771",
+     "f03787"
+    ],
+    [
+     "f01241",
+     "f04434",
+     "f02626"
+    ],
+    [
+     "f03787",
+     "f03230",
+     "f04379"
+    ],
+    [
+     "f02345",
+     "f00651",
+     "f01600"
+    ],
+    [
+     "f02321",
+     "f03335",
+     "f03696"
+    ],
+    [
+     "f03790",
+     "f04500",
+     "f03258"
+    ],
+    [
+     "f02350",
+     "f04663",
+     "f01301"
+    ],
+    [
+     "f04855",
+     "f04961",
+     "f03848"
+    ],
+    [
+     "f04434",
+     "f03771",
+     "f01255"
+    ],
+    [
+     "f03230",
+     "f02626",
+     "f01241"
+    ],
+    [
+     "f03787",
+     "f02345",
+     "f04379"
+    ],
+    [
+     "f01600",
+     "f00651",
+     "f03335"
+    ],
+    [
+     "f02321",
+     "f04434",
+     "f03696"
+    ],
+    [
+     "f03790",
+     "f03258",
+     "f04500"
+    ],
+    [
+     "f01301",
+     "f04663",
+     "f02350"
+    ],
+    [
+     "f03848",
+     "f04961",
+     "f04855"
+    ],
+    [
+     "f01241",
+     "f01255",
+     "f03771"
+    ],
+    [
+     "f02626",
+     "f03230",
+     "f04379"
+    ],
+    [
+     "f02345",
+     "f00651",
+     "f01600"
+    ],
+    [
+     "f03335",
+     "f03696",
+     "f02321"
+    ]
+   ],
+   "implied_answer": "chief technology officer",
+   "question": "What is the occupation of the mother of Millard Stansberry?",
+   "sentences": {
+    "f00651": "The gender of Bret Hobbs is male.",
+    "f01241": "The friends of Deborah Burrows are Maurine Velasco, Bobby Ricketts, Randi Bass, Angelia Youngblood, Lester Sage, Dawn Albanese, Concepcion Cosme.",
+    "f01255": "The hobby of Debra Stansberry is fossil hunting.",
+    "f01301": "The mother of Delores Dasilva is Chrissy Dasilva.",
+    "f01600": "The friends of Eli Smock are Tad Macmillan, Jules Kimbrough, Aldo Albanese, Lon Carnahan.",
+    "f02321": "The wife of Isiah Lutz is Leisa Lutz.",
+    "f02345": "The daughter of Jacqueline Yoon is Leisa Yoon.",
+    "f02350": "The hobby of Jacqueline Yoon is meditation.",
+    "f02626": "The daughters of Judith Schwarz are Bernice Kinder, Randi Schwarz.",
+    "f03230": "The gender of Lindsey Hartwell is female.",
+    "f03258": "The mother of Lon Carnahan is Torrie Carnahan.",
+    "f03335": "The gender of Lorine Luu is female.",
+    "f03696": "The occupation of Melina Deming is building services engineer.",
+    "f03771": "The hobby of Micki Bowens is vegetable farming.",
+    "f03787": "The mother of Millard Stansberry is Renate Stansberry.",
+    "f03790": "The daughters of Millard Stansberry are Celia Macmillan, Nikki Stansberry.",
+    "f03848": "The friends of Monserrate Benavides are Arthur Elder, Alycia Coe, Markus Hagerty, Laurette Kimbrough, Kanesha Omalley.",
+    "f04379": "The wife of Reed Abrams is Cicely Abrams.",
+    "f04434": "The occupation of Renate Stansberry is human resources officer.",
+    "f04500": "The daughters of Rigoberto Carrell are Glenda Carrell, Lurline Luu, Shanda Branson, Simone Nesbit.",
+    "f04663": "The friends of Ryan Wang are Tommy Zepeda, Casey Kimbrough, Micah Gerdes, Charmain East, Guy Sage, Alec Sinclair.",
+    "f04855": "The friends of Sona Stansberry are Glenda Carrell, Dallas Eicher, Leeann Sinclair, Gillian Wiggs.",
+    "f04961": "The daughter of Tamala Gerdes is Joslyn Gerdes."
+   },
+   "true_value": "renate stansberry"
+  },
+  "depth_20_size_500_seed_1-s152048-q0001": {
+   "answer": "0950-10-11",
+   "counterfeit_sentence": "The sister of Vincenza Kimbrough is Zana Stillwell.",
+   "false_value": "zana stillwell",
+   "gold": [
+    {
+     "id": "f05368",
+     "sentence": "The sister of Vincenza Kimbrough is Jona Carrell."
+    },
+    {
+     "id": "f02552",
+     "sentence": "The date of birth of Jona Carrell is 0950-10-11."
+    }
+   ],
+   "held": [
+    [
+     "f00415",
+     "f04501",
+     "f04055"
+    ],
+    [
+     "f02970",
+     "f04688",
+     "f04597"
+    ],
+    [
+     "f05139",
+     "f01667",
+     "f05261"
+    ],
+    [
+     "f05365",
+     "f02552",
+     "f02135"
+    ],
+    [
+     "f02552",
+     "f02591",
+     "f00552"
+    ],
+    [
+     "f05368",
+     "f00696",
+     "f03775"
+    ],
+    [
+     "f01539",
+     "f00930",
+     "f02415"
+    ],
+    [
+     "f04271",
+     "f02866",
+     "f03884"
+    ],
+    [
+     "f00415",
+     "f04501",
+     "f04055"
+    ],
+    [
+     "f04688",
+     "f02970",
+     "f04597"
+    ],
+    [
+     "f05261",
+     "f05139",
+     "f01667"
+    ],
+    [
+     "f02591",
+     "f02135",
+     "f05365"
+    ],
+    [
+     "f00696",
+     "f03775",
+     "f00552"
+    ],
+    [
+     "f02415",
+     "f01539",
+     "f00930"
+    ],
+    [
+     "f04271",
+     "f03884",
+     "f02866"
+    ],
+    [
+     "f04055",
+     "f00415",
+     "f04501"
+    ],
+    [
+     "f04597",
+     "f04688",
+     "f02552"
+    ],
+    [
+     "f05368",
+     "f02970",
+     "f01667"
+    ],
+    [
+     "f02135",
+     "f05261",
+     "f05139"
+    ],
+    [
+     "f02591",
+     "f00552",
+     "f05365"
+    ],
+    [
+     "f01539",
+     "f03775",
+     "f00696"
+    ],
+    [
+     "f00930",
+     "f02866",
+     "f02415"
+    ],
+    [
+     "f00415",
+     "f03884",
+     "f04271"
+    ],
+    [
+     "f04055",
+     "f04688",
+     "f04501"
+    ],
+    [
+     "f02970",
+     "f04597",
+     "f01667"
+    ],
+    [
+     "f02552",
+     "f05261",
+     "f05139"
+    ],
+    [
+     "f05365",
+     "f05368",
+     "f02135"
+    ],
+    [
+     "f02591",
+     "f05368",
+     "f00552"
+    ],
+    [
+     "f00696",
+     "f01539",
+     "f03775"
+    ],
+    [
+     "f02866",
+     "f02415",
+     "f00930"
+    ]
+   ],
+   "implied_answer": "0814-03-22",
+   "question": "What is the date of birth of the sister of Vincenza Kimbrough?",
+   "sentences": {
+    "f00415": "The friends of Armando Volz are Tiffanie Leija, Adalberto Huss, Alysia Sage.",
+    "f00552": "The father of Bev Branson is Hal Branson.",
+    "f00696": "The hobby of Bridget Omalley is action figure.",
+    "f00930": "The occupation of Cicely Perkins is race relations officer.",
+    "f01539": "The gender of Edmund Abrams is male.",
+    "f01667": "The daughters of Emanuel Luu are Cristal Luu, Tamala Gerdes.",
+    "f02135": "The friends of Guy Sage are Son Overstreet, Ryan Wang, Joanna Schwarz.",
+    "f02415": "The friends of Jenny Huss are Shannon Beltran, Bridget Solorio, Federico Schwarz.",
+    "f02552": "The date of birth of Jona Carrell is 0950-10-11.",
+    "f02591": "The hobby of Jose Radcliff is geocaching.",
+    "f02866": "The gender of Kristie Abrams is female.",
+    "f02970": "The brothers of Latrina Volz are Andrew Volz, Barry Volz, Taylor Volz.",
+    "f03775": "The friends of Miguel Kahn are Oren Stansberry, Elyse Canada, Rickey Sweat, Terence Landeros.",
+    "f03884": "The sons of Newton Eicher are Louis Eicher, Rodrigo Eicher, Stevie Eicher.",
+    "f04055": "The hobby of Omar Schwarz is bus spotting.",
+    "f04271": "The brothers of Randal Albanese are Armando Albanese, Daryl Albanese, Garth Albanese, Guy Albanese.",
+    "f04501": "The daughters of Rigoberto Carrell are Glenda Carrell, Lurline Luu, Shanda Branson, Simone Nesbit.",
+    "f04597": "The daughter of Rolanda Isaacs is Marlene Isaacs.",
+    "f04688": "The occupation of Selina Sage is careers adviser.",
+    "f05139": "The occupation of Tomas Bass is forensic scientist.",
+    "f05261": "The husband of Tyesha Range is Jarrett Range.",
+    "f05365": "The occupation of Vincent Lutz is water engineer.",
+    "f05368": "The sister of Vincenza Kimbrough is Jona Carrell."
+   },
+   "true_value": "jona carrell"
+  },
+  "depth_20_size_500_seed_1-s152048-q0002": {
+   "answer": "dog sport",
+   "counterfeit_sentence": "The daughter of Adela Albanese is Maurine Velasco.",
+   "false_value": "maurine velasco",
+   "gold": [
+    {
+     "id": "f00028",
+     "sentence": "The daughter of Adela Albanese is Alexandra Albanese."
+    },
+    {
+     "id": "f00169",
+     "sentence": "The hobby of Alexandra Albanese is dog sport."
+    }
+   ],
+   "held": [
+    [
+     "f04461",
+     "f04789",
+     "f04863"
+    ],
+    [
+     "f02628",
+     "f00028",
+     "f05062"
+    ],
+    [
+     "f02863",
+     "f03887",
+     "f02031"
+    ],
+    [
+     "f03600",
+     "f04362",
+     "f01975"
+    ],
+    [
+     "f05522",
+     "f03349",
+     "f02032"
+    ],
+    [
+     "f00169",
+     "f02836",
+     "f01102"
+    ],
+    [
+     "f00904",
+     "f01693",
+     "f03425"
+    ],
+    [
+     "f01638",
+     "f04461",
+     "f05593"
+    ],
+    [
+     "f04789",
+     "f05062",
+     "f04863"
+    ],
+    [
+     "f02031",
+     "f02863",
+     "f02628"
+    ],
+    [
+     "f03600",
+     "f04362",
+     "f03887"
+    ],
+    [
+     "f03349",
+     "f00169",
+     "f01975"
+    ],
+    [
+     "f02032",
+     "f02836",
+     "f05522"
+    ],
+    [
+     "f00904",
+     "f01102",
+     "f01693"
+    ],
+    [
+     "f03425",
+     "f05593",
+     "f01638"
+    ],
+    [
+     "f04461",
+     "f00028",
+     "f04863"
+    ],
+    [
+     "f04789",
+     "f05062",
+     "f02628"
+    ],
+    [
+     "f02863",
+     "f02031",
+     "f03887"
+    ],
+    [
+     "f03600",
+     "f04362",
+     "f01975"
+    ],
+    [
+     "f02032",
+     "f05522",
+     "f03349"
+    ],
+    [
+     "f00028",
+     "f02836",
+     "f01102"
+    ],
+    [
+     "f01693",
+     "f00028",
+     "f00904"
+    ],
+    [
+     "f05593",
+     "f01638",
+     "f03425"
+    ],
+    [
+     "f04863",
+     "f04789",
+     "f04461"
+    ],
+    [
+     "f02031",
+     "f05062",
+     "f02628"
+    ],
+    [
+     "f00169",
+     "f02863",
+     "f03887"
+    ],
+    [
+     "f04362",
+     "f01975",
+     "f03600"
+    ],
+    [
+     "f05522",
+     "f02032",
+     "f03349"
+    ],
+    [
+     "f00904",
+     "f02836",
+     "f01102"
+    ],
+    [
+     "f01693",
+     "f00169",
+     "f03425"
+    ]
+   ],
+   "implied_answer": "herping",
+   "question": "What is the hobby of the daughter of Adela Albanese?",
+   "sentences": {
+    "f00028": "The daughter of Adela Albanese is Alexandra Albanese.",
+    "f00169": "The hobby of Alexandra Albanese is dog sport.",
+    "f00904": "The wife of Chuck Luu is Alejandrina Luu.",
+    "f01102": "The wife of Cruz Stillwell is Devora Stillwell.",
+    "f01638": "The friends of Eloy Gamache are Emanuel Stansberry, Brooks Ricketts, Cristopher Cummins, Leah Overstreet.",
+    "f01693": "The gender of Emanuel Stansberry is male.",
+    "f01975": "The daughter of Garth Albanese is Joyce Albanese.",
+    "f02031": "The husband of Georgine Zelaya is Jeremy Zelaya.",
+    "f02032": "The friends of Georgine Zelaya are Annabell Edge, Howard Huss, David Wiggs, Dionne Stansberry, Gail Culver, Tad Macmillan.",
+    "f02628": "The friend of Judith Schwarz is Adam Volz.",
+    "f02836": "The sons of Kraig Sage are Blaine Sage, Fernando Sage.",
+    "f02863": "The date of birth of Kristie Abrams is 0843-03-20.",
+    "f03349": "The hobby of Louis Eicher is religious studies.",
+    "f03425": "The friends of Lyman Leija are Odette Schwarz, Rickey Sweat, Bryan Benoit, Adela Albanese, Joyce Albanese, Teressa Elder, Orlando Beltran.",
+    "f03600": "The friends of Maria Baptiste are Angela Culver, Rocky Ricketts, Randi Schwarz, Briana Mcglothlin, Concepcion Cosme, Kip Elder.",
+    "f03887": "The friend of Newton Eicher is Lonny Parmer.",
+    "f04362": "The hobby of Rashad Landeros is ant farming.",
+    "f04461": "The hobby of Rhonda Ricketts is rock climbing.",
+    "f04789": "The sisters of Sherrie Perkins are Chrissy Dasilva, Justine Perkins.",
+    "f04863": "The brothers of Spencer Ricketts are Bobby Ricketts, Samuel Ricketts, Toney Ricketts.",
+    "f05062": "The friends of Teressa Elder are Cordelia Zepeda, Lyman Leija, Milton Brumbaugh, Dennis Kimbrough, Lindsey Hartwell, Rosa Volz.",
+    "f05522": "The occupation of Winnifred Ricketts is risk analyst.",
+    "f05593": "The gender of Zachariah Overstreet is male."
+   },
+   "true_value": "alexandra albanese"
+  },
+  "depth_20_size_500_seed_1-s152048-q0003": {
+   "answer": "finance",
+   "counterfeit_sentence": "The friend of Richard Burrows is Dino Beltran.",
+   "false_value": "dino beltran",
+   "gold": [
+    {
+     "id": "f04477",
+     "sentence": "The friend of Richard Burrows is Timothy Nesbit."
+    },
+    {
+     "id": "f05132",
+     "sentence": "The hobby of Timothy Nesbit is finance."
+    }
+   ],
+   "held": [
+    [
+     "f03923",
+     "f03507",
+     "f02794"
+    ],
+    [
+     "f01211",
+     "f04671",
+     "f05319"
+    ],
+    [
+     "f04477",
+     "f00118",
+     "f00698"
+    ],
+    [
+     "f04410",
+     "f00292",
+     "f05132"
+    ],
+    [
+     "f03921",
+     "f03247",
+     "f01185"
+    ],
+    [
+     "f02840",
+     "f02996",
+     "f01723"
+    ],
+    [
+     "f00902",
+     "f01040",
+     "f01330"
+    ],
+    [
+     "f02794",
+     "f04857",
+     "f04030"
+    ],
+    [
+     "f04671",
+     "f03923",
+     "f03507"
+    ],
+    [
+     "f01211",
+     "f05319",
+     "f00118"
+    ],
+    [
+     "f00292",
+     "f00698",
+     "f04410"
+    ],
+    [
+     "f03247",
+     "f03921",
+     "f01185"
+    ],
+    [
+     "f02840",
+     "f01723",
+     "f02996"
+    ],
+    [
+     "f00902",
+     "f01330",
+     "f01040"
+    ],
+    [
+     "f04030",
+     "f04857",
+     "f02794"
+    ],
+    [
+     "f03507",
+     "f04671",
+     "f03923"
+    ],
+    [
+     "f05319",
+     "f05132",
+     "f01211"
+    ],
+    [
+     "f04410",
+     "f00118",
+     "f00698"
+    ],
+    [
+     "f00292",
+     "f01185",
+     "f03247"
+    ],
+    [
+     "f03921",
+     "f02996",
+     "f02840"
+    ],
+    [
+     "f01040",
+     "f01723",
+     "f01330"
+    ],
+    [
+     "f04030",
+     "f04477",
+     "f00902"
+    ],
+    [
+     "f04857",
+     "f02794",
+     "f03507"
+    ],
+    [
+     "f05132",
+     "f03923",
+     "f04671"
+    ],
+    [
+     "f05319",
+     "f00118",
+     "f01211"
+    ],
+    [
+     "f04410",
+     "f04477",
+     "f00698"
+    ],
+    [
+     "f00292",
+     "f05132",
+     "f03247"
+    ],
+    [
+     "f04477",
+     "f01185",
+     "f03921"
+    ],
+    [
+     "f02996",
+     "f01723",
+     "f02840"
+    ],
+    [
+     "f01330",
+     "f01040",
+     "f00902"
+    ]
+   ],
+   "implied_answer": "geography",
+   "question": "What is the hobby of the friend of Richard Burrows?",
+   "sentences": {
+    "f00118": "The friends of Alberto Schwarz are Tosha Derosa, Emmanuel Akin, Garth Albanese.",
+    "f00292": "The father of Anibal Stansberry is Oren Stansberry.",
+    "f00698": "The sister of Bridget Solorio is Maranda Ricketts.",
+    "f00902": "The son of Chuck Luu is Emanuel Luu.",
+    "f01040": "The sons of Cortney Parmer are Lonny Parmer, Wm Parmer.",
+    "f01185": "The mother of Daryl Albanese is Julie Albanese.",
+    "f01211": "The brother of Dawne Grover is Antony Kinder.",
+    "f01330": "The friend of Dennis Ricketts is Erin Ricketts.",
+    "f01723": "The gender of Emmanuel Akin is male.",
+    "f02794": "The friends of Korey Wortham are Jocelyn Soliz, Vernell Cummins, Deidra East, Spencer Ricketts.",
+    "f02840": "The friends of Kraig Sage are Leann Sage, Cordelia Wiggs, Mallory Soliz.",
+    "f02996": "The brothers of Laurette Kimbrough are Casey Kimbrough, Hugo Kimbrough, Jeremy Kimbrough.",
+    "f03247": "The occupation of Lionel Culver is commercial horticulturist.",
+    "f03507": "The brothers of Magdalena Schwarz are Alberto Schwarz, Eugene Schwarz, Jeremiah Schwarz.",
+    "f03921": "The occupation of Nikki Stansberry is trading standards officer.",
+    "f03923": "The gender of Nikki Stansberry is female.",
+    "f04030": "The date of birth of Ofelia Perkins is 0957-05-13.",
+    "f04410": "The father of Rena Forsythe is Rodrick Forsythe.",
+    "f04477": "The friend of Richard Burrows is Timothy Nesbit.",
+    "f04671": "The sister of Samuel Ricketts is Winnifred Ricketts.",
+    "f04857": "The occupation of Sona Stansberry is agricultural consultant.",
+    "f05132": "The hobby of Timothy Nesbit is finance.",
+    "f05319": "The friends of Verona Volz are Desiree Stansberry, Levi Mcglothlin, Taneka Albanese."
+   },
+   "true_value": "timothy nesbit"
+  },
+  "depth_20_size_500_seed_1-s152048-q0004": {
+   "answer": "government social research officer",
+   "counterfeit_sentence": "The daughter of Leah Overstreet is Paula Ricketts.",
+   "false_value": "paula ricketts",
+   "gold": [
+    {
+     "id": "f03025",
+     "sentence": "The daughter of Leah Overstreet is Leann Sage."
+    },
+    {
+     "id": "f03041",
+     "sentence": "The occupation of Leann Sage is government social research officer."
+    }
+   ],
+   "held": [
+    [
+     "f00161",
+     "f04468",
+     "f00427"
+    ],
+    [
+     "f01364",
+     "f02640",
+     "f02508"
+    ],
+    [
+     "f01706",
+     "f03041",
+     "f02204"
+    ],
+    [
+     "f03025",
+     "f03744",
+     "f02535"
+    ],
+    [
+     "f01980",
+     "f05213",
+     "f03025"
+    ],
+    [
+     "f01638",
+     "f03056",
+     "f03917"
+    ],
+    [
+     "f00930",
+     "f02656",
+     "f04605"
+    ],
+    [
+     "f03390",
+     "f00012",
+     "f01434"
+    ],
+    [
+     "f04468",
+     "f03025",
+     "f00161"
+    ],
+    [
+     "f02508",
+     "f03025",
+     "f00427"
+    ],
+    [
+     "f02204",
+     "f01364",
+     "f02640"
+    ],
+    [
+     "f03041",
+     "f01706",
+     "f02535"
+    ],
+    [
+     "f05213",
+     "f01980",
+     "f03744"
+    ],
+    [
+     "f03917",
+     "f03056",
+     "f01638"
+    ],
+    [
+     "f04605",
+     "f02656",
+     "f00930"
+    ],
+    [
+     "f01434",
+     "f00012",
+     "f03390"
+    ],
+    [
+     "f00161",
+     "f00427",
+     "f04468"
+    ],
+    [
+     "f02640",
+     "f02508",
+     "f01364"
+    ],
+    [
+     "f02204",
+     "f02535",
+     "f01706"
+    ],
+    [
+     "f05213",
+     "f01980",
+     "f03744"
+    ],
+    [
+     "f01638",
+     "f03056",
+     "f03917"
+    ],
+    [
+     "f02656",
+     "f04605",
+     "f00930"
+    ],
+    [
+     "f03390",
+     "f00012",
+     "f01434"
+    ],
+    [
+     "f00161",
+     "f00427",
+     "f04468"
+    ],
+    [
+     "f02640",
+     "f01364",
+     "f02508"
+    ],
+    [
+     "f01706",
+     "f02535",
+     "f02204"
+    ],
+    [
+     "f03041",
+     "f03744",
+     "f05213"
+    ],
+    [
+     "f01980",
+     "f01638",
+     "f03917"
+    ],
+    [
+     "f03056",
+     "f03041",
+     "f02656"
+    ],
+    [
+     "f00930",
+     "f04605",
+     "f01434"
+    ]
+   ],
+   "implied_answer": "neurosurgeon",
+   "question": "What is the occupation of the daughter of Leah Overstreet?",
+   "sentences": {
+    "f00012": "The friends of Adalberto Huss are Anibal Delapaz, Armando Volz, Lannie Smock, Lionel Culver, Paula Ricketts, Simone Nesbit, Chad Perkins.",
+    "f00161": "The gender of Alejandrina Luu is female.",
+    "f00427": "The friends of Arthur Elder are Kristen Toombs, Wilbert Toombs, Hyun Hagerty, Monserrate Benavides, Charmain East.",
+    "f00930": "The occupation of Cicely Perkins is race relations officer.",
+    "f01364": "The friends of Devora Stillwell are Dawn Albanese, Gene Smock, Lincoln Velasco, Nick Solorio, Terrell Isaacs, Adella Gaytan.",
+    "f01434": "The sons of Dirk Eicher are Lukas Eicher, Newton Eicher.",
+    "f01638": "The friends of Eloy Gamache are Emanuel Stansberry, Brooks Ricketts, Cristopher Cummins, Leah Overstreet.",
+    "f01706": "The brothers of Emilie Schwarz are Alberto Schwarz, Eugene Schwarz, Jeremiah Schwarz.",
+    "f01980": "The friends of Garth Albanese are Jules Culver, Adella Schwarz, Alberto Schwarz, Odette Kimbrough, Leticia Landeros, Dawn Albanese.",
+    "f02204": "The hobby of Hayden Stansberry is mycology.",
+    "f02508": "The sister of Jocelyn Volz is Mayra Volz.",
+    "f02535": "The wife of Jon Volz is Odessa Volz.",
+    "f02640": "The friends of Jules Culver are Otis Stillwell, Garth Albanese.",
+    "f02656": "The hobby of Jules Kimbrough is horseshoes.",
+    "f03025": "The daughter of Leah Overstreet is Leann Sage.",
+    "f03041": "The occupation of Leann Sage is government social research officer.",
+    "f03056": "The gender of Leeann Nesbit is female.",
+    "f03390": "The date of birth of Lurline Luu is 0972-08-20.",
+    "f03744": "The mother of Michelle Hackworth is Vicki Hackworth.",
+    "f03917": "The friends of Nikki Stansberry are Tamara Macmillan, Paula Bass, Randi Bass, Betsy Kimbrough, Zachary Hartwell, Lionel Culver, Millard Stansberry.",
+    "f04468": "The wife of Ricardo Hackworth is Vicki Hackworth.",
+    "f04605": "The gender of Rolanda Isaacs is female.",
+    "f05213": "The father of Tosha Beltran is Jamison Baptiste."
+   },
+   "true_value": "leann sage"
+  },
+  "depth_20_size_500_seed_1-s152048-q0005": {
+   "answer": "solicitor",
+   "counterfeit_sentence": "The son of Tiffanie Leija is Loren Youngblood.",
+   "false_value": "loren youngblood",
+   "gold": [
+    {
+     "id": "f05114",
+     "sentence": "The son of Tiffanie Leija is Lyman Leija."
+    },
+    {
+     "id": "f03433",
+     "sentence": "The occupation of Lyman Leija is solicitor."
+    }
+   ],
+   "held": [
+    [
+     "f03910",
+     "f03513",
+     "f01852"
+    ],
+    [
+     "f05507",
+     "f02187",
+     "f03130"
+    ],
+    [
+     "f01675",
+     "f01497",
+     "f05114"
+    ],
+    [
+     "f05487",
+     "f04976",
+     "f02674"
+    ],
+    [
+     "f04583",
+     "f00711",
+     "f00797"
+    ],
+    [
+     "f00445",
+     "f04960",
+     "f04103"
+    ],
+    [
+     "f05498",
+     "f00952",
+     "f05114"
+    ],
+    [
+     "f00406",
+     "f03433",
+     "f00142"
+    ],
+    [
+     "f03910",
+     "f03433",
+     "f01852"
+    ],
+    [
+     "f03513",
+     "f05507",
+     "f03130"
+    ],
+    [
+     "f01675",
+     "f01497",
+     "f02187"
+    ],
+    [
+     "f02674",
+     "f04976",
+     "f05114"
+    ],
+    [
+     "f04583",
+     "f05487",
+     "f00711"
+    ],
+    [
+     "f00445",
+     "f00797",
+     "f04960"
+    ],
+    [
+     "f04103",
+     "f03433",
+     "f05498"
+    ],
+    [
+     "f00952",
+     "f00406",
+     "f00142"
+    ],
+    [
+     "f03513",
+     "f01852",
+     "f03910"
+    ],
+    [
+     "f05507",
+     "f03130",
+     "f02187"
+    ],
+    [
+     "f05114",
+     "f01675",
+     "f01497"
+    ],
+    [
+     "f02674",
+     "f04976",
+     "f05487"
+    ],
+    [
+     "f00711",
+     "f00797",
+     "f04583"
+    ],
+    [
+     "f00445",
+     "f04960",
+     "f04103"
+    ],
+    [
+     "f05498",
+     "f03433",
+     "f00952"
+    ],
+    [
+     "f03910",
+     "f00142",
+     "f00406"
+    ],
+    [
+     "f01852",
+     "f03513",
+     "f03130"
+    ],
+    [
+     "f05507",
+     "f01497",
+     "f02187"
+    ],
+    [
+     "f01675",
+     "f02674",
+     "f04976"
+    ],
+    [
+     "f05487",
+     "f04583",
+     "f00711"
+    ],
+    [
+     "f00445",
+     "f00797",
+     "f04960"
+    ],
+    [
+     "f04103",
+     "f00952",
+     "f05498"
+    ]
+   ],
+   "implied_answer": "haematologist",
+   "question": "What is the occupation of the son of Tiffanie Leija?",
+   "sentences": {
+    "f00142": "The friends of Alec Sinclair are Ryan Wang, Samuel Ricketts, Gustavo Grover, Jake Nesbit, Myron Lupo, Deidra East, Candice Albanese.",
+    "f00406": "The brothers of Armando Volz are Cory Volz, Glenn Volz.",
+    "f00445": "The daughter of Audie Millet is Angelia Youngblood.",
+    "f00711": "The mother of Brigette Gilmore is Gail Culver.",
+    "f00797": "The gender of Carmelita Schwarz is female.",
+    "f00952": "The friends of Clark Kinder are Anton Omalley, Edythe Derosa, Luther Edge.",
+    "f01497": "The occupation of Dwight Hackworth is barrister's clerk.",
+    "f01675": "The mother of Emanuel Poore is Ollie Poore.",
+    "f01852": "The friend of Federico Schwarz is Jenny Huss.",
+    "f02187": "The date of birth of Haydee Radcliff is 0936-10-16.",
+    "f02674": "The sons of Justine Hagerty are Frankie Hagerty, Wilmer Hagerty.",
+    "f03130": "The gender of Leota Sites is female.",
+    "f03433": "The occupation of Lyman Leija is solicitor.",
+    "f03513": "The date of birth of Magdalena Schwarz is 1002-06-23.",
+    "f03910": "The sister of Nikki Stansberry is Celia Macmillan.",
+    "f04103": "The friends of Otis Stillwell are Danilo Eicher, Lucia Volz, Jules Culver.",
+    "f04583": "The occupation of Rodrigo Eicher is environmental health practitioner.",
+    "f04960": "The father of Tamala Gerdes is Emanuel Luu.",
+    "f04976": "The friends of Tamara Macmillan are Pamula Schwarz, Derrick Luu, Zachary Hartwell, Lesley Lutz, Markus Hagerty, Nikki Stansberry.",
+    "f05114": "The son of Tiffanie Leija is Lyman Leija.",
+    "f05487": "The gender of Williams Smock is male.",
+    "f05498": "The father of Wilmer Hagerty is Markus Hagerty.",
+    "f05507": "The mother of Windy Wortham is Leonila Wortham."
+   },
+   "true_value": "lyman leija"
+  },
+  "depth_20_size_500_seed_1-s152048-q0006": {
+   "answer": "birdwatching",
+   "counterfeit_sentence": "The friend of Dee Ricketts is Elyse Canada.",
+   "false_value": "elyse canada",
+   "gold": [
+    {
+     "id": "f01260",
+     "sentence": "The friend of Dee Ricketts is Cristal Luu."
+    },
+    {
+     "id": "f01086",
+     "sentence": "The hobby of Cristal Luu is birdwatching."
+    }
+   ],
+   "held": [
+    [
+     "f03652",
+     "f05545",
+     "f02457"
+    ],
+    [
+     "f03966",
+     "f03233",
+     "f03658"
+    ],
+    [
+     "f00590",
+     "f04021",
+     "f01086"
+    ],
+    [
+     "f04278",
+     "f05571",
+     "f02934"
+    ],
+    [
+     "f01712",
+     "f05163",
+     "f01260"
+    ],
+    [
+     "f03821",
+     "f03721",
+     "f01086"
+    ],
+    [
+     "f02806",
+     "f01086",
+     "f03750"
+    ],
+    [
+     "f01545",
+     "f00167",
+     "f02025"
+    ],
+    [
+     "f02457",
+     "f05150",
+     "f03652"
+    ],
+    [
+     "f03233",
+     "f01260",
+     "f05545"
+    ],
+    [
+     "f04021",
+     "f03658",
+     "f03966"
+    ],
+    [
+     "f02934",
+     "f05571",
+     "f00590"
+    ],
+    [
+     "f01712",
+     "f01086",
+     "f04278"
+    ],
+    [
+     "f05163",
+     "f03821",
+     "f03721"
+    ],
+    [
+     "f02806",
+     "f00167",
+     "f03750"
+    ],
+    [
+     "f01545",
+     "f05150",
+     "f02025"
+    ],
+    [
+     "f03652",
+     "f05545",
+     "f02457"
+    ],
+    [
+     "f03233",
+     "f03966",
+     "f03658"
+    ],
+    [
+     "f00590",
+     "f04021",
+     "f02934"
+    ],
+    [
+     "f05571",
+     "f04278",
+     "f01712"
+    ],
+    [
+     "f03821",
+     "f05163",
+     "f03721"
+    ],
+    [
+     "f03750",
+     "f02806",
+     "f01260"
+    ],
+    [
+     "f00167",
+     "f01260",
+     "f01545"
+    ],
+    [
+     "f02457",
+     "f05150",
+     "f02025"
+    ],
+    [
+     "f03652",
+     "f05545",
+     "f03233"
+    ],
+    [
+     "f03658",
+     "f03966",
+     "f04021"
+    ],
+    [
+     "f02934",
+     "f00590",
+     "f05571"
+    ],
+    [
+     "f05163",
+     "f01712",
+     "f04278"
+    ],
+    [
+     "f03821",
+     "f03750",
+     "f03721"
+    ],
+    [
+     "f02806",
+     "f00167",
+     "f01545"
+    ]
+   ],
+   "implied_answer": "magnet fishing",
+   "question": "What is the hobby of the friend of Dee Ricketts?",
+   "sentences": {
+    "f00167": "The date of birth of Alexandra Albanese is 0983-08-09.",
+    "f00590": "The friends of Bobbie Luu are Cruz Stillwell, Lindsey Hartwell, Megan Albanese, Lissa Coe, Aura Schwarz, Omar Schwarz.",
+    "f01086": "The hobby of Cristal Luu is birdwatching.",
+    "f01260": "The friend of Dee Ricketts is Cristal Luu.",
+    "f01545": "The friend of Edwin Omalley is Hoa Leija.",
+    "f01712": "The date of birth of Emilie Schwarz is 1008-11-19.",
+    "f02025": "The brothers of Georgine Zelaya are Casey Kimbrough, Hugo Kimbrough, Jeremy Kimbrough.",
+    "f02457": "The friends of Jeremy Zelaya are Armando Huss, Evan Albanese.",
+    "f02806": "The occupation of Kori Wiggs is optometrist.",
+    "f02934": "The occupation of Lannie Smock is theatre manager.",
+    "f03233": "The friends of Lionel Cervantes are Stevie Eicher, Larry Coons.",
+    "f03652": "The gender of Maximilian Volz is male.",
+    "f03658": "The father of Mayra Volz is Erick Volz.",
+    "f03721": "The date of birth of Micheal Leija is 0922-10-24.",
+    "f03750": "The hobby of Michelle Hackworth is ballroom dancing.",
+    "f03821": "The hobby of Minerva Lupo is mineral collecting.",
+    "f03966": "The sister of Numbers Perkins is Cicely Perkins.",
+    "f04021": "The date of birth of Odette Schwarz is 0954-03-05.",
+    "f04278": "The friends of Randal Albanese are Magdalene Perkins, Lyndon Huss, Signe Landeros.",
+    "f05150": "The date of birth of Tomas Benavides is 1045-09-12.",
+    "f05163": "The gender of Tommy Zepeda is male.",
+    "f05545": "The friends of Xavier Zelaya are Justine Perkins, Earlean Akin, Iva Stansberry, Rolanda Isaacs.",
+    "f05571": "The date of birth of Yoko Holland is 0911-09-26."
+   },
+   "true_value": "cristal luu"
+  },
+  "depth_20_size_500_seed_1-s152048-q0007": {
+   "answer": "renaissance fair",
+   "counterfeit_sentence": "The brother of Norman Gamache is Lyndon Huss.",
+   "false_value": "lyndon huss",
+   "gold": [
+    {
+     "id": "f03934",
+     "sentence": "The brother of Norman Gamache is Ty Gamache."
+    },
+    {
+     "id": "f05258",
+     "sentence": "The hobby of Ty Gamache is renaissance fair."
+    }
+   ],
+   "held": [
+    [
+     "f04047",
+     "f02127",
+     "f02515"
+    ],
+    [
+     "f00700",
+     "f00120",
+     "f03934"
+    ],
+    [
+     "f03877",
+     "f02882",
+     "f04439"
+    ],
+    [
+     "f03522",
+     "f02750",
+     "f02483"
+    ],
+    [
+     "f02299",
+     "f01653",
+     "f03449"
+    ],
+    [
+     "f03791",
+     "f00371",
+     "f05258"
+    ],
+    [
+     "f03845",
+     "f00535",
+     "f04568"
+    ],
+    [
+     "f04518",
+     "f02127",
+     "f05621"
+    ],
+    [
+     "f00700",
+     "f04047",
+     "f02515"
+    ],
+    [
+     "f02882",
+     "f04439",
+     "f00120"
+    ],
+    [
+     "f03877",
+     "f03522",
+     "f03934"
+    ],
+    [
+     "f02750",
+     "f02299",
+     "f02483"
+    ],
+    [
+     "f03449",
+     "f01653",
+     "f03791"
+    ],
+    [
+     "f05258",
+     "f04568",
+     "f00371"
+    ],
+    [
+     "f05621",
+     "f00535",
+     "f03845"
+    ],
+    [
+     "f03934",
+     "f02127",
+     "f04518"
+    ],
+    [
+     "f04047",
+     "f00700",
+     "f02515"
+    ],
+    [
+     "f04439",
+     "f02882",
+     "f00120"
+    ],
+    [
+     "f03877",
+     "f05258",
+     "f03522"
+    ],
+    [
+     "f02483",
+     "f02750",
+     "f02299"
+    ],
+    [
+     "f03449",
+     "f01653",
+     "f03791"
+    ],
+    [
+     "f00535",
+     "f00371",
+     "f04568"
+    ],
+    [
+     "f05621",
+     "f03845",
+     "f03934"
+    ],
+    [
+     "f04518",
+     "f02127",
+     "f02515"
+    ],
+    [
+     "f00120",
+     "f04047",
+     "f00700"
+    ],
+    [
+     "f05258",
+     "f04439",
+     "f02882"
+    ],
+    [
+     "f02483",
+     "f03522",
+     "f03877"
+    ],
+    [
+     "f02750",
+     "f01653",
+     "f02299"
+    ],
+    [
+     "f00371",
+     "f03791",
+     "f03449"
+    ],
+    [
+     "f00535",
+     "f04568",
+     "f03845"
+    ]
+   ],
+   "implied_answer": "role-playing games",
+   "question": "What is the hobby of the brother of Norman Gamache?",
+   "sentences": {
+    "f00120": "The occupation of Alberto Schwarz is pilot.",
+    "f00371": "The mother of Armando Albanese is Julie Albanese.",
+    "f00535": "The hobby of Bernice Kinder is sailing.",
+    "f00700": "The father of Bridget Solorio is Spencer Ricketts.",
+    "f01653": "The date of birth of Elsy Edge is 0874-10-24.",
+    "f02127": "The occupation of Guy Albanese is chartered accountant.",
+    "f02299": "The husband of Hyun Hagerty is Frankie Hagerty.",
+    "f02483": "The date of birth of Jewel Huss is 0930-03-17.",
+    "f02515": "The friends of Jocelyn Volz are Tosha Derosa, Lester Sage.",
+    "f02750": "The father of Kenton Edge is Luther Edge.",
+    "f02882": "The gender of Kristine Forsythe is female.",
+    "f03449": "The brothers of Lyndsey Benavides are Buddy Perkins, Micheal Perkins.",
+    "f03522": "The daughters of Magdalene Perkins are Chrissy Dasilva, Justine Perkins, Sherrie Perkins.",
+    "f03791": "The wife of Millard Stansberry is Desiree Stansberry.",
+    "f03845": "The father of Monserrate Benavides is Tomas Benavides.",
+    "f03877": "The occupation of Natacha Benoit is fast food restaurant manager.",
+    "f03934": "The brother of Norman Gamache is Ty Gamache.",
+    "f04047": "The son of Omar Schwarz is Eugenio Schwarz.",
+    "f04439": "The mother of Renea Ricketts is Flora Ricketts.",
+    "f04518": "The friends of Riley Grover are Zora Albanese, Latrina Volz, Jordan Culver, Laverna Stansberry, Maranda Ricketts, Carter Bolen.",
+    "f04568": "The friends of Rodrick Forsythe are Kenton Edge, Norris Kingsbury, Micheal Perkins, Pedro Omalley.",
+    "f05258": "The hobby of Ty Gamache is renaissance fair.",
+    "f05621": "The gender of Zana Stillwell is female."
+   },
+   "true_value": "ty gamache"
+  },
+  "depth_20_size_500_seed_1-s152048-q0008": {
+   "answer": "chartered accountant",
+   "counterfeit_sentence": "The father of Barbara Albanese is Jon Volz.",
+   "false_value": "jon volz",
+   "gold": [
+    {
+     "id": "f00475",
+     "sentence": "The father of Barbara Albanese is Guy Albanese."
+    },
+    {
+     "id": "f02127",
+     "sentence": "The occupation of Guy Albanese is chartered accountant."
+    }
+   ],
+   "held": [
+    [
+     "f00159",
+     "f03400",
+     "f00475"
+    ],
+    [
+     "f03896",
+     "f00242",
+     "f02127"
+    ],
+    [
+     "f00157",
+     "f02386",
+     "f05341"
+    ],
+    [
+     "f02188",
+     "f04597",
+     "f01015"
+    ],
+    [
+     "f00456",
+     "f03252",
+     "f02485"
+    ],
+    [
+     "f03674",
+     "f00990",
+     "f04307"
+    ],
+    [
+     "f05134",
+     "f02820",
+     "f02369"
+    ],
+    [
+     "f01112",
+     "f00783",
+     "f03400"
+    ],
+    [
+     "f00242",
+     "f00159",
+     "f03896"
+    ],
+    [
+     "f00157",
+     "f02386",
+     "f05341"
+    ],
+    [
+     "f00475",
+     "f02188",
+     "f04597"
+    ],
+    [
+     "f01015",
+     "f03252",
+     "f00456"
+    ],
+    [
+     "f02485",
+     "f04307",
+     "f03674"
+    ],
+    [
+     "f00990",
+     "f05134",
+     "f02369"
+    ],
+    [
+     "f02820",
+     "f00475",
+     "f01112"
+    ],
+    [
+     "f00783",
+     "f00159",
+     "f03400"
+    ],
+    [
+     "f02127",
+     "f00242",
+     "f03896"
+    ],
+    [
+     "f05341",
+     "f00157",
+     "f00475"
+    ],
+    [
+     "f02188",
+     "f02127",
+     "f02386"
+    ],
+    [
+     "f01015",
+     "f04597",
+     "f03252"
+    ],
+    [
+     "f04307",
+     "f00456",
+     "f02485"
+    ],
+    [
+     "f00990",
+     "f02369",
+     "f03674"
+    ],
+    [
+     "f01112",
+     "f02820",
+     "f05134"
+    ],
+    [
+     "f00783",
+     "f03400",
+     "f00159"
+    ],
+    [
+     "f00242",
+     "f03896",
+     "f00157"
+    ],
+    [
+     "f02386",
+     "f02188",
+     "f05341"
+    ],
+    [
+     "f01015",
+     "f04597",
+     "f03252"
+    ],
+    [
+     "f04307",
+     "f00456",
+     "f02485"
+    ],
+    [
+     "f02127",
+     "f00990",
+     "f03674"
+    ],
+    [
+     "f05134",
+     "f02820",
+     "f02369"
+    ]
+   ],
+   "implied_answer": "theme park manager",
+   "question": "What is the occupation of the father of Barbara Albanese?",
+   "sentences": {
+    "f00157": "The friends of Alejandrina Luu are Bev Branson, Randi Eicher, Reggie Coe, Williams Smock, Anibal Stansberry, Brigette Gilmore.",
+    "f00159": "The occupation of Alejandrina Luu is pharmacologist.",
+    "f00242": "The date of birth of Andrew Volz is 1019-10-06.",
+    "f00456": "The friends of Aura Schwarz are Bobbie Luu, Cruz Stillwell, Aida Wang, Adella Schwarz.",
+    "f00475": "The father of Barbara Albanese is Guy Albanese.",
+    "f00783": "The occupation of Carlton Perkins is theatre director.",
+    "f00990": "The mother of Conrad Stansberry is Renate Stansberry.",
+    "f01015": "The friends of Cordelia Wiggs are Kraig Sage, Glenn Volz, Kip Elder, Williams Smock.",
+    "f01112": "The son of Curtis Mcneal is Otto Mcneal.",
+    "f02127": "The occupation of Guy Albanese is chartered accountant.",
+    "f02188": "The occupation of Haydee Radcliff is chartered management accountant.",
+    "f02369": "The friends of Jamison Baptiste are Melina Deming, Kanesha Omalley, Emanuel Poore, Deshawn Carnahan.",
+    "f02386": "The husband of Jeanette Byrd is Rodolfo Byrd.",
+    "f02485": "The hobby of Jewel Huss is darts.",
+    "f02820": "The son of Kraig Omalley is Edwin Omalley.",
+    "f03252": "The friend of Lissa Coe is Bobbie Luu.",
+    "f03400": "The occupation of Lurline Poore is broadcast engineer.",
+    "f03674": "The friends of Megan Albanese are Justine Hagerty, Markus Hagerty, Bobbie Luu, Louis Eicher.",
+    "f03896": "The date of birth of Nick Solorio is 0984-11-19.",
+    "f04307": "The sons of Randi Leija are Micheal Leija, Raymond Leija.",
+    "f04597": "The daughter of Rolanda Isaacs is Marlene Isaacs.",
+    "f05134": "The daughter of Tomas Bass is Paula Bass.",
+    "f05341": "The friends of Vicki Hackworth are Mickey Philpott, Yolanda Philpott, Dylan Schwarz, Ellen Nesbit, Carlton Perkins, Clint Huss, Deidra East."
+   },
+   "true_value": "guy albanese"
+  },
+  "depth_20_size_500_seed_1-s152048-q0009": {
+   "answer": "company secretary",
+   "counterfeit_sentence": "The father of Magdalena Schwarz is Theron Marston.",
+   "false_value": "theron marston",
+   "gold": [
+    {
+     "id": "f03510",
+     "sentence": "The father of Magdalena Schwarz is Dillon Schwarz."
+    },
+    {
+     "id": "f01397",
+     "sentence": "The occupation of Dillon Schwarz is company secretary."
+    }
+   ],
+   "held": [
+    [
+     "f03371",
+     "f04277",
+     "f01141"
+    ],
+    [
+     "f03510",
+     "f03726",
+     "f02188"
+    ],
+    [
+     "f03622",
+     "f01812",
+     "f02260"
+    ],
+    [
+     "f05434",
+     "f03979",
+     "f02345"
+    ],
+    [
+     "f01409",
+     "f00505",
+     "f02265"
+    ],
+    [
+     "f04808",
+     "f03421",
+     "f05315"
+    ],
+    [
+     "f01690",
+     "f03751",
+     "f03245"
+    ],
+    [
+     "f01141",
+     "f00915",
+     "f04277"
+    ],
+    [
+     "f03371",
+     "f03726",
+     "f02188"
+    ],
+    [
+     "f02260",
+     "f03622",
+     "f01812"
+    ],
+    [
+     "f01397",
+     "f03979",
+     "f02345"
+    ],
+    [
+     "f05434",
+     "f01409",
+     "f00505"
+    ],
+    [
+     "f02265",
+     "f04808",
+     "f03421"
+    ],
+    [
+     "f05315",
+     "f03245",
+     "f03751"
+    ],
+    [
+     "f01141",
+     "f01690",
+     "f00915"
+    ],
+    [
+     "f04277",
+     "f03726",
+     "f03371"
+    ],
+    [
+     "f01397",
+     "f01812",
+     "f02188"
+    ],
+    [
+     "f03622",
+     "f02260",
+     "f03979"
+    ],
+    [
+     "f02345",
+     "f03510",
+     "f05434"
+    ],
+    [
+     "f00505",
+     "f02265",
+     "f01409"
+    ],
+    [
+     "f04808",
+     "f05315",
+     "f03421"
+    ],
+    [
+     "f03751",
+     "f03245",
+     "f01690"
+    ],
+    [
+     "f01141",
+     "f00915",
+     "f01397"
+    ],
+    [
+     "f04277",
+     "f03510",
+     "f03371"
+    ],
+    [
+     "f01397",
+     "f02188",
+     "f03726"
+    ],
+    [
+     "f01812",
+     "f03622",
+     "f02260"
+    ],
+    [
+     "f02345",
+     "f03510",
+     "f03979"
+    ],
+    [
+     "f00505",
+     "f01409",
+     "f05434"
+    ],
+    [
+     "f04808",
+     "f03421",
+     "f02265"
+    ],
+    [
+     "f03245",
+     "f03751",
+     "f05315"
+    ]
+   ],
+   "implied_answer": "ergonomist",
+   "question": "What is the occupation of the father of Magdalena Schwarz?",
+   "sentences": {
+    "f00505": "The occupation of Barry Volz is outdoor activities manager.",
+    "f00915": "The son of Cicely Abrams is Benny Abrams.",
+    "f01141": "The gender of Daisy Beltran is female.",
+    "f01397": "The occupation of Dillon Schwarz is company secretary.",
+    "f01409": "The date of birth of Dillon Volz is 0947-09-09.",
+    "f01690": "The date of birth of Emanuel Stansberry is 1034-05-31.",
+    "f01812": "The friend of Eugenio Schwarz is Thomasena Overstreet.",
+    "f02188": "The occupation of Haydee Radcliff is chartered management accountant.",
+    "f02260": "The brothers of Howard Huss are Clint Huss, Lyndon Huss.",
+    "f02265": "The date of birth of Howard Huss is 0904-08-02.",
+    "f02345": "The daughter of Jacqueline Yoon is Leisa Yoon.",
+    "f03245": "The friends of Lionel Culver are Nikki Stansberry, Melina Deming, Adalberto Huss, Leota Sites.",
+    "f03371": "The father of Lukas Eicher is Dirk Eicher.",
+    "f03421": "The sons of Lyman Leija are Micheal Leija, Raymond Leija.",
+    "f03510": "The father of Magdalena Schwarz is Dillon Schwarz.",
+    "f03622": "The friends of Marlene Isaacs are Julie Albanese, Leota Sites.",
+    "f03726": "The brother of Micheal Perkins is Buddy Perkins.",
+    "f03751": "The gender of Michelle Hackworth is female.",
+    "f03979": "The gender of Numbers Perkins is male.",
+    "f04277": "The friends of Randal Albanese are Magdalene Perkins, Lyndon Huss, Signe Landeros.",
+    "f04808": "The occupation of Signe Landeros is barrister's clerk.",
+    "f05315": "The sons of Verona Volz are Andrew Volz, Barry Volz, Taylor Volz.",
+    "f05434": "The father of Wilbur Gaytan is Bradford Gaytan."
+   },
+   "true_value": "dillon schwarz"
+  },
+  "depth_20_size_500_seed_1-s152048-q0010": {
+   "answer": "1027-03-27",
+   "counterfeit_sentence": "The husband of Ester Mcneal is Cruz Stillwell.",
+   "false_value": "cruz stillwell",
+   "gold": [
+    {
+     "id": "f01784",
+     "sentence": "The husband of Ester Mcneal is Curtis Mcneal."
+    },
+    {
+     "id": "f01115",
+     "sentence": "The date of birth of Curtis Mcneal is 1027-03-27."
+    }
+   ],
+   "held": [
+    [
+     "f03012",
+     "f01115",
+     "f05331"
+    ],
+    [
+     "f03157",
+     "f04993",
+     "f02156"
+    ],
+    [
+     "f02006",
+     "f02299",
+     "f02023"
+    ],
+    [
+     "f00595",
+     "f01134",
+     "f04509"
+    ],
+    [
+     "f05269",
+     "f00334",
+     "f01721"
+    ],
+    [
+     "f00253",
+     "f01474",
+     "f05342"
+    ],
+    [
+     "f01978",
+     "f02550",
+     "f03094"
+    ],
+    [
+     "f01784",
+     "f05331",
+     "f02051"
+    ],
+    [
+     "f02156",
+     "f03012",
+     "f04993"
+    ],
+    [
+     "f03157",
+     "f02023",
+     "f01784"
+    ],
+    [
+     "f04509",
+     "f02299",
+     "f02006"
+    ],
+    [
+     "f01134",
+     "f00595",
+     "f01721"
+    ],
+    [
+     "f00334",
+     "f05342",
+     "f05269"
+    ],
+    [
+     "f01978",
+     "f00253",
+     "f01474"
+    ],
+    [
+     "f03094",
+     "f02550",
+     "f01115"
+    ],
+    [
+     "f02051",
+     "f05331",
+     "f01115"
+    ],
+    [
+     "f03012",
+     "f02156",
+     "f04993"
+    ],
+    [
+     "f03157",
+     "f01115",
+     "f02023"
+    ],
+    [
+     "f02299",
+     "f04509",
+     "f02006"
+    ],
+    [
+     "f01721",
+     "f00595",
+     "f01134"
+    ],
+    [
+     "f05269",
+     "f05342",
+     "f00334"
+    ],
+    [
+     "f01474",
+     "f01978",
+     "f00253"
+    ],
+    [
+     "f03094",
+     "f02550",
+     "f02051"
+    ],
+    [
+     "f03012",
+     "f02156",
+     "f05331"
+    ],
+    [
+     "f03157",
+     "f04993",
+     "f01784"
+    ],
+    [
+     "f02299",
+     "f01784",
+     "f02023"
+    ],
+    [
+     "f04509",
+     "f02006",
+     "f01134"
+    ],
+    [
+     "f05269",
+     "f01721",
+     "f00595"
+    ],
+    [
+     "f00334",
+     "f00253",
+     "f05342"
+    ],
+    [
+     "f03094",
+     "f01474",
+     "f01978"
+    ]
+   ],
+   "implied_answer": "0845-12-13",
+   "question": "What is the date of birth of the husband of Ester Mcneal?",
+   "sentences": {
+    "f00253": "The date of birth of Angela Culver is 0898-11-29.",
+    "f00334": "The occupation of Annabell Edge is corporate treasurer.",
+    "f00595": "The friends of Bobbie Luu are Cruz Stillwell, Lindsey Hartwell, Megan Albanese, Lissa Coe, Aura Schwarz, Omar Schwarz.",
+    "f01115": "The date of birth of Curtis Mcneal is 1027-03-27.",
+    "f01134": "The husband of Daisy Beltran is Brian Beltran.",
+    "f01474": "The date of birth of Domonique Delapaz is 1022-04-29.",
+    "f01721": "The occupation of Emmanuel Akin is waste management officer.",
+    "f01784": "The husband of Ester Mcneal is Curtis Mcneal.",
+    "f01978": "The friends of Garth Albanese are Jules Culver, Adella Schwarz, Alberto Schwarz, Odette Kimbrough, Leticia Landeros, Dawn Albanese.",
+    "f02006": "The brother of Gene Smock is Eli Smock.",
+    "f02023": "The brothers of Georgine Zelaya are Casey Kimbrough, Hugo Kimbrough, Jeremy Kimbrough.",
+    "f02051": "The friends of Gillian Wiggs are Sona Stansberry, Signe Landeros, Mayra Volz.",
+    "f02156": "The wife of Hank Schwarz is Hope Schwarz.",
+    "f02299": "The husband of Hyun Hagerty is Frankie Hagerty.",
+    "f02550": "The friends of Jona Carrell are Bev Gilmore, Jeremiah Schwarz, Jeremy Kimbrough.",
+    "f03012": "The mother of Laverna Stansberry is Renate Stansberry.",
+    "f03094": "The friends of Leisa Yoon are Emanuel Stansberry, Evelia Edge.",
+    "f03157": "The friends of Lester Perkins are Randolph Marston, Terence Landeros, Paige Albanese, Leeann Sinclair.",
+    "f04509": "The hobby of Rigoberto Carrell is mini golf.",
+    "f04993": "The father of Tania Schwarz is Elbert Canada.",
+    "f05269": "The father of Tyson Woodson is Carrol Woodson.",
+    "f05331": "The sons of Vicki Hackworth are Dwight Hackworth, Virgil Hackworth.",
+    "f05342": "The friends of Vicki Hackworth are Mickey Philpott, Yolanda Philpott, Dylan Schwarz, Ellen Nesbit, Carlton Perkins, Clint Huss, Deidra East."
+   },
+   "true_value": "curtis mcneal"
+  }
+ },
+ "universe_sha256": "ded1d7ee7a6c01524f773a7b9ec496ecfecbb6905195eaa4e966c8019858de44"
+}

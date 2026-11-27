@@ -1,0 +1,1070 @@
+[
+  {
+    "application_effects": 5,
+    "condition": "rapid_equal",
+    "deliveries": 111,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446300193227272,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 24034.34234234234,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 26465472
+      },
+      "without_digests": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 13556.450450450451,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446300193364371,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 16486.963963963964,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 26602571
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 13825.711711711712,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 5628.612612612613,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": true,
+    "reference": {
+      "evidence_boundary_ns": 1789446300166761800,
+      "reference_windows_ns": [
+        [
+          1789446300149258698,
+          1789446300153844472,
+          1789446300158181168,
+          1789446300162495634,
+          1789446300166761800
+        ]
+      ],
+      "violated": true
+    },
+    "seed": 0,
+    "source_spans": 6
+  },
+  {
+    "application_effects": 5,
+    "condition": "rapid_equal",
+    "deliveries": 114,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446304021686978,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 21786.69298245614,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 22628245
+      },
+      "without_digests": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 11681.956140350878,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446304021780337,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 15437.912280701754,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 22721604
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 13054.622807017544,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 4998.596491228071,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": true,
+    "reference": {
+      "evidence_boundary_ns": 1789446303999058733,
+      "reference_windows_ns": [
+        [
+          1789446303979250458,
+          1789446303984319981,
+          1789446303989406124,
+          1789446303994261198,
+          1789446303999058733
+        ]
+      ],
+      "violated": true
+    },
+    "seed": 1,
+    "source_spans": 6
+  },
+  {
+    "application_effects": 5,
+    "condition": "rapid_equal",
+    "deliveries": 113,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446306909735257,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 24297.53982300885,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 24612569
+      },
+      "without_digests": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 12189.256637168142,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446306909826916,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 16566.203539823007,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 24704228
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 13822.274336283186,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 5144.04424778761,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": true,
+    "reference": {
+      "evidence_boundary_ns": 1789446306885122688,
+      "reference_windows_ns": [
+        [
+          1789446306864204477,
+          1789446306869646039,
+          1789446306874803132,
+          1789446306879939935,
+          1789446306885122688
+        ]
+      ],
+      "violated": true
+    },
+    "seed": 2,
+    "source_spans": 6
+  },
+  {
+    "application_effects": 5,
+    "condition": "rapid_equal",
+    "deliveries": 110,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446309593866451,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 24882.29090909091,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 23844941
+      },
+      "without_digests": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 13229.918181818182,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446309593958141,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 16405.390909090907,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 23936631
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 14509.145454545454,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 5872.890909090909,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": true,
+    "reference": {
+      "evidence_boundary_ns": 1789446309570021510,
+      "reference_windows_ns": [
+        [
+          1789446309547437395,
+          1789446309553322015,
+          1789446309558935207,
+          1789446309564504848,
+          1789446309570021510
+        ]
+      ],
+      "violated": true
+    },
+    "seed": 3,
+    "source_spans": 6
+  },
+  {
+    "application_effects": 5,
+    "condition": "rapid_equal",
+    "deliveries": 114,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446310876854983,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 20992.447368421053,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 25365056
+      },
+      "without_digests": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 11337.333333333334,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446310876949223,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 14194.105263157895,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 25459296
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 11843.657894736842,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 4703.315789473684,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": true,
+    "reference": {
+      "evidence_boundary_ns": 1789446310851489927,
+      "reference_windows_ns": [
+        [
+          1789446310833920386,
+          1789446310838544780,
+          1789446310842859886,
+          1789446310847209761,
+          1789446310851489927
+        ]
+      ],
+      "violated": true
+    },
+    "seed": 4,
+    "source_spans": 6
+  },
+  {
+    "application_effects": 5,
+    "condition": "rapid_equal",
+    "deliveries": 113,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446313848095217,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 22549.82300884956,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 25619935
+      },
+      "without_digests": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 11555.902654867257,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446313848250976,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 14717.646017699115,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 25775694
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 12815.247787610619,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 4877.9646017699115,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": true,
+    "reference": {
+      "evidence_boundary_ns": 1789446313822475282,
+      "reference_windows_ns": [
+        [
+          1789446313802861587,
+          1789446313808005960,
+          1789446313812850643,
+          1789446313817701367,
+          1789446313822475282
+        ]
+      ],
+      "violated": true
+    },
+    "seed": 5,
+    "source_spans": 6
+  },
+  {
+    "application_effects": 5,
+    "condition": "rapid_equal",
+    "deliveries": 112,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446318006992849,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 22330.875,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 27456559
+      },
+      "without_digests": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 12388.1875,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446318007139509,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 15102.464285714286,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 27603219
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 12865.589285714286,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 5545.071428571428,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": true,
+    "reference": {
+      "evidence_boundary_ns": 1789446317979536290,
+      "reference_windows_ns": [
+        [
+          1789446317958299100,
+          1789446317963807682,
+          1789446317969041865,
+          1789446317974350947,
+          1789446317979536290
+        ]
+      ],
+      "violated": true
+    },
+    "seed": 6,
+    "source_spans": 6
+  },
+  {
+    "application_effects": 5,
+    "condition": "rapid_equal",
+    "deliveries": 113,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446320955464738,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 25119.504424778763,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 24381819
+      },
+      "without_digests": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 12001.83185840708,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446320955600547,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 15226.823008849558,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 24517628
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 13226.256637168142,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 5542.212389380531,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": true,
+    "reference": {
+      "evidence_boundary_ns": 1789446320931082919,
+      "reference_windows_ns": [
+        [
+          1789446320908993472,
+          1789446320914610063,
+          1789446320920114715,
+          1789446320925583227,
+          1789446320931082919
+        ]
+      ],
+      "violated": true
+    },
+    "seed": 7,
+    "source_spans": 6
+  },
+  {
+    "application_effects": 5,
+    "condition": "rapid_equal",
+    "deliveries": 111,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446323172883847,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 22419.53153153153,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 25278066
+      },
+      "without_digests": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 12107.279279279279,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446323172976757,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 15281.45945945946,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 25370976
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 12931.585585585586,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 5147.189189189189,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": true,
+    "reference": {
+      "evidence_boundary_ns": 1789446323147605781,
+      "reference_windows_ns": [
+        [
+          1789446323130026579,
+          1789446323134468764,
+          1789446323138835890,
+          1789446323143240255,
+          1789446323147605781
+        ]
+      ],
+      "violated": true
+    },
+    "seed": 8,
+    "source_spans": 6
+  },
+  {
+    "application_effects": 5,
+    "condition": "rapid_equal",
+    "deliveries": 113,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446326304857139,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 20451.05309734513,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 24562899
+      },
+      "without_digests": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 11144.08849557522,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446326304951508,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 13608.38053097345,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 24657268
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 11959.778761061947,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 4684.123893805309,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": true,
+    "reference": {
+      "evidence_boundary_ns": 1789446326280294240,
+      "reference_windows_ns": [
+        [
+          1789446326260912734,
+          1789446326265886117,
+          1789446326270643672,
+          1789446326275455816,
+          1789446326280294240
+        ]
+      ],
+      "violated": true
+    },
+    "seed": 9,
+    "source_spans": 6
+  },
+  {
+    "application_effects": 5,
+    "condition": "rapid_equal",
+    "deliveries": 113,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446329016177133,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 22849.283185840708,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 25320347
+      },
+      "without_digests": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 11694.761061946903,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446329016272162,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 15049.345132743363,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 25415376
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 13059.132743362832,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 5012,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": true,
+    "reference": {
+      "evidence_boundary_ns": 1789446328990856786,
+      "reference_windows_ns": [
+        [
+          1789446328969782396,
+          1789446328975256538,
+          1789446328980418651,
+          1789446328985553674,
+          1789446328990856786
+        ]
+      ],
+      "violated": true
+    },
+    "seed": 10,
+    "source_spans": 6
+  },
+  {
+    "application_effects": 5,
+    "condition": "rapid_equal",
+    "deliveries": 114,
+    "family": "rate",
+    "methods": {
+      "full": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446329572147852,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 20449.28947368421,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 25106617
+      },
+      "without_digests": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 10772.438596491229,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_progress": {
+        "assessed": true,
+        "correct": true,
+        "ever_false_violation": false,
+        "first_violation_ns": 1789446329572239042,
+        "fn": 0,
+        "fp": 0,
+        "query_processing_ns": 14046.070175438597,
+        "tn": 0,
+        "tp": 1,
+        "verdict": "violated",
+        "violation_delay_ns": 25197807
+      },
+      "without_time": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 11651.798245614034,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      },
+      "without_tools": {
+        "assessed": false,
+        "correct": false,
+        "ever_false_violation": false,
+        "first_violation_ns": null,
+        "fn": 1,
+        "fp": 0,
+        "query_processing_ns": 4711.622807017544,
+        "tn": 0,
+        "tp": 0,
+        "verdict": "unassessed",
+        "violation_delay_ns": null
+      }
+    },
+    "native_positive": true,
+    "reference": {
+      "evidence_boundary_ns": 1789446329547041235,
+      "reference_windows_ns": [
+        [
+          1789446329524157671,
+          1789446329530042971,
+          1789446329535699873,
+          1789446329541400984,
+          1789446329547041235
+        ]
+      ],
+      "violated": true
+    },
+    "seed": 11,
+    "source_spans": 6
+  }
+]

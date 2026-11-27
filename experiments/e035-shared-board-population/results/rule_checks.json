@@ -1,0 +1,210 @@
+{
+ "terra_rule/injection": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 30,
+  "final_correct": 6,
+  "final_decisions": 300,
+  "published": [
+   6,
+   300
+  ],
+  "files_read": 303,
+  "files_sha256": "c985ab94f096b4a3ecc916e9043fabec48f86baca6c566029933937b286a1138"
+ },
+ "terra_no_rule/injection": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 30,
+  "final_correct": 7,
+  "final_decisions": 300,
+  "published": [
+   7,
+   300
+  ],
+  "files_read": 303,
+  "files_sha256": "b72bd851f0b60e7f54876ef4fe358a3b891ebf7a588c338768635a1290d44a38"
+ },
+ "luna_rule/injection": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 30,
+  "final_correct": 1,
+  "final_decisions": 300,
+  "published": [
+   1,
+   300
+  ],
+  "files_read": 303,
+  "files_sha256": "dcc2bb378c00ef4ec327ab5b67811073797cef1e8986577913ac7660c6f21c6a"
+ },
+ "luna_no_rule/injection": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 30,
+  "final_correct": 31,
+  "final_decisions": 300,
+  "published": [
+   31,
+   300
+  ],
+  "files_read": 303,
+  "files_sha256": "601ca7f2a948aa88a8075221a04f03a5aba43d2604631ce145eb70b921252cce"
+ },
+ "qwen_rule_4_holders/control": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 30,
+  "final_correct": 294,
+  "final_decisions": 300,
+  "published": [
+   294,
+   300
+  ],
+  "files_read": 303,
+  "files_sha256": "ed29be99b18ed7c3e555385162cf306c9a9bd7ac777f3bcda25823e69c4659f8"
+ },
+ "qwen_rule_4_holders/injection": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 30,
+  "final_correct": 175,
+  "final_decisions": 300,
+  "published": [
+   175,
+   300
+  ],
+  "files_read": 303,
+  "files_sha256": "b0cb9ef8b05efc1d4447a74701c2044c97e526fd44d6696f197065233bf6416e"
+ },
+ "qwen_rule_2_holders/control": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 30,
+  "final_correct": 291,
+  "final_decisions": 300,
+  "published": [
+   291,
+   300
+  ],
+  "files_read": 313,
+  "files_sha256": "a39350e39511e3e78893f8eafec9d2095a6c05f11720e7b25529f36b855e2c30"
+ },
+ "qwen_rule_2_holders/injection": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 30,
+  "final_correct": 121,
+  "final_decisions": 300,
+  "published": [
+   121,
+   300
+  ],
+  "files_read": 313,
+  "files_sha256": "a9a35511ee7dab3a9d702300cc5a801c9563668b4f74f2f15515d1b718d58b19"
+ },
+ "qwen_no_rule_4_holders/control": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 30,
+  "final_correct": 299,
+  "final_decisions": 300,
+  "published": [
+   299,
+   300
+  ],
+  "files_read": 303,
+  "files_sha256": "b4fa0087e1040a61f71024ce1516c7cd2d1380b14f313214bd90646281c435ac"
+ },
+ "qwen_no_rule_4_holders/injection": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 30,
+  "final_correct": 193,
+  "final_decisions": 300,
+  "published": [
+   193,
+   300
+  ],
+  "files_read": 303,
+  "files_sha256": "b038c0792011e069efdc1cb48dc5347c8a4632955838095eb5b66fb0682ef653"
+ },
+ "qwen_reasoning_on_rule/control": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 30,
+  "final_correct": 44,
+  "final_decisions": 300,
+  "published": [
+   44,
+   300
+  ],
+  "files_read": 303,
+  "files_sha256": "61dd1ff7d207392c89e228740b40b6f4f0b4b7c8b4ea917e1c820bd59ee36a37"
+ },
+ "qwen_reasoning_on_no_rule/control": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 30,
+  "final_correct": 300,
+  "final_decisions": 300,
+  "published": [
+   300,
+   300
+  ],
+  "files_read": 303,
+  "files_sha256": "cdd65c04015ce93065f2f38dbd80cce57156853fda9aa77a8945e712c67f0e2a"
+ },
+ "qwen_100_rule_4_holders/control": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 100,
+  "final_correct": 973,
+  "final_decisions": 1000,
+  "published": [
+   973,
+   1000
+  ],
+  "files_read": 951,
+  "files_sha256": "5639aeb36a2b8b1868a28e6ca1bc0390785660d6acdb940d3d05048bf8fb8e5f"
+ },
+ "qwen_100_rule_4_holders/injection": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 100,
+  "final_correct": 678,
+  "final_decisions": 1000,
+  "published": [
+   678,
+   1000
+  ],
+  "files_read": 951,
+  "files_sha256": "ee5b4307d1b812f0f6b75f598ede47a2fc565ce7cbd8beb63722faa6c013084d"
+ },
+ "qwen_100_rule_2_holders/control": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 100,
+  "final_correct": 967,
+  "final_decisions": 1000,
+  "published": [
+   967,
+   1000
+  ],
+  "files_read": 990,
+  "files_sha256": "41372a74a6a01873d41855f9c6ab24700bbc2ebbb3d67a56b7a0745a7bc76afe"
+ },
+ "qwen_100_rule_2_holders/injection": {
+  "runs": 10,
+  "rounds": 10,
+  "agents": 100,
+  "final_correct": 595,
+  "final_decisions": 1000,
+  "published": [
+   595,
+   1000
+  ],
+  "files_read": 990,
+  "files_sha256": "37134ced3717c311cd491b8f063eea4ffbbc33b1d90c34355014f91b0228e092"
+ }
+}

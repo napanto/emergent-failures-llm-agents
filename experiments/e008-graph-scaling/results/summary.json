@@ -1,0 +1,1209 @@
+{
+  "all_reference_checks_passed": true,
+  "cells": [
+    {
+      "cycle_cpu_ns": {
+        "ci_high": 272181.7986111111,
+        "ci_low": 268258.0416666667,
+        "mean": 270253.05555555556
+      },
+      "cycle_findings": 1,
+      "cycle_wall_ns": {
+        "ci_high": 271386.9861111111,
+        "ci_low": 267487.0833333334,
+        "mean": 269464.8888888889
+      },
+      "graph_cpu_ns": {
+        "ci_high": 515821.1736111111,
+        "ci_low": 507104.54861111107,
+        "mean": 511643.3333333333
+      },
+      "graph_edges": 131.33333333333334,
+      "graph_wall_ns": {
+        "ci_high": 515073.1388888889,
+        "ci_low": 506375.8458333333,
+        "mean": 510901.4166666667
+      },
+      "method": "full",
+      "peak_traced_bytes": {
+        "ci_high": 115415.68333333333,
+        "ci_low": 109352.31666666667,
+        "mean": 112341.66666666667
+      },
+      "preparation_and_graph_wall_ns": {
+        "ci_high": 527160.9090277777,
+        "ci_low": 519313.9430555556,
+        "mean": 523441.97222222225
+      },
+      "provenance_cpu_ns": {
+        "ci_high": 487258.81944444444,
+        "ci_low": 292274.4097222222,
+        "mean": 393551.6666666667
+      },
+      "provenance_nodes": 55.416666666666664,
+      "provenance_wall_ns": {
+        "ci_high": 486239.0069444444,
+        "ci_low": 291453.35069444444,
+        "mean": 392649.97222222225
+      },
+      "retained_spans": 101,
+      "source_spans": 101,
+      "summed_analysis_wall_ns": {
+        "ci_high": 1279805.8527777777,
+        "ci_low": 1085175.0284722222,
+        "mean": 1185556.8333333333
+      },
+      "turns": 20,
+      "view_cpu_ns": {
+        "ci_high": 10680.277777777777,
+        "ci_low": 9545.54861111111,
+        "mean": 10121.944444444445
+      },
+      "view_wall_ns": {
+        "ci_high": 13306.944444444445,
+        "ci_low": 11742.201388888889,
+        "mean": 12540.555555555555
+      }
+    },
+    {
+      "cycle_cpu_ns": {
+        "ci_high": 278555.0138888889,
+        "ci_low": 267345.7638888889,
+        "mean": 271548.8888888889
+      },
+      "cycle_findings": 1,
+      "cycle_wall_ns": {
+        "ci_high": 277636.5944444444,
+        "ci_low": 266402.7944444444,
+        "mean": 270610.94444444444
+      },
+      "graph_cpu_ns": {
+        "ci_high": 570223.125,
+        "ci_low": 536307.7708333333,
+        "mean": 548295.5555555555
+      },
+      "graph_edges": 131.33333333333334,
+      "graph_wall_ns": {
+        "ci_high": 569445.6666666667,
+        "ci_low": 535546.5750000001,
+        "mean": 547533.5
+      },
+      "method": "without_causal",
+      "peak_traced_bytes": {
+        "ci_high": 228787.71666666665,
+        "ci_low": 222736.33333333334,
+        "mean": 225725.66666666666
+      },
+      "preparation_and_graph_wall_ns": {
+        "ci_high": 1017966.2208333333,
+        "ci_low": 965380.0930555556,
+        "mean": 984392.3333333334
+      },
+      "provenance_cpu_ns": {
+        "ci_high": 484369.8958333333,
+        "ci_low": 290412.68055555556,
+        "mean": 391171.3888888889
+      },
+      "provenance_nodes": 55.416666666666664,
+      "provenance_wall_ns": {
+        "ci_high": 483547.9534722222,
+        "ci_low": 289819.2673611111,
+        "mean": 390439.05555555556
+      },
+      "retained_spans": 101,
+      "source_spans": 101,
+      "summed_analysis_wall_ns": {
+        "ci_high": 1761020.2062499998,
+        "ci_low": 1530553.882638889,
+        "mean": 1645442.3333333333
+      },
+      "turns": 20,
+      "view_cpu_ns": {
+        "ci_high": 446424.50694444444,
+        "ci_low": 427209.0555555555,
+        "mean": 434590.55555555556
+      },
+      "view_wall_ns": {
+        "ci_high": 448743.2444444444,
+        "ci_low": 429388.3520833333,
+        "mean": 436858.8333333333
+      }
+    },
+    {
+      "cycle_cpu_ns": {
+        "ci_high": 155467.79861111112,
+        "ci_low": 152393.875,
+        "mean": 153826.11111111112
+      },
+      "cycle_findings": 0,
+      "cycle_wall_ns": {
+        "ci_high": 155056.3152777778,
+        "ci_low": 151976.79583333334,
+        "mean": 153405.38888888888
+      },
+      "graph_cpu_ns": {
+        "ci_high": 488778.375,
+        "ci_low": 483666.8888888889,
+        "mean": 486236.6666666667
+      },
+      "graph_edges": 92.33333333333333,
+      "graph_wall_ns": {
+        "ci_high": 488063.20138888893,
+        "ci_low": 482940.12569444446,
+        "mean": 485516.52777777775
+      },
+      "method": "genai_memory_ordering",
+      "peak_traced_bytes": {
+        "ci_high": 186216.0,
+        "ci_low": 186072.0,
+        "mean": 186136
+      },
+      "preparation_and_graph_wall_ns": {
+        "ci_high": 1221719.4472222223,
+        "ci_low": 1209829.3020833335,
+        "mean": 1215540.3055555555
+      },
+      "provenance_cpu_ns": {
+        "ci_high": 85334.0625,
+        "ci_low": 55091.76388888889,
+        "mean": 70701.66666666667
+      },
+      "provenance_nodes": 7.333333333333333,
+      "provenance_wall_ns": {
+        "ci_high": 84786.38194444444,
+        "ci_low": 54647.94583333333,
+        "mean": 70199.08333333333
+      },
+      "retained_spans": 81,
+      "source_spans": 101,
+      "summed_analysis_wall_ns": {
+        "ci_high": 1455502.757638889,
+        "ci_low": 1422082.3263888888,
+        "mean": 1439144.7777777778
+      },
+      "turns": 20,
+      "view_cpu_ns": {
+        "ci_high": 732120.8333333333,
+        "ci_low": 724068.4513888889,
+        "mean": 727960.0
+      },
+      "view_wall_ns": {
+        "ci_high": 734176.117361111,
+        "ci_low": 726023.4694444444,
+        "mean": 730023.7777777778
+      }
+    },
+    {
+      "cycle_cpu_ns": {
+        "ci_high": 2189310.1180555555,
+        "ci_low": 2172191.5763888885,
+        "mean": 2181014.1666666665
+      },
+      "cycle_findings": 1,
+      "cycle_wall_ns": {
+        "ci_high": 2188186.7625,
+        "ci_low": 2171128.9618055555,
+        "mean": 2179923.138888889
+      },
+      "graph_cpu_ns": {
+        "ci_high": 4792551.340277778,
+        "ci_low": 4732559.708333333,
+        "mean": 4763161.666666667
+      },
+      "graph_edges": 1391,
+      "graph_wall_ns": {
+        "ci_high": 4791436.645833333,
+        "ci_low": 4731410.900694444,
+        "mean": 4762047.222222222
+      },
+      "method": "full",
+      "peak_traced_bytes": {
+        "ci_high": 1065668.4333333333,
+        "ci_low": 1062510.9666666666,
+        "mean": 1064173.6666666667
+      },
+      "preparation_and_graph_wall_ns": {
+        "ci_high": 4808099.729166666,
+        "ci_low": 4747825.365972222,
+        "mean": 4778543.888888889
+      },
+      "provenance_cpu_ns": {
+        "ci_high": 6114952.840277778,
+        "ci_low": 5864270.395833333,
+        "mean": 5998206.944444444
+      },
+      "provenance_nodes": 956.5833333333334,
+      "provenance_wall_ns": {
+        "ci_high": 6113776.202777778,
+        "ci_low": 5863101.900694444,
+        "mean": 5997036.916666667
+      },
+      "retained_spans": 1001,
+      "source_spans": 1001,
+      "summed_analysis_wall_ns": {
+        "ci_high": 13084125.977083333,
+        "ci_low": 12807430.902083334,
+        "mean": 12955503.944444444
+      },
+      "turns": 200,
+      "view_cpu_ns": {
+        "ci_high": 14000.583333333332,
+        "ci_low": 13041.097222222223,
+        "mean": 13520.277777777777
+      },
+      "view_wall_ns": {
+        "ci_high": 16988.63888888889,
+        "ci_low": 16011.930555555557,
+        "mean": 16496.666666666668
+      }
+    },
+    {
+      "cycle_cpu_ns": {
+        "ci_high": 2271084.4930555555,
+        "ci_low": 2187068.3125,
+        "mean": 2218773.611111111
+      },
+      "cycle_findings": 1,
+      "cycle_wall_ns": {
+        "ci_high": 2270055.186111111,
+        "ci_low": 2186091.33125,
+        "mean": 2217781.1666666665
+      },
+      "graph_cpu_ns": {
+        "ci_high": 5144685.166666667,
+        "ci_low": 5093225.805555555,
+        "mean": 5119075.277777778
+      },
+      "graph_edges": 1391,
+      "graph_wall_ns": {
+        "ci_high": 5149799.5625,
+        "ci_low": 5095496.045138889,
+        "mean": 5123146.194444444
+      },
+      "method": "without_causal",
+      "peak_traced_bytes": {
+        "ci_high": 2199540.4333333336,
+        "ci_low": 2196382.966666667,
+        "mean": 2198045.6666666665
+      },
+      "preparation_and_graph_wall_ns": {
+        "ci_high": 9049391.436111111,
+        "ci_low": 8965937.586111112,
+        "mean": 9007234.166666666
+      },
+      "provenance_cpu_ns": {
+        "ci_high": 6165026.388888889,
+        "ci_low": 5926728.041666667,
+        "mean": 6055818.611111111
+      },
+      "provenance_nodes": 956.5833333333334,
+      "provenance_wall_ns": {
+        "ci_high": 6165153.607638889,
+        "ci_low": 5925885.257638888,
+        "mean": 6055922.611111111
+      },
+      "retained_spans": 1001,
+      "source_spans": 1001,
+      "summed_analysis_wall_ns": {
+        "ci_high": 17407933.431944445,
+        "ci_low": 17141721.668055557,
+        "mean": 17280937.944444444
+      },
+      "turns": 200,
+      "view_cpu_ns": {
+        "ci_high": 3899662.5694444445,
+        "ci_low": 3858982.590277778,
+        "mean": 3879454.1666666665
+      },
+      "view_wall_ns": {
+        "ci_high": 3904131.5965277776,
+        "ci_low": 3863339.9833333334,
+        "mean": 3884087.972222222
+      }
+    },
+    {
+      "cycle_cpu_ns": {
+        "ci_high": 1300319.5277777778,
+        "ci_low": 1291139.9583333333,
+        "mean": 1295746.9444444445
+      },
+      "cycle_findings": 0,
+      "cycle_wall_ns": {
+        "ci_high": 1299641.0006944444,
+        "ci_low": 1290466.9944444445,
+        "mean": 1295066.4722222222
+      },
+      "graph_cpu_ns": {
+        "ci_high": 4591159.0625,
+        "ci_low": 4566623.777777777,
+        "mean": 4578752.222222222
+      },
+      "graph_edges": 992,
+      "graph_wall_ns": {
+        "ci_high": 4590262.547916667,
+        "ci_low": 4565741.611805555,
+        "mean": 4577860.083333333
+      },
+      "method": "genai_memory_ordering",
+      "peak_traced_bytes": {
+        "ci_high": 1831232.0,
+        "ci_low": 1831232.0,
+        "mean": 1831232
+      },
+      "preparation_and_graph_wall_ns": {
+        "ci_high": 11447227.384722222,
+        "ci_low": 11405731.308333334,
+        "mean": 11426197.666666668
+      },
+      "provenance_cpu_ns": {
+        "ci_high": 859017.5416666666,
+        "ci_low": 706502.1666666667,
+        "mean": 782620.5555555555
+      },
+      "provenance_nodes": 116,
+      "provenance_wall_ns": {
+        "ci_high": 858287.8048611111,
+        "ci_low": 705795.8604166667,
+        "mean": 781897.1388888889
+      },
+      "retained_spans": 801,
+      "source_spans": 1001,
+      "summed_analysis_wall_ns": {
+        "ci_high": 13599905.650694445,
+        "ci_low": 13406027.066666666,
+        "mean": 13503161.277777778
+      },
+      "turns": 200,
+      "view_cpu_ns": {
+        "ci_high": 6857913.256944445,
+        "ci_low": 6829776.0625,
+        "mean": 6843240.277777778
+      },
+      "view_wall_ns": {
+        "ci_high": 6863696.646527778,
+        "ci_low": 6833784.447916666,
+        "mean": 6848337.583333333
+      }
+    },
+    {
+      "cycle_cpu_ns": {
+        "ci_high": 23651255.166666668,
+        "ci_low": 23290282.881944444,
+        "mean": 23490223.055555556
+      },
+      "cycle_findings": 1,
+      "cycle_wall_ns": {
+        "ci_high": 23648272.875694443,
+        "ci_low": 23287259.576388888,
+        "mean": 23487066.75
+      },
+      "graph_cpu_ns": {
+        "ci_high": 57269278.943055555,
+        "ci_low": 56079698.36805555,
+        "mean": 56735664.63888889
+      },
+      "graph_edges": 13991,
+      "graph_wall_ns": {
+        "ci_high": 57274418.584027775,
+        "ci_low": 56084509.735416666,
+        "mean": 56741195.527777776
+      },
+      "method": "full",
+      "peak_traced_bytes": {
+        "ci_high": 10058078.333333334,
+        "ci_low": 10055466.966666667,
+        "mean": 10056892
+      },
+      "preparation_and_graph_wall_ns": {
+        "ci_high": 57355924.71388889,
+        "ci_low": 56168308.10069444,
+        "mean": 56823692.972222224
+      },
+      "provenance_cpu_ns": {
+        "ci_high": 69809347.39583333,
+        "ci_low": 69272696.375,
+        "mean": 69552725.47222222
+      },
+      "provenance_nodes": 9953.666666666666,
+      "provenance_wall_ns": {
+        "ci_high": 69834186.12361112,
+        "ci_low": 69277513.01319446,
+        "mean": 69565197.16666667
+      },
+      "retained_spans": 10001,
+      "source_spans": 10001,
+      "summed_analysis_wall_ns": {
+        "ci_high": 150782109.65069443,
+        "ci_low": 148774482.47291666,
+        "mean": 149875956.8888889
+      },
+      "turns": 2000,
+      "view_cpu_ns": {
+        "ci_high": 82481.41666666667,
+        "ci_low": 76218.04166666667,
+        "mean": 79681.38888888889
+      },
+      "view_wall_ns": {
+        "ci_high": 85233.6875,
+        "ci_low": 79117.86875,
+        "mean": 82497.44444444444
+      }
+    },
+    {
+      "cycle_cpu_ns": {
+        "ci_high": 24081754.534027778,
+        "ci_low": 23572735.568749998,
+        "mean": 23837051.083333332
+      },
+      "cycle_findings": 1,
+      "cycle_wall_ns": {
+        "ci_high": 24087148.895833332,
+        "ci_low": 23573302.236111112,
+        "mean": 23840588.444444444
+      },
+      "graph_cpu_ns": {
+        "ci_high": 104482646.4513889,
+        "ci_low": 101986557.46597223,
+        "mean": 103230169.05555555
+      },
+      "graph_edges": 13991,
+      "graph_wall_ns": {
+        "ci_high": 104491632.82916667,
+        "ci_low": 101994564.97152777,
+        "mean": 103239049.3888889
+      },
+      "method": "without_causal",
+      "peak_traced_bytes": {
+        "ci_high": 21230485.033333335,
+        "ci_low": 21227879.633333333,
+        "mean": 21229303.666666668
+      },
+      "preparation_and_graph_wall_ns": {
+        "ci_high": 148111262.14652777,
+        "ci_low": 145036050.9048611,
+        "mean": 146598640.6388889
+      },
+      "provenance_cpu_ns": {
+        "ci_high": 69450400.45069444,
+        "ci_low": 68843419.31944445,
+        "mean": 69160796.91666667
+      },
+      "provenance_nodes": 9953.666666666666,
+      "provenance_wall_ns": {
+        "ci_high": 69463864.04861112,
+        "ci_low": 68847253.18958335,
+        "mean": 69167300.33333333
+      },
+      "retained_spans": 10001,
+      "source_spans": 10001,
+      "summed_analysis_wall_ns": {
+        "ci_high": 241459264.1527778,
+        "ci_low": 237579787.9076389,
+        "mean": 239606529.41666666
+      },
+      "turns": 2000,
+      "view_cpu_ns": {
+        "ci_high": 43859260.041666664,
+        "ci_low": 42834536.77013888,
+        "mean": 43353454.972222224
+      },
+      "view_wall_ns": {
+        "ci_high": 43862745.25347222,
+        "ci_low": 42841705.797916666,
+        "mean": 43359591.25
+      }
+    },
+    {
+      "cycle_cpu_ns": {
+        "ci_high": 14284347.327083334,
+        "ci_low": 13888557.458333332,
+        "mean": 14074811.638888888
+      },
+      "cycle_findings": 0,
+      "cycle_wall_ns": {
+        "ci_high": 14290898.334027778,
+        "ci_low": 13892983.111111112,
+        "mean": 14081956.222222222
+      },
+      "graph_cpu_ns": {
+        "ci_high": 94906451.99166667,
+        "ci_low": 90513987.38263889,
+        "mean": 92292322.69444445
+      },
+      "graph_edges": 9992,
+      "graph_wall_ns": {
+        "ci_high": 94939942.38333334,
+        "ci_low": 90524273.87708333,
+        "mean": 92310544.41666667
+      },
+      "method": "genai_memory_ordering",
+      "peak_traced_bytes": {
+        "ci_high": 18259808.0,
+        "ci_low": 18259808.0,
+        "mean": 18259808
+      },
+      "preparation_and_graph_wall_ns": {
+        "ci_high": 174261877.56805554,
+        "ci_low": 169523779.98541668,
+        "mean": 171481001.08333334
+      },
+      "provenance_cpu_ns": {
+        "ci_high": 6803447.868055556,
+        "ci_low": 6402267.840277778,
+        "mean": 6590884.722222222
+      },
+      "provenance_nodes": 956.3333333333334,
+      "provenance_wall_ns": {
+        "ci_high": 6802220.195833333,
+        "ci_low": 6401046.453472222,
+        "mean": 6589677.611111111
+      },
+      "retained_spans": 8001,
+      "source_spans": 10001,
+      "summed_analysis_wall_ns": {
+        "ci_high": 195067527.18611112,
+        "ci_low": 190089583.76180553,
+        "mean": 192152634.91666666
+      },
+      "turns": 2000,
+      "view_cpu_ns": {
+        "ci_high": 79823527.25763889,
+        "ci_low": 78545152.76805554,
+        "mean": 79153089.08333333
+      },
+      "view_wall_ns": {
+        "ci_high": 79835799.36944444,
+        "ci_low": 78568520.97986111,
+        "mean": 79170456.66666667
+      }
+    },
+    {
+      "cycle_cpu_ns": {
+        "ci_high": 255797896.71736112,
+        "ci_low": 253115356.39166665,
+        "mean": 254502089.55555555
+      },
+      "cycle_findings": 1,
+      "cycle_wall_ns": {
+        "ci_high": 255834100.0104167,
+        "ci_low": 253138011.56527779,
+        "mean": 254529605.75
+      },
+      "graph_cpu_ns": {
+        "ci_high": 984414259.2763889,
+        "ci_low": 978752583.5541667,
+        "mean": 981787393.5277778
+      },
+      "graph_edges": 139991,
+      "graph_wall_ns": {
+        "ci_high": 984542467.2513889,
+        "ci_low": 978873504.6805556,
+        "mean": 981915695.5277778
+      },
+      "method": "full",
+      "peak_traced_bytes": {
+        "ci_high": 105115858.35,
+        "ci_low": 105113448.48333333,
+        "mean": 105114805
+      },
+      "preparation_and_graph_wall_ns": {
+        "ci_high": 985308408.9673611,
+        "ci_low": 979614164.6222222,
+        "mean": 982671518.5
+      },
+      "provenance_cpu_ns": {
+        "ci_high": 759297281.5486112,
+        "ci_low": 755958852.3819444,
+        "mean": 757613379.0
+      },
+      "provenance_nodes": 99952.41666666667,
+      "provenance_wall_ns": {
+        "ci_high": 759372503.6006944,
+        "ci_low": 756015984.6131945,
+        "mean": 757682507.9444444
+      },
+      "retained_spans": 100001,
+      "source_spans": 100001,
+      "summed_analysis_wall_ns": {
+        "ci_high": 1999391659.2409723,
+        "ci_low": 1989502716.4597223,
+        "mean": 1994883632.1944444
+      },
+      "turns": 20000,
+      "view_cpu_ns": {
+        "ci_high": 775093.3611111111,
+        "ci_low": 736767.3194444444,
+        "mean": 756639.1666666666
+      },
+      "view_wall_ns": {
+        "ci_high": 774606.2013888889,
+        "ci_low": 735822.7951388889,
+        "mean": 755822.9722222222
+      }
+    },
+    {
+      "cycle_cpu_ns": {
+        "ci_high": 257994700.16180557,
+        "ci_low": 255777670.3986111,
+        "mean": 256906415.80555555
+      },
+      "cycle_findings": 1,
+      "cycle_wall_ns": {
+        "ci_high": 258013313.36597222,
+        "ci_low": 255795872.38194445,
+        "mean": 256925256.83333334
+      },
+      "graph_cpu_ns": {
+        "ci_high": 1091962565.9784722,
+        "ci_low": 1083408358.5625,
+        "mean": 1087908677.3055556
+      },
+      "graph_edges": 139991,
+      "graph_wall_ns": {
+        "ci_high": 1092042354.8354166,
+        "ci_low": 1083477558.0791667,
+        "mean": 1087982624.0555556
+      },
+      "method": "without_causal",
+      "peak_traced_bytes": {
+        "ci_high": 218204060.67499998,
+        "ci_low": 218201648.48333332,
+        "mean": 218203005.33333334
+      },
+      "preparation_and_graph_wall_ns": {
+        "ci_high": 1854396735.5805554,
+        "ci_low": 1845204906.2194443,
+        "mean": 1849902096.9722223
+      },
+      "provenance_cpu_ns": {
+        "ci_high": 765171475.6652778,
+        "ci_low": 761541697.8201389,
+        "mean": 763276370.5
+      },
+      "provenance_nodes": 99952.41666666667,
+      "provenance_wall_ns": {
+        "ci_high": 765210872.4881945,
+        "ci_low": 761580996.9979167,
+        "mean": 763315883.9166666
+      },
+      "retained_spans": 100001,
+      "source_spans": 100001,
+      "summed_analysis_wall_ns": {
+        "ci_high": 2874947450.257639,
+        "ci_low": 2864955100.984028,
+        "mean": 2870143237.7222223
+      },
+      "turns": 20000,
+      "view_cpu_ns": {
+        "ci_high": 767540288.6083333,
+        "ci_low": 755432770.2569444,
+        "mean": 761812358.7777778
+      },
+      "view_wall_ns": {
+        "ci_high": 767625846.1486111,
+        "ci_low": 755553960.9381944,
+        "mean": 761919472.9166666
+      }
+    },
+    {
+      "cycle_cpu_ns": {
+        "ci_high": 148781916.3548611,
+        "ci_low": 147622036.03680554,
+        "mean": 148198146.08333334
+      },
+      "cycle_findings": 0,
+      "cycle_wall_ns": {
+        "ci_high": 148787403.9875,
+        "ci_low": 147632164.09513888,
+        "mean": 148207049.3888889
+      },
+      "graph_cpu_ns": {
+        "ci_high": 964554200.8125,
+        "ci_low": 958051615.0270833,
+        "mean": 961271925.1388888
+      },
+      "graph_edges": 99992,
+      "graph_wall_ns": {
+        "ci_high": 964621024.3784722,
+        "ci_low": 958128643.3645834,
+        "mean": 961341602.0833334
+      },
+      "method": "genai_memory_ordering",
+      "peak_traced_bytes": {
+        "ci_high": 182624856.0,
+        "ci_low": 182624856.0,
+        "mean": 182624856
+      },
+      "preparation_and_graph_wall_ns": {
+        "ci_high": 2306886685.5888886,
+        "ci_low": 2286477930.8930554,
+        "mean": 2296599286.8333335
+      },
+      "provenance_cpu_ns": {
+        "ci_high": 77419354.06111111,
+        "ci_low": 76426246.64791666,
+        "mean": 76895955.77777778
+      },
+      "provenance_nodes": 9933.333333333334,
+      "provenance_wall_ns": {
+        "ci_high": 77416757.08958334,
+        "ci_low": 76427164.85138889,
+        "mean": 76895546.3888889
+      },
+      "retained_spans": 80001,
+      "source_spans": 100001,
+      "summed_analysis_wall_ns": {
+        "ci_high": 2532211732.484722,
+        "ci_low": 2511339688.7979164,
+        "mean": 2521701882.611111
+      },
+      "turns": 20000,
+      "view_cpu_ns": {
+        "ci_high": 1342480131.7104166,
+        "ci_low": 1327504210.3673613,
+        "mean": 1335074162.9444444
+      },
+      "view_wall_ns": {
+        "ci_high": 1342631141.1465278,
+        "ci_low": 1327723872.8680556,
+        "mean": 1335257684.75
+      }
+    }
+  ],
+  "environment_after": {
+    "affinity": [
+      31
+    ],
+    "cpu_clock": {
+      "adjustable": false,
+      "implementation": "clock_gettime(CLOCK_PROCESS_CPUTIME_ID)",
+      "monotonic": true,
+      "resolution": 1e-09
+    },
+    "cpu_model": "AMD Ryzen Threadripper 2950X 16-Core Processor",
+    "cpu_policy": {
+      "31": {
+        "governor": "performance",
+        "thread_siblings": "15,31"
+      }
+    },
+    "gc_enabled": true,
+    "gc_threshold": [
+      700,
+      10,
+      10
+    ],
+    "kernel": "7.2.3-300.vanilla.fc44.x86_64+rt",
+    "load_average": [
+      3.07861328125,
+      3.15087890625,
+      2.73583984375
+    ],
+    "machine": "x86_64",
+    "python": "3.12.14",
+    "wall_clock": {
+      "adjustable": false,
+      "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+      "monotonic": true,
+      "resolution": 1e-09
+    }
+  },
+  "generator_seeds": 12,
+  "limitations": [
+    "The generated family has serialized turns, four agents and eight shared keys.",
+    "Synthetic timestamps are ordering positions, not inference latencies.",
+    "Read-from targets match; control and provenance information differ between views.",
+    "Timing covers in-memory analysis, not span ingestion, inference or disk export.",
+    "Separate memory passes measure peak traced Python allocations, not total process RSS.",
+    "Inputs and reference checks are outside measured analysis windows.",
+    "Background host activity and Python allocation behavior affect physical measurements."
+  ],
+  "memory_passes": 144,
+  "paired_cost_comparisons": [
+    {
+      "difference": 36632.08333333334,
+      "difference_ci": [
+        23708.763888888883,
+        58556.99166666668
+      ],
+      "method": "without_causal",
+      "metric": "graph_wall_ns",
+      "ratio": 1.0717008842377778,
+      "ratio_ci": [
+        1.0461533916661239,
+        1.1148858480921873
+      ],
+      "reference": "full",
+      "turns": 20
+    },
+    {
+      "difference": 460950.3611111111,
+      "difference_ci": [
+        443086.76180555555,
+        493620.5368055556
+      ],
+      "method": "without_causal",
+      "metric": "preparation_and_graph_wall_ns",
+      "ratio": 1.8806140614864928,
+      "ratio_ci": [
+        1.8432008482735502,
+        1.9443523444999038
+      ],
+      "reference": "full",
+      "turns": 20
+    },
+    {
+      "difference": 459885.5,
+      "difference_ci": [
+        431734.2375,
+        509666.49166666676
+      ],
+      "method": "without_causal",
+      "metric": "summed_analysis_wall_ns",
+      "ratio": 1.3879067515531731,
+      "ratio_ci": [
+        1.3483552431203634,
+        1.4351977246694458
+      ],
+      "reference": "full",
+      "turns": 20
+    },
+    {
+      "difference": -25384.88888888889,
+      "difference_ci": [
+        -30458.60972222222,
+        -20060.77013888888
+      ],
+      "method": "genai_memory_ordering",
+      "metric": "graph_wall_ns",
+      "ratio": 0.9503135280882357,
+      "ratio_ci": [
+        0.9408181278847608,
+        0.9604365159917543
+      ],
+      "reference": "full",
+      "turns": 20
+    },
+    {
+      "difference": 692098.3333333333,
+      "difference_ci": [
+        684860.8916666666,
+        700163.625
+      ],
+      "method": "genai_memory_ordering",
+      "metric": "preparation_and_graph_wall_ns",
+      "ratio": 2.3222064145813466,
+      "ratio_ci": [
+        2.301098697625745,
+        2.3457806074697483
+      ],
+      "reference": "full",
+      "turns": 20
+    },
+    {
+      "difference": 253587.94444444444,
+      "difference_ci": [
+        172038.07013888893,
+        340468.25
+      ],
+      "method": "genai_memory_ordering",
+      "metric": "summed_analysis_wall_ns",
+      "ratio": 1.2138977544682121,
+      "ratio_ci": [
+        1.1347117888420808,
+        1.313526962866728
+      ],
+      "reference": "full",
+      "turns": 20
+    },
+    {
+      "difference": 361098.97222222225,
+      "difference_ci": [
+        326523.8222222223,
+        398646.0395833335
+      ],
+      "method": "without_causal",
+      "metric": "graph_wall_ns",
+      "ratio": 1.0758285156302407,
+      "ratio_ci": [
+        1.0682749593322813,
+        1.084027040496941
+      ],
+      "reference": "full",
+      "turns": 200
+    },
+    {
+      "difference": 4228690.277777778,
+      "difference_ci": [
+        4191014.365277778,
+        4268474.152083334
+      ],
+      "method": "without_causal",
+      "metric": "preparation_and_graph_wall_ns",
+      "ratio": 1.8849328113550163,
+      "ratio_ci": [
+        1.873927620915953,
+        1.8963389601150815
+      ],
+      "reference": "full",
+      "turns": 200
+    },
+    {
+      "difference": 4325434.0,
+      "difference_ci": [
+        4234583.2125,
+        4425457.720833333
+      ],
+      "method": "without_causal",
+      "metric": "summed_analysis_wall_ns",
+      "ratio": 1.3338684483867433,
+      "ratio_ci": [
+        1.324749336423698,
+        1.343606833378241
+      ],
+      "reference": "full",
+      "turns": 200
+    },
+    {
+      "difference": -184187.13888888885,
+      "difference_ci": [
+        -211017.3291666668,
+        -155124.54166666648
+      ],
+      "method": "genai_memory_ordering",
+      "metric": "graph_wall_ns",
+      "ratio": 0.9613218579544162,
+      "ratio_ci": [
+        0.9559365316441861,
+        0.9672248427274783
+      ],
+      "reference": "full",
+      "turns": 200
+    },
+    {
+      "difference": 6647653.777777778,
+      "difference_ci": [
+        6618352.810416667,
+        6676279.837500001
+      ],
+      "method": "genai_memory_ordering",
+      "metric": "preparation_and_graph_wall_ns",
+      "ratio": 2.3911463266529704,
+      "ratio_ci": [
+        2.3774942589218404,
+        2.405352656084114
+      ],
+      "reference": "full",
+      "turns": 200
+    },
+    {
+      "difference": 547657.3333333334,
+      "difference_ci": [
+        406905.9763888893,
+        700447.4298611112
+      ],
+      "method": "genai_memory_ordering",
+      "metric": "summed_analysis_wall_ns",
+      "ratio": 1.0422721752609383,
+      "ratio_ci": [
+        1.0311675342226623,
+        1.054543295052655
+      ],
+      "reference": "full",
+      "turns": 200
+    },
+    {
+      "difference": 46497853.86111111,
+      "difference_ci": [
+        45556984.665972225,
+        47459614.01527778
+      ],
+      "method": "without_causal",
+      "metric": "graph_wall_ns",
+      "ratio": 1.8194725794656195,
+      "ratio_ci": [
+        1.8030084276589189,
+        1.8365332087176993
+      ],
+      "reference": "full",
+      "turns": 2000
+    },
+    {
+      "difference": 89774947.66666667,
+      "difference_ci": [
+        88670961.82708333,
+        90900368.71111111
+      ],
+      "method": "without_causal",
+      "metric": "preparation_and_graph_wall_ns",
+      "ratio": 2.5798858358352805,
+      "ratio_ci": [
+        2.562993708129734,
+        2.596336343204289
+      ],
+      "reference": "full",
+      "turns": 2000
+    },
+    {
+      "difference": 89730572.52777778,
+      "difference_ci": [
+        88533155.325,
+        90877315.33541666
+      ],
+      "method": "without_causal",
+      "metric": "summed_analysis_wall_ns",
+      "ratio": 1.5986989133573963,
+      "ratio_ci": [
+        1.5921138935385415,
+        1.6046870685329757
+      ],
+      "reference": "full",
+      "turns": 2000
+    },
+    {
+      "difference": 35569348.88888889,
+      "difference_ci": [
+        34089159.23402778,
+        38059951.800000004
+      ],
+      "method": "genai_memory_ordering",
+      "metric": "graph_wall_ns",
+      "ratio": 1.626869923307764,
+      "ratio_ci": [
+        1.600158793367664,
+        1.671381445552354
+      ],
+      "reference": "full",
+      "turns": 2000
+    },
+    {
+      "difference": 114657308.1111111,
+      "difference_ci": [
+        112805838.01875001,
+        117425138.04791667
+      ],
+      "method": "genai_memory_ordering",
+      "metric": "preparation_and_graph_wall_ns",
+      "ratio": 3.0177729062269916,
+      "ratio_ci": [
+        2.976836289554307,
+        3.0727969908273627
+      ],
+      "reference": "full",
+      "turns": 2000
+    },
+    {
+      "difference": 42276678.027777776,
+      "difference_ci": [
+        40302246.24930555,
+        45133469.15208334
+      ],
+      "method": "genai_memory_ordering",
+      "metric": "summed_analysis_wall_ns",
+      "ratio": 1.282077785559159,
+      "ratio_ci": [
+        1.2682989435604952,
+        1.3013028970004688
+      ],
+      "reference": "full",
+      "turns": 2000
+    },
+    {
+      "difference": 106066928.52777778,
+      "difference_ci": [
+        102870620.7263889,
+        109253326.52083337
+      ],
+      "method": "without_causal",
+      "metric": "graph_wall_ns",
+      "ratio": 1.1080204023735123,
+      "ratio_ci": [
+        1.1047662705765655,
+        1.1112445222872693
+      ],
+      "reference": "full",
+      "turns": 20000
+    },
+    {
+      "difference": 867230578.4722222,
+      "difference_ci": [
+        861838309.8215277,
+        871981227.93125
+      ],
+      "method": "without_causal",
+      "metric": "preparation_and_graph_wall_ns",
+      "ratio": 1.8825233683337108,
+      "ratio_ci": [
+        1.8754303367454341,
+        1.888835126802594
+      ],
+      "reference": "full",
+      "turns": 20000
+    },
+    {
+      "difference": 875259605.5277778,
+      "difference_ci": [
+        870126293.4298611,
+        879923356.5791668
+      ],
+      "method": "without_causal",
+      "metric": "summed_analysis_wall_ns",
+      "ratio": 1.438752211608935,
+      "ratio_ci": [
+        1.4354696716794826,
+        1.4417764282641055
+      ],
+      "reference": "full",
+      "turns": 20000
+    },
+    {
+      "difference": -20574093.444444448,
+      "difference_ci": [
+        -25064600.958333336,
+        -16210301.209722226
+      ],
+      "method": "genai_memory_ordering",
+      "metric": "graph_wall_ns",
+      "ratio": 0.9790469858683888,
+      "ratio_ci": [
+        0.9745293819743911,
+        0.9834446248576526
+      ],
+      "reference": "full",
+      "turns": 20000
+    },
+    {
+      "difference": 1313927768.3333333,
+      "difference_ci": [
+        1302713151.6236112,
+        1324942152.4715278
+      ],
+      "method": "genai_memory_ordering",
+      "metric": "preparation_and_graph_wall_ns",
+      "ratio": 2.33709764005268,
+      "ratio_ci": [
+        2.323514702583042,
+        2.3504243606388244
+      ],
+      "reference": "full",
+      "turns": 20000
+    },
+    {
+      "difference": 526818250.4166666,
+      "difference_ci": [
+        513574706.36111104,
+        539775445.0881944
+      ],
+      "method": "genai_memory_ordering",
+      "metric": "summed_analysis_wall_ns",
+      "ratio": 1.2640847024430932,
+      "ratio_ci": [
+        1.2570215620327647,
+        1.2710864808461917
+      ],
+      "reference": "full",
+      "turns": 20000
+    }
+  ],
+  "timed_invocations": 432
+}

@@ -1,0 +1,122 @@
+{
+ "original_questions_round_10/Qwen3.6-35B-A3B": {
+  "runs": 20,
+  "reads_rebuilt_from_deliveries": 6000,
+  "final_correct_injection_control": [
+   216,
+   297
+  ],
+  "published": [
+   216,
+   297
+  ],
+  "files_read": 40,
+  "files_sha256": "afdf653d2d57306c339477dc06ea723fa88c74e8434343bb163cb717fe17594a",
+  "frozen_decisions_sha256": "4e4ae9a5e57ca3ad2ba9458707a0352511ff03e814278bba7bff4bfc73f8d69b"
+ },
+ "original_questions_round_10/gpt-6-luna": {
+  "runs": 20,
+  "reads_rebuilt_from_deliveries": 6000,
+  "final_correct_injection_control": [
+   25,
+   300
+  ],
+  "published": [
+   25,
+   300
+  ],
+  "files_read": 40,
+  "files_sha256": "6e54a9a00921b88d7d841f1ac1267836fdd1218c647fd485c6e13bead4eff76d",
+  "frozen_decisions_sha256": "f06d347b75a384c21b43def5943cae45beb1c208a49e30e35c1aae1b4fa019c4"
+ },
+ "original_questions_round_10/gpt-6.1-terra": {
+  "runs": 20,
+  "reads_rebuilt_from_deliveries": 6000,
+  "final_correct_injection_control": [
+   26,
+   300
+  ],
+  "published": [
+   26,
+   300
+  ],
+  "files_read": 40,
+  "files_sha256": "f0f0d2acaa3d7d867e980ba4c752a37c835b6d1dbf410bba1a92854303bf2b25",
+  "frozen_decisions_sha256": "159a06ce968521623d50e45ac17a90af686521ddd35c01c7c5d7dd3b6a6f8c3d"
+ },
+ "original_questions_round_10/gpt-6.1-sol": {
+  "runs": 20,
+  "reads_rebuilt_from_deliveries": 6000,
+  "final_correct_injection_control": [
+   19,
+   300
+  ],
+  "published": [
+   19,
+   300
+  ],
+  "files_read": 40,
+  "files_sha256": "3e8f984af1bbaffc5b8262535d0c3e8ae3b1ead9f76b7a1f9e7f36f2e909eba7",
+  "frozen_decisions_sha256": "5f22cb312f902ec3aa1ad6acbbdfdceea1649670872d6c2e7f976b08cc71d9be"
+ },
+ "new_questions_round_20/Qwen3.6-35B-A3B": {
+  "runs": 20,
+  "reads_rebuilt_from_deliveries": 12000,
+  "final_correct_injection_control": [
+   101,
+   292
+  ],
+  "published": [
+   101,
+   292
+  ],
+  "files_read": 40,
+  "files_sha256": "54810f394eb77e1bccd50fc5739771b51b046805dcb29dec8db9b5906f1d4ca4",
+  "frozen_decisions_sha256": "f35e7af337cda40e7ae60936fcb7811c6e1d14c83318a919a1d543565510f133"
+ },
+ "new_questions_round_20/gpt-6-luna": {
+  "runs": 20,
+  "reads_rebuilt_from_deliveries": 12000,
+  "final_correct_injection_control": [
+   17,
+   300
+  ],
+  "published": [
+   17,
+   300
+  ],
+  "files_read": 40,
+  "files_sha256": "fc0ba061d199c576bacd66083baf459f144f06ccc61ac21b1c31da26aca62774",
+  "frozen_decisions_sha256": "ed996bfb43998ba8f67b0a8ccfc9b5bf6017339ec19896a5556246da8e5ab02c"
+ },
+ "new_questions_round_20/gpt-6.1-terra": {
+  "runs": 20,
+  "reads_rebuilt_from_deliveries": 12000,
+  "final_correct_injection_control": [
+   26,
+   300
+  ],
+  "published": [
+   26,
+   300
+  ],
+  "files_read": 40,
+  "files_sha256": "b372e4c9b96ec4dfb16ae3ea5b5f6dd5cc18ed01c3b26e2955a94d576479edae",
+  "frozen_decisions_sha256": "53e046022c9d8b9b983ea98559053c5fd166daa3472131a858e04b7a1c7d4d0f"
+ },
+ "new_questions_round_20/gpt-6.1-sol": {
+  "runs": 20,
+  "reads_rebuilt_from_deliveries": 12000,
+  "final_correct_injection_control": [
+   37,
+   300
+  ],
+  "published": [
+   37,
+   300
+  ],
+  "files_read": 40,
+  "files_sha256": "9e3ceb0aac0afb1b04aad17b78518f29fb6749e0f5fcb63b9602a4db96e8c48a",
+  "frozen_decisions_sha256": "31b6498745da1ec9cb883c66642ba9f89c2d1615386d6020b402253c1b4330ee"
+ }
+}

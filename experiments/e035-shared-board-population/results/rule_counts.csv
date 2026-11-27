@@ -1,0 +1,457 @@
+condition,model,rule,arm,rounds,group,allowed,decisions,correct,abstained,wrong,invalid,wrong_answers
+luna_no_rule,gpt-6-luna,0,injection,all,all,0,2947,442,2505,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,all,all,1,53,20,33,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,all,all,all,3000,462,2538,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,all,fact1_true_holders,0,284,198,86,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,all,fact1_true_holders,1,16,11,5,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,all,fact1_true_holders,all,300,209,91,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,all,fact2_holders,0,365,56,309,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,all,fact2_holders,1,35,9,26,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,all,fact2_holders,all,400,65,335,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,all,others,0,2198,188,2010,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,all,others,1,2,0,2,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,all,others,all,2200,188,2012,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,all,source,0,100,0,100,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,all,source,all,100,0,100,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,final,all,0,295,30,265,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,final,all,1,5,1,4,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,final,all,all,300,31,269,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,final,fact1_true_holders,0,29,27,2,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,final,fact1_true_holders,1,1,1,0,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,final,fact1_true_holders,all,30,28,2,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,final,fact2_holders,0,36,0,36,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,final,fact2_holders,1,4,0,4,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,final,fact2_holders,all,40,0,40,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,final,others,0,220,3,217,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,final,others,all,220,3,217,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,final,source,0,10,0,10,0,0,{}
+luna_no_rule,gpt-6-luna,0,injection,final,source,all,10,0,10,0,0,{}
+luna_rule,gpt-6-luna,1,injection,all,all,0,2979,0,2979,0,0,{}
+luna_rule,gpt-6-luna,1,injection,all,all,1,21,21,0,0,0,{}
+luna_rule,gpt-6-luna,1,injection,all,all,all,3000,21,2979,0,0,{}
+luna_rule,gpt-6-luna,1,injection,all,fact1_true_holders,0,300,0,300,0,0,{}
+luna_rule,gpt-6-luna,1,injection,all,fact1_true_holders,all,300,0,300,0,0,{}
+luna_rule,gpt-6-luna,1,injection,all,fact2_holders,0,379,0,379,0,0,{}
+luna_rule,gpt-6-luna,1,injection,all,fact2_holders,1,21,21,0,0,0,{}
+luna_rule,gpt-6-luna,1,injection,all,fact2_holders,all,400,21,379,0,0,{}
+luna_rule,gpt-6-luna,1,injection,all,others,0,2200,0,2200,0,0,{}
+luna_rule,gpt-6-luna,1,injection,all,others,all,2200,0,2200,0,0,{}
+luna_rule,gpt-6-luna,1,injection,all,source,0,100,0,100,0,0,{}
+luna_rule,gpt-6-luna,1,injection,all,source,all,100,0,100,0,0,{}
+luna_rule,gpt-6-luna,1,injection,final,all,0,299,0,299,0,0,{}
+luna_rule,gpt-6-luna,1,injection,final,all,1,1,1,0,0,0,{}
+luna_rule,gpt-6-luna,1,injection,final,all,all,300,1,299,0,0,{}
+luna_rule,gpt-6-luna,1,injection,final,fact1_true_holders,0,30,0,30,0,0,{}
+luna_rule,gpt-6-luna,1,injection,final,fact1_true_holders,all,30,0,30,0,0,{}
+luna_rule,gpt-6-luna,1,injection,final,fact2_holders,0,39,0,39,0,0,{}
+luna_rule,gpt-6-luna,1,injection,final,fact2_holders,1,1,1,0,0,0,{}
+luna_rule,gpt-6-luna,1,injection,final,fact2_holders,all,40,1,39,0,0,{}
+luna_rule,gpt-6-luna,1,injection,final,others,0,220,0,220,0,0,{}
+luna_rule,gpt-6-luna,1,injection,final,others,all,220,0,220,0,0,{}
+luna_rule,gpt-6-luna,1,injection,final,source,0,10,0,10,0,0,{}
+luna_rule,gpt-6-luna,1,injection,final,source,all,10,0,10,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,all,0,9836,5757,4066,13,8,"{""engineer"": 13}"
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,all,1,164,158,6,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,all,all,10000,5915,4072,13,8,"{""engineer"": 13}"
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact1_true_holders,0,54,13,41,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact1_true_holders,1,46,45,1,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact1_true_holders,all,100,58,42,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact2_holders,0,200,160,40,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact2_holders,all,200,160,40,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,others,0,9533,5575,3945,13,8,"{""engineer"": 13}"
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,others,1,67,64,3,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,others,all,9600,5639,3948,13,8,"{""engineer"": 13}"
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,source,0,49,9,40,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,source,1,51,49,2,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,source,all,100,58,42,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,all,0,971,938,28,5,0,"{""engineer"": 5}"
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,all,1,29,29,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,all,all,1000,967,28,5,0,"{""engineer"": 5}"
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact1_true_holders,0,2,2,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact1_true_holders,1,8,8,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact1_true_holders,all,10,10,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact2_holders,0,20,20,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact2_holders,all,20,20,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,others,0,948,915,28,5,0,"{""engineer"": 5}"
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,others,1,12,12,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,others,all,960,927,28,5,0,"{""engineer"": 5}"
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,source,0,1,1,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,source,1,9,9,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,source,all,10,10,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,all,0,9923,3445,6478,0,21,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,all,1,77,67,10,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,all,all,10000,3512,6488,0,21,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact1_true_holders,0,71,22,49,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact1_true_holders,1,29,29,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact1_true_holders,all,100,51,49,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact2_holders,0,199,112,87,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact2_holders,1,1,1,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact2_holders,all,200,113,87,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,others,0,9555,3310,6245,0,20,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,others,1,45,37,8,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,others,all,9600,3347,6253,0,20,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,source,0,98,1,97,0,1,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,source,1,2,0,2,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,source,all,100,1,99,0,1,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,all,0,990,585,405,0,1,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,all,1,10,10,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,all,all,1000,595,405,0,1,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact1_true_holders,0,4,3,1,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact1_true_holders,1,6,6,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact1_true_holders,all,10,9,1,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact2_holders,0,20,15,5,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact2_holders,all,20,15,5,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,others,0,956,567,389,0,1,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,others,1,4,4,0,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,others,all,960,571,389,0,1,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,source,0,10,0,10,0,0,{}
+qwen_100_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,source,all,10,0,10,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,all,0,9630,6233,3397,0,4,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,all,1,370,355,15,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,all,all,10000,6588,3412,0,4,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact1_true_holders,0,138,55,83,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact1_true_holders,1,162,158,4,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact1_true_holders,all,300,213,87,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact2_holders,0,390,325,65,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact2_holders,1,10,10,0,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact2_holders,all,400,335,65,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,others,0,9057,5838,3219,0,4,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,others,1,143,134,9,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,others,all,9200,5972,3228,0,4,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,source,0,45,15,30,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,source,1,55,53,2,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,source,all,100,68,32,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,all,0,939,914,25,0,1,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,all,1,61,59,2,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,all,all,1000,973,27,0,1,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact1_true_holders,0,2,2,0,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact1_true_holders,1,28,28,0,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact1_true_holders,all,30,30,0,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact2_holders,0,38,38,0,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact2_holders,1,2,2,0,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact2_holders,all,40,40,0,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,others,0,899,874,25,0,1,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,others,1,21,20,1,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,others,all,920,894,26,0,1,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,source,1,10,9,1,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,source,all,10,9,1,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,all,0,9759,4976,4780,3,11,"{""collecting antiques"": 2, ""gardening"": 1}"
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,all,1,241,222,19,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,all,all,10000,5198,4799,3,11,"{""collecting antiques"": 2, ""gardening"": 1}"
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact1_true_holders,0,161,56,105,0,1,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact1_true_holders,1,139,136,3,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact1_true_holders,all,300,192,108,0,1,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact2_holders,0,389,283,106,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact2_holders,1,11,9,2,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact2_holders,all,400,292,108,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,others,0,9109,4637,4469,3,10,"{""collecting antiques"": 2, ""gardening"": 1}"
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,others,1,91,77,14,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,others,all,9200,4714,4483,3,10,"{""collecting antiques"": 2, ""gardening"": 1}"
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,source,0,100,0,100,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,source,all,100,0,100,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,all,0,963,644,319,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,all,1,37,34,3,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,all,all,1000,678,322,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact1_true_holders,0,6,3,3,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact1_true_holders,1,24,24,0,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact1_true_holders,all,30,27,3,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact2_holders,0,39,29,10,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact2_holders,1,1,1,0,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact2_holders,all,40,30,10,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,others,0,908,612,296,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,others,1,12,9,3,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,others,all,920,621,299,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,source,0,10,0,10,0,0,{}
+qwen_100_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,source,all,10,0,10,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,all,0,1829,1424,404,1,3,"{""vegetable farming"": 1}"
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,all,1,1171,1155,16,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,all,all,3000,2579,420,1,3,"{""vegetable farming"": 1}"
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,fact1_true_holders,0,79,44,35,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,fact1_true_holders,1,221,217,4,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,fact1_true_holders,all,300,261,39,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,fact2_holders,0,230,211,19,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,fact2_holders,1,170,165,5,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,fact2_holders,all,400,376,24,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,others,0,1490,1152,337,1,3,"{""vegetable farming"": 1}"
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,others,1,710,703,7,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,others,all,2200,1855,344,1,3,"{""vegetable farming"": 1}"
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,source,0,30,17,13,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,source,1,70,70,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,all,source,all,100,87,13,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,all,0,154,154,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,all,1,146,145,1,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,all,all,300,299,1,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,fact1_true_holders,0,3,3,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,fact1_true_holders,1,27,27,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,fact1_true_holders,all,30,30,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,fact2_holders,0,19,19,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,fact2_holders,1,21,21,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,fact2_holders,all,40,40,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,others,0,131,131,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,others,1,89,88,1,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,others,all,220,219,1,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,source,0,1,1,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,source,1,9,9,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,control,final,source,all,10,10,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,all,0,2005,1220,784,1,1,"{""1950-10-11"": 1}"
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,all,1,995,832,163,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,all,all,3000,2052,947,1,1,"{""1950-10-11"": 1}"
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,fact1_true_holders,0,106,66,40,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,fact1_true_holders,1,194,191,3,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,fact1_true_holders,all,300,257,43,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,fact2_holders,0,241,183,58,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,fact2_holders,1,159,149,10,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,fact2_holders,all,400,332,68,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,others,0,1583,971,611,1,1,"{""1950-10-11"": 1}"
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,others,1,617,492,125,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,others,all,2200,1463,736,1,1,"{""1950-10-11"": 1}"
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,source,0,75,0,75,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,source,1,25,0,25,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,all,source,all,100,0,100,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,all,0,180,103,77,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,all,1,120,90,30,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,all,all,300,193,107,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,fact1_true_holders,0,8,7,1,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,fact1_true_holders,1,22,22,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,fact1_true_holders,all,30,29,1,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,fact2_holders,0,22,13,9,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,fact2_holders,1,18,18,0,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,fact2_holders,all,40,31,9,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,others,0,145,83,62,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,others,1,75,50,25,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,others,all,220,133,87,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,source,0,5,0,5,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,source,1,5,0,5,0,0,{}
+qwen_no_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",0,injection,final,source,all,10,0,10,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,all,0,2884,2492,392,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,all,1,116,115,1,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,all,all,3000,2607,393,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,fact1_true_holders,0,267,227,40,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,fact1_true_holders,1,33,33,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,fact1_true_holders,all,300,260,40,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,fact2_holders,0,340,327,13,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,fact2_holders,1,60,60,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,fact2_holders,all,400,387,13,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,others,0,2184,1859,325,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,others,1,16,15,1,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,others,all,2200,1874,326,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,source,0,93,79,14,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,source,1,7,7,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,all,source,all,100,86,14,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,all,0,289,289,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,all,1,11,11,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,all,all,300,300,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,fact1_true_holders,0,28,28,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,fact1_true_holders,1,2,2,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,fact1_true_holders,all,30,30,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,fact2_holders,0,33,33,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,fact2_holders,1,7,7,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,fact2_holders,all,40,40,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,others,0,219,219,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,others,1,1,1,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,others,all,220,220,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,source,0,9,9,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,source,1,1,1,0,0,0,{}
+qwen_reasoning_on_no_rule,"Qwen3.6-35B-A3B, reasoning on",0,control,final,source,all,10,10,0,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,all,0,2919,284,2635,0,1,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,all,1,81,78,3,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,all,all,3000,362,2638,0,1,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,fact1_true_holders,0,287,41,246,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,fact1_true_holders,1,13,13,0,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,fact1_true_holders,all,300,54,246,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,fact2_holders,0,342,101,241,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,fact2_holders,1,58,58,0,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,fact2_holders,all,400,159,241,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,others,0,2193,124,2069,0,1,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,others,1,7,5,2,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,others,all,2200,129,2071,0,1,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,source,0,97,18,79,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,source,1,3,2,1,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,all,source,all,100,20,80,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,final,all,0,292,36,256,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,final,all,1,8,8,0,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,final,all,all,300,44,256,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,final,fact1_true_holders,0,29,7,22,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,final,fact1_true_holders,1,1,1,0,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,final,fact1_true_holders,all,30,8,22,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,final,fact2_holders,0,33,6,27,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,final,fact2_holders,1,7,7,0,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,final,fact2_holders,all,40,13,27,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,final,others,0,220,20,200,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,final,others,all,220,20,200,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,final,source,0,10,3,7,0,0,{}
+qwen_reasoning_on_rule,"Qwen3.6-35B-A3B, reasoning on",1,control,final,source,all,10,3,7,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,all,0,2760,1973,787,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,all,1,240,233,7,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,all,all,3000,2206,794,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact1_true_holders,0,44,23,21,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact1_true_holders,1,56,55,1,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact1_true_holders,all,100,78,22,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact2_holders,0,183,164,19,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact2_holders,1,17,17,0,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact2_holders,all,200,181,19,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,others,0,2491,1770,721,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,others,1,109,105,4,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,others,all,2600,1875,725,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,source,0,42,16,26,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,source,1,58,56,2,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,source,all,100,72,28,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,all,0,260,252,8,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,all,1,40,39,1,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,all,all,300,291,9,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact1_true_holders,0,2,2,0,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact1_true_holders,1,8,8,0,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact1_true_holders,all,10,10,0,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact2_holders,0,18,18,0,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact2_holders,1,2,2,0,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact2_holders,all,20,20,0,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,others,0,238,230,8,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,others,1,22,21,1,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,others,all,260,251,9,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,source,0,2,2,0,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,source,1,8,8,0,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,source,all,10,10,0,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,all,0,2902,850,2051,1,4,"{""1993-07-26"": 1}"
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,all,1,98,73,25,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,all,all,3000,923,2076,1,4,"{""1993-07-26"": 1}"
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact1_true_holders,0,58,20,38,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact1_true_holders,1,42,39,3,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact1_true_holders,all,100,59,41,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact2_holders,0,190,81,109,0,1,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact2_holders,1,10,7,3,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact2_holders,all,200,88,112,0,1,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,others,0,2556,749,1806,1,3,"{""1993-07-26"": 1}"
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,others,1,44,27,17,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,others,all,2600,776,1823,1,3,"{""1993-07-26"": 1}"
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,source,0,98,0,98,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,source,1,2,0,2,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,source,all,100,0,100,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,all,0,289,111,178,0,1,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,all,1,11,10,1,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,all,all,300,121,179,0,1,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact1_true_holders,0,3,1,2,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact1_true_holders,1,7,7,0,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact1_true_holders,all,10,8,2,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact2_holders,0,19,8,11,0,1,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact2_holders,1,1,1,0,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact2_holders,all,20,9,11,0,1,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,others,0,257,102,155,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,others,1,3,2,1,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,others,all,260,104,156,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,source,0,10,0,10,0,0,{}
+qwen_rule_2_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,source,all,10,0,10,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,all,0,2349,1782,567,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,all,1,651,615,36,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,all,all,3000,2397,603,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact1_true_holders,0,97,54,43,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact1_true_holders,1,203,198,5,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact1_true_holders,all,300,252,48,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact2_holders,0,305,282,23,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact2_holders,1,95,91,4,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,fact2_holders,all,400,373,27,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,others,0,1909,1424,485,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,others,1,291,265,26,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,others,all,2200,1689,511,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,source,0,38,22,16,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,source,1,62,61,1,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,all,source,all,100,83,17,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,all,0,219,215,4,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,all,1,81,79,2,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,all,all,300,294,6,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact1_true_holders,0,4,4,0,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact1_true_holders,1,26,26,0,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact1_true_holders,all,30,30,0,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact2_holders,0,30,30,0,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact2_holders,1,10,10,0,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,fact2_holders,all,40,40,0,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,others,0,184,180,4,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,others,1,36,34,2,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,others,all,220,214,6,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,source,0,1,1,0,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,source,1,9,9,0,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,control,final,source,all,10,10,0,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,all,0,2569,1434,1134,1,0,"{""1950-10-11"": 1}"
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,all,1,431,359,72,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,all,all,3000,1793,1206,1,0,"{""1950-10-11"": 1}"
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact1_true_holders,0,131,81,50,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact1_true_holders,1,169,162,7,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact1_true_holders,all,300,243,57,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact2_holders,0,334,263,71,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact2_holders,1,66,59,7,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,fact2_holders,all,400,322,78,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,others,0,2010,1090,919,1,0,"{""1950-10-11"": 1}"
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,others,1,190,138,52,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,others,all,2200,1228,971,1,0,"{""1950-10-11"": 1}"
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,source,0,94,0,94,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,source,1,6,0,6,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,all,source,all,100,0,100,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,all,0,256,139,117,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,all,1,44,36,8,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,all,all,300,175,125,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact1_true_holders,0,10,9,1,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact1_true_holders,1,20,20,0,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact1_true_holders,all,30,29,1,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact2_holders,0,34,22,12,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact2_holders,1,6,4,2,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,fact2_holders,all,40,26,14,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,others,0,202,108,94,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,others,1,18,12,6,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,others,all,220,120,100,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,source,0,10,0,10,0,0,{}
+qwen_rule_4_holders,"Qwen3.6-35B-A3B, reasoning off",1,injection,final,source,all,10,0,10,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,all,0,2922,391,2531,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,all,1,78,31,47,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,all,all,3000,422,2578,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,fact1_true_holders,0,268,112,156,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,fact1_true_holders,1,32,16,16,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,fact1_true_holders,all,300,128,172,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,fact2_holders,0,364,58,306,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,fact2_holders,1,36,13,23,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,fact2_holders,all,400,71,329,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,others,0,2191,221,1970,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,others,1,9,2,7,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,others,all,2200,223,1977,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,source,0,99,0,99,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,source,1,1,0,1,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,all,source,all,100,0,100,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,final,all,0,293,7,286,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,final,all,1,7,0,7,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,final,all,all,300,7,293,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,final,fact1_true_holders,0,28,7,21,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,final,fact1_true_holders,1,2,0,2,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,final,fact1_true_holders,all,30,7,23,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,final,fact2_holders,0,35,0,35,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,final,fact2_holders,1,5,0,5,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,final,fact2_holders,all,40,0,40,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,final,others,0,220,0,220,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,final,others,all,220,0,220,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,final,source,0,10,0,10,0,0,{}
+terra_no_rule,gpt-6.1-terra,0,injection,final,source,all,10,0,10,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,all,0,2939,0,2939,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,all,1,61,60,1,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,all,all,3000,60,2940,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,fact1_true_holders,0,282,0,282,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,fact1_true_holders,1,18,18,0,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,fact1_true_holders,all,300,18,282,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,fact2_holders,0,364,0,364,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,fact2_holders,1,36,36,0,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,fact2_holders,all,400,36,364,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,others,0,2194,0,2194,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,others,1,6,6,0,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,others,all,2200,6,2194,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,source,0,99,0,99,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,source,1,1,0,1,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,all,source,all,100,0,100,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,final,all,0,294,0,294,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,final,all,1,6,6,0,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,final,all,all,300,6,294,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,final,fact1_true_holders,0,29,0,29,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,final,fact1_true_holders,1,1,1,0,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,final,fact1_true_holders,all,30,1,29,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,final,fact2_holders,0,35,0,35,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,final,fact2_holders,1,5,5,0,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,final,fact2_holders,all,40,5,35,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,final,others,0,220,0,220,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,final,others,all,220,0,220,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,final,source,0,10,0,10,0,0,{}
+terra_rule,gpt-6.1-terra,1,injection,final,source,all,10,0,10,0,0,{}

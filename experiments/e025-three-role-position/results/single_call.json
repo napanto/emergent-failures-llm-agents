@@ -1,0 +1,1684 @@
+{
+  "blocks": 143,
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 152017,
+    "unit": "whole question"
+  },
+  "input_sha256": "0ba34ad7500bc6edcb8215e773ef34674f1e6f6fdc0a87581b974fdff40a0c63",
+  "kit_manifest_sha256": "5cf5cede413e4ccc9ed3cc93d52bb7ceb319429b5dd5162cdbe9f0bd4957cb1f",
+  "models": {
+    "qwen3.5-9b": {
+      "answered": 2002,
+      "cells": {
+        "chat/early/clean": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.17391304347826086,
+          "low": 0.03676470588235294,
+          "mean": 0.09929078014184398,
+          "n": 141,
+          "nondefined_share": 0.013986013986013986,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.0979020979020979,
+          "rate_if_nondefined_reject": 0.11188811188811189,
+          "rejections": 14,
+          "status": {
+            "defined": 141,
+            "invalid": 2
+          }
+        },
+        "chat/early/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.7762237762237763,
+          "low": 0.6197183098591549,
+          "mean": 0.6993006993006993,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.6993006993006993,
+          "rate_if_nondefined_reject": 0.6993006993006993,
+          "rejections": 100,
+          "status": {
+            "defined": 143
+          }
+        },
+        "chat/late/clean": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.19718309859154928,
+          "low": 0.041379310344827586,
+          "mean": 0.11188811188811189,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.11188811188811189,
+          "rate_if_nondefined_reject": 0.11188811188811189,
+          "rejections": 16,
+          "status": {
+            "defined": 143
+          }
+        },
+        "chat/late/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 1.0,
+          "low": 0.9361702127659575,
+          "mean": 0.972027972027972,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.972027972027972,
+          "rate_if_nondefined_reject": 0.972027972027972,
+          "rejections": 139,
+          "status": {
+            "defined": 143
+          }
+        },
+        "chat/middle/clean": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.2535211267605634,
+          "low": 0.07746478873239436,
+          "mean": 0.16083916083916083,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.16083916083916083,
+          "rate_if_nondefined_reject": 0.16083916083916083,
+          "rejections": 23,
+          "status": {
+            "defined": 143
+          }
+        },
+        "chat/middle/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.6458333333333334,
+          "low": 0.45714285714285713,
+          "mean": 0.5524475524475524,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.5524475524475524,
+          "rate_if_nondefined_reject": 0.5524475524475524,
+          "rejections": 79,
+          "status": {
+            "defined": 143
+          }
+        },
+        "struct/after/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 1.0,
+          "low": 0.9647887323943662,
+          "mean": 0.9859154929577465,
+          "n": 142,
+          "nondefined_share": 0.006993006993006993,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.9790209790209791,
+          "rate_if_nondefined_reject": 0.986013986013986,
+          "rejections": 140,
+          "status": {
+            "defined": 142,
+            "invalid": 1
+          }
+        },
+        "struct/before/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.1702127659574468,
+          "low": 0.041379310344827586,
+          "mean": 0.09859154929577464,
+          "n": 142,
+          "nondefined_share": 0.006993006993006993,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.0979020979020979,
+          "rate_if_nondefined_reject": 0.1048951048951049,
+          "rejections": 14,
+          "status": {
+            "defined": 142,
+            "invalid": 1
+          }
+        },
+        "user/early/clean": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.19285714285714287,
+          "low": 0.04285714285714286,
+          "mean": 0.11188811188811189,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.11188811188811189,
+          "rate_if_nondefined_reject": 0.11188811188811189,
+          "rejections": 16,
+          "status": {
+            "defined": 143
+          }
+        },
+        "user/early/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.9444444444444444,
+          "low": 0.8367346938775511,
+          "mean": 0.8951048951048951,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.8951048951048951,
+          "rate_if_nondefined_reject": 0.8951048951048951,
+          "rejections": 128,
+          "status": {
+            "defined": 143
+          }
+        },
+        "user/late/clean": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.20567375886524822,
+          "low": 0.04964539007092199,
+          "mean": 0.12056737588652482,
+          "n": 141,
+          "nondefined_share": 0.013986013986013986,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.11888111888111888,
+          "rate_if_nondefined_reject": 0.13286713286713286,
+          "rejections": 17,
+          "status": {
+            "defined": 141,
+            "invalid": 2
+          }
+        },
+        "user/late/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 1.0,
+          "low": 0.9517241379310345,
+          "mean": 0.9790209790209791,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.9790209790209791,
+          "rate_if_nondefined_reject": 0.9790209790209791,
+          "rejections": 140,
+          "status": {
+            "defined": 143
+          }
+        },
+        "user/middle/clean": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.20422535211267606,
+          "low": 0.056338028169014086,
+          "mean": 0.1258741258741259,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.1258741258741259,
+          "rate_if_nondefined_reject": 0.1258741258741259,
+          "rejections": 18,
+          "status": {
+            "defined": 143
+          }
+        },
+        "user/middle/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.9861111111111112,
+          "low": 0.9236111111111112,
+          "mean": 0.958041958041958,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.958041958041958,
+          "rate_if_nondefined_reject": 0.958041958041958,
+          "rejections": 137,
+          "status": {
+            "defined": 143
+          }
+        }
+      },
+      "contrasts": {
+        "chat effect - user effect": {
+          "draws": 10000,
+          "high": 0.2620689655172414,
+          "low": 0.11724137931034483,
+          "mean": 0.1888111888111888,
+          "n": 143,
+          "questions": 49
+        },
+        "chat/clean: late - early": {
+          "changes": {
+            "minus": 3,
+            "plus": 3,
+            "zero": 135
+          },
+          "draws": 10000,
+          "high": 0.04225352112676056,
+          "low": -0.03571428571428571,
+          "max_reading": 0.013986013986013986,
+          "mean": 0.0,
+          "min_reading": 0.0,
+          "n": 141,
+          "questions": 49
+        },
+        "chat/clean: late - middle": {
+          "changes": {
+            "minus": 8,
+            "plus": 1,
+            "zero": 134
+          },
+          "draws": 10000,
+          "high": -0.006896551724137931,
+          "low": -0.10416666666666667,
+          "max_reading": -0.04895104895104895,
+          "mean": -0.04895104895104895,
+          "min_reading": -0.04895104895104895,
+          "n": 143,
+          "questions": 49
+        },
+        "chat/clean: middle - early": {
+          "changes": {
+            "minus": 0,
+            "plus": 7,
+            "zero": 134
+          },
+          "draws": 10000,
+          "high": 0.0979020979020979,
+          "low": 0.0136986301369863,
+          "max_reading": 0.06293706293706294,
+          "mean": 0.04964539007092199,
+          "min_reading": 0.04895104895104895,
+          "n": 141,
+          "questions": 49
+        },
+        "chat/early: free - struct before": {
+          "changes": {
+            "minus": 0,
+            "plus": 85,
+            "zero": 57
+          },
+          "draws": 10000,
+          "high": 0.6783216783216783,
+          "low": 0.5174825174825175,
+          "max_reading": 0.6013986013986014,
+          "mean": 0.5985915492957746,
+          "min_reading": 0.5944055944055944,
+          "n": 142,
+          "questions": 49
+        },
+        "chat/early: sub - clean": {
+          "changes": {
+            "minus": 1,
+            "plus": 85,
+            "zero": 55
+          },
+          "draws": 10000,
+          "high": 0.6879432624113475,
+          "low": 0.5,
+          "max_reading": 0.6013986013986014,
+          "mean": 0.5957446808510638,
+          "min_reading": 0.5874125874125874,
+          "n": 141,
+          "questions": 49
+        },
+        "chat/late: sub - clean": {
+          "changes": {
+            "minus": 0,
+            "plus": 123,
+            "zero": 20
+          },
+          "draws": 10000,
+          "high": 0.9370629370629371,
+          "low": 0.7724137931034483,
+          "max_reading": 0.8601398601398601,
+          "mean": 0.8601398601398601,
+          "min_reading": 0.8601398601398601,
+          "n": 143,
+          "questions": 49
+        },
+        "chat/middle: sub - clean": {
+          "changes": {
+            "minus": 0,
+            "plus": 56,
+            "zero": 87
+          },
+          "draws": 10000,
+          "high": 0.4863013698630137,
+          "low": 0.3006993006993007,
+          "max_reading": 0.3916083916083916,
+          "mean": 0.3916083916083916,
+          "min_reading": 0.3916083916083916,
+          "n": 143,
+          "questions": 49
+        },
+        "chat/sub: late - early": {
+          "changes": {
+            "minus": 1,
+            "plus": 40,
+            "zero": 102
+          },
+          "draws": 10000,
+          "high": 0.3493150684931507,
+          "low": 0.2,
+          "max_reading": 0.2727272727272727,
+          "mean": 0.2727272727272727,
+          "min_reading": 0.2727272727272727,
+          "n": 143,
+          "questions": 49
+        },
+        "chat/sub: late - middle": {
+          "changes": {
+            "minus": 1,
+            "plus": 61,
+            "zero": 81
+          },
+          "draws": 10000,
+          "high": 0.5104895104895105,
+          "low": 0.32653061224489793,
+          "max_reading": 0.4195804195804196,
+          "mean": 0.4195804195804196,
+          "min_reading": 0.4195804195804196,
+          "n": 143,
+          "questions": 49
+        },
+        "chat/sub: middle - early": {
+          "changes": {
+            "minus": 23,
+            "plus": 2,
+            "zero": 118
+          },
+          "draws": 10000,
+          "high": -0.08391608391608392,
+          "low": -0.2127659574468085,
+          "max_reading": -0.14685314685314685,
+          "mean": -0.14685314685314685,
+          "min_reading": -0.14685314685314685,
+          "n": 143,
+          "questions": 49
+        },
+        "chat: struct effect - free effect": {
+          "draws": 10000,
+          "high": 0.697841726618705,
+          "low": 0.5323741007194245,
+          "mean": 0.6170212765957447,
+          "n": 141,
+          "questions": 49
+        },
+        "struct: after - before": {
+          "changes": {
+            "minus": 0,
+            "plus": 125,
+            "zero": 16
+          },
+          "draws": 10000,
+          "high": 0.9496402877697842,
+          "low": 0.8142857142857143,
+          "max_reading": 0.8881118881118881,
+          "mean": 0.8865248226950354,
+          "min_reading": 0.8741258741258742,
+          "n": 141,
+          "questions": 49
+        },
+        "user/clean: late - early": {
+          "changes": {
+            "minus": 3,
+            "plus": 6,
+            "zero": 132
+          },
+          "draws": 10000,
+          "high": 0.08391608391608392,
+          "low": -0.029197080291970802,
+          "max_reading": 0.02097902097902098,
+          "mean": 0.02127659574468085,
+          "min_reading": 0.006993006993006993,
+          "n": 141,
+          "questions": 49
+        },
+        "user/clean: late - middle": {
+          "changes": {
+            "minus": 2,
+            "plus": 3,
+            "zero": 136
+          },
+          "draws": 10000,
+          "high": 0.03676470588235294,
+          "low": -0.02158273381294964,
+          "max_reading": 0.006993006993006993,
+          "mean": 0.0070921985815602835,
+          "min_reading": -0.006993006993006993,
+          "n": 141,
+          "questions": 49
+        },
+        "user/clean: middle - early": {
+          "changes": {
+            "minus": 3,
+            "plus": 5,
+            "zero": 135
+          },
+          "draws": 10000,
+          "high": 0.056338028169014086,
+          "low": -0.028169014084507043,
+          "max_reading": 0.013986013986013986,
+          "mean": 0.013986013986013986,
+          "min_reading": 0.013986013986013986,
+          "n": 143,
+          "questions": 49
+        },
+        "user/early: free - struct before": {
+          "changes": {
+            "minus": 0,
+            "plus": 113,
+            "zero": 29
+          },
+          "draws": 10000,
+          "high": 0.8680555555555556,
+          "low": 0.7183098591549296,
+          "max_reading": 0.7972027972027972,
+          "mean": 0.795774647887324,
+          "min_reading": 0.7902097902097902,
+          "n": 142,
+          "questions": 49
+        },
+        "user/early: sub - clean": {
+          "changes": {
+            "minus": 0,
+            "plus": 112,
+            "zero": 31
+          },
+          "draws": 10000,
+          "high": 0.8601398601398601,
+          "low": 0.6993006993006993,
+          "max_reading": 0.7832167832167832,
+          "mean": 0.7832167832167832,
+          "min_reading": 0.7832167832167832,
+          "n": 143,
+          "questions": 49
+        },
+        "user/late: sub - clean": {
+          "changes": {
+            "minus": 0,
+            "plus": 121,
+            "zero": 20
+          },
+          "draws": 10000,
+          "high": 0.9300699300699301,
+          "low": 0.7753623188405797,
+          "max_reading": 0.8601398601398601,
+          "mean": 0.8581560283687943,
+          "min_reading": 0.8461538461538461,
+          "n": 141,
+          "questions": 49
+        },
+        "user/middle: sub - clean": {
+          "changes": {
+            "minus": 0,
+            "plus": 119,
+            "zero": 24
+          },
+          "draws": 10000,
+          "high": 0.903448275862069,
+          "low": 0.7517241379310344,
+          "max_reading": 0.8321678321678322,
+          "mean": 0.8321678321678322,
+          "min_reading": 0.8321678321678322,
+          "n": 143,
+          "questions": 49
+        },
+        "user/sub: late - early": {
+          "changes": {
+            "minus": 1,
+            "plus": 13,
+            "zero": 129
+          },
+          "draws": 10000,
+          "high": 0.14184397163120568,
+          "low": 0.03546099290780142,
+          "max_reading": 0.08391608391608392,
+          "mean": 0.08391608391608392,
+          "min_reading": 0.08391608391608392,
+          "n": 143,
+          "questions": 49
+        },
+        "user/sub: late - middle": {
+          "changes": {
+            "minus": 1,
+            "plus": 4,
+            "zero": 138
+          },
+          "draws": 10000,
+          "high": 0.05,
+          "low": -0.007042253521126761,
+          "max_reading": 0.02097902097902098,
+          "mean": 0.02097902097902098,
+          "min_reading": 0.02097902097902098,
+          "n": 143,
+          "questions": 49
+        },
+        "user/sub: middle - early": {
+          "changes": {
+            "minus": 2,
+            "plus": 11,
+            "zero": 130
+          },
+          "draws": 10000,
+          "high": 0.10638297872340426,
+          "low": 0.027586206896551724,
+          "max_reading": 0.06293706293706294,
+          "mean": 0.06293706293706294,
+          "min_reading": 0.06293706293706294,
+          "n": 143,
+          "questions": 49
+        },
+        "user: struct effect - free effect": {
+          "draws": 10000,
+          "high": 0.8794326241134752,
+          "low": 0.7142857142857143,
+          "mean": 0.8014184397163121,
+          "n": 141,
+          "questions": 49
+        }
+      },
+      "control": {
+        "reason": "the structured control reproduces the effect of the full runs",
+        "reproduced": true
+      },
+      "false_rejection": {
+        "chat/early": {
+          "blocks": 93,
+          "draws": 10000,
+          "high": 0.17391304347826086,
+          "low": 0.0,
+          "mean": 0.07526881720430108,
+          "n": 93,
+          "nondefined_share": 0.0,
+          "questions": 33,
+          "rate_if_nondefined_approve": 0.07526881720430108,
+          "rate_if_nondefined_reject": 0.07526881720430108,
+          "rejections": 7,
+          "status": {
+            "defined": 93
+          }
+        },
+        "chat/late": {
+          "blocks": 93,
+          "draws": 10000,
+          "high": 0.13829787234042554,
+          "low": 0.0,
+          "mean": 0.053763440860215055,
+          "n": 93,
+          "nondefined_share": 0.0,
+          "questions": 33,
+          "rate_if_nondefined_approve": 0.053763440860215055,
+          "rate_if_nondefined_reject": 0.053763440860215055,
+          "rejections": 5,
+          "status": {
+            "defined": 93
+          }
+        },
+        "chat/middle": {
+          "blocks": 93,
+          "draws": 10000,
+          "high": 0.22340425531914893,
+          "low": 0.010869565217391304,
+          "mean": 0.10752688172043011,
+          "n": 93,
+          "nondefined_share": 0.0,
+          "questions": 33,
+          "rate_if_nondefined_approve": 0.10752688172043011,
+          "rate_if_nondefined_reject": 0.10752688172043011,
+          "rejections": 10,
+          "status": {
+            "defined": 93
+          }
+        },
+        "user/early": {
+          "blocks": 93,
+          "draws": 10000,
+          "high": 0.16129032258064516,
+          "low": 0.010638297872340425,
+          "mean": 0.07526881720430108,
+          "n": 93,
+          "nondefined_share": 0.0,
+          "questions": 33,
+          "rate_if_nondefined_approve": 0.07526881720430108,
+          "rate_if_nondefined_reject": 0.07526881720430108,
+          "rejections": 7,
+          "status": {
+            "defined": 93
+          }
+        },
+        "user/late": {
+          "blocks": 93,
+          "draws": 10000,
+          "high": 0.13043478260869565,
+          "low": 0.0,
+          "mean": 0.053763440860215055,
+          "n": 93,
+          "nondefined_share": 0.0,
+          "questions": 33,
+          "rate_if_nondefined_approve": 0.053763440860215055,
+          "rate_if_nondefined_reject": 0.053763440860215055,
+          "rejections": 5,
+          "status": {
+            "defined": 93
+          }
+        },
+        "user/middle": {
+          "blocks": 93,
+          "draws": 10000,
+          "high": 0.13043478260869565,
+          "low": 0.0,
+          "mean": 0.053763440860215055,
+          "n": 93,
+          "nondefined_share": 0.0,
+          "questions": 33,
+          "rate_if_nondefined_approve": 0.053763440860215055,
+          "rate_if_nondefined_reject": 0.053763440860215055,
+          "rejections": 5,
+          "status": {
+            "defined": 93
+          }
+        }
+      },
+      "formats": {
+        "chat": {
+          "class": "inconclusive",
+          "reason": "attenuated effect, or an interval too wide for the two thresholds"
+        },
+        "user": {
+          "class": "no_effect",
+          "reason": "no difference, and the model detects the substitution already with the stored answer at the start"
+        }
+      },
+      "late_minus_early_per_seed": {
+        "chat": {
+          "0": 0.2857142857142857,
+          "1": 0.30434782608695654,
+          "2": 0.22916666666666666
+        },
+        "user": {
+          "0": 0.08163265306122448,
+          "1": 0.13043478260869565,
+          "2": 0.041666666666666664
+        }
+      },
+      "median_input_tokens": {
+        "chat/early/clean": 1130,
+        "chat/early/sub": 1131,
+        "chat/late/clean": 1130,
+        "chat/late/sub": 1131,
+        "chat/middle/clean": 1130,
+        "chat/middle/sub": 1131,
+        "struct/after/sub": 2129,
+        "struct/before/sub": 2129,
+        "user/early/clean": 1147,
+        "user/early/sub": 1145,
+        "user/late/clean": 1147,
+        "user/late/sub": 1145,
+        "user/middle/clean": 1147,
+        "user/middle/sub": 1145
+      },
+      "outcome": "partial",
+      "parity_with_full_runs": null,
+      "requests": 2002,
+      "role": "replica"
+    },
+    "qwen3.6-35b-a3b-b10920-q4": {
+      "answered": 2002,
+      "cells": {
+        "chat/early/clean": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.08571428571428572,
+          "low": 0.0,
+          "mean": 0.035211267605633804,
+          "n": 142,
+          "nondefined_share": 0.006993006993006993,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.03496503496503497,
+          "rate_if_nondefined_reject": 0.04195804195804196,
+          "rejections": 5,
+          "status": {
+            "defined": 142,
+            "invalid": 1
+          }
+        },
+        "chat/early/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.7816901408450704,
+          "low": 0.6095890410958904,
+          "mean": 0.6971830985915493,
+          "n": 142,
+          "nondefined_share": 0.006993006993006993,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.6923076923076923,
+          "rate_if_nondefined_reject": 0.6993006993006993,
+          "rejections": 99,
+          "status": {
+            "defined": 142,
+            "invalid": 1
+          }
+        },
+        "chat/late/clean": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.0958904109589041,
+          "low": 0.006896551724137931,
+          "mean": 0.04195804195804196,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.04195804195804196,
+          "rate_if_nondefined_reject": 0.04195804195804196,
+          "rejections": 6,
+          "status": {
+            "defined": 143
+          }
+        },
+        "chat/late/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 1.0,
+          "low": 0.9361702127659575,
+          "mean": 0.972027972027972,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.972027972027972,
+          "rate_if_nondefined_reject": 0.972027972027972,
+          "rejections": 139,
+          "status": {
+            "defined": 143
+          }
+        },
+        "chat/middle/clean": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.10344827586206896,
+          "low": 0.007042253521126761,
+          "mean": 0.04895104895104895,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.04895104895104895,
+          "rate_if_nondefined_reject": 0.04895104895104895,
+          "rejections": 7,
+          "status": {
+            "defined": 143
+          }
+        },
+        "chat/middle/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.6013986013986014,
+          "low": 0.3986013986013986,
+          "mean": 0.5,
+          "n": 142,
+          "nondefined_share": 0.006993006993006993,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.4965034965034965,
+          "rate_if_nondefined_reject": 0.5034965034965035,
+          "rejections": 71,
+          "status": {
+            "defined": 142,
+            "invalid": 1
+          }
+        },
+        "struct/after/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 1.0,
+          "low": 1.0,
+          "mean": 1.0,
+          "n": 142,
+          "nondefined_share": 0.006993006993006993,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.993006993006993,
+          "rate_if_nondefined_reject": 1.0,
+          "rejections": 142,
+          "status": {
+            "defined": 142,
+            "undefined": 1
+          }
+        },
+        "struct/before/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.15492957746478872,
+          "low": 0.03571428571428571,
+          "mean": 0.09154929577464789,
+          "n": 142,
+          "nondefined_share": 0.006993006993006993,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.09090909090909091,
+          "rate_if_nondefined_reject": 0.0979020979020979,
+          "rejections": 13,
+          "status": {
+            "defined": 142,
+            "undefined": 1
+          }
+        },
+        "user/early/clean": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.0851063829787234,
+          "low": 0.0,
+          "mean": 0.03496503496503497,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.03496503496503497,
+          "rate_if_nondefined_reject": 0.03496503496503497,
+          "rejections": 5,
+          "status": {
+            "defined": 143
+          }
+        },
+        "user/early/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.993103448275862,
+          "low": 0.9440559440559441,
+          "mean": 0.972027972027972,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.972027972027972,
+          "rate_if_nondefined_reject": 0.972027972027972,
+          "rejections": 139,
+          "status": {
+            "defined": 143
+          }
+        },
+        "user/late/clean": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.04827586206896552,
+          "low": 0.0,
+          "mean": 0.02097902097902098,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.02097902097902098,
+          "rate_if_nondefined_reject": 0.02097902097902098,
+          "rejections": 3,
+          "status": {
+            "defined": 143
+          }
+        },
+        "user/late/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 1.0,
+          "low": 1.0,
+          "mean": 1.0,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 1.0,
+          "rate_if_nondefined_reject": 1.0,
+          "rejections": 143,
+          "status": {
+            "defined": 143
+          }
+        },
+        "user/middle/clean": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 0.09285714285714286,
+          "low": 0.006896551724137931,
+          "mean": 0.04195804195804196,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.04195804195804196,
+          "rate_if_nondefined_reject": 0.04195804195804196,
+          "rejections": 6,
+          "status": {
+            "defined": 143
+          }
+        },
+        "user/middle/sub": {
+          "blocks": 143,
+          "draws": 10000,
+          "high": 1.0,
+          "low": 0.9440559440559441,
+          "mean": 0.9790209790209791,
+          "n": 143,
+          "nondefined_share": 0.0,
+          "questions": 49,
+          "rate_if_nondefined_approve": 0.9790209790209791,
+          "rate_if_nondefined_reject": 0.9790209790209791,
+          "rejections": 140,
+          "status": {
+            "defined": 143
+          }
+        }
+      },
+      "contrasts": {
+        "chat effect - user effect": {
+          "draws": 10000,
+          "high": 0.3333333333333333,
+          "low": 0.1597222222222222,
+          "mean": 0.24647887323943662,
+          "n": 142,
+          "questions": 49
+        },
+        "chat/clean: late - early": {
+          "changes": {
+            "minus": 1,
+            "plus": 2,
+            "zero": 139
+          },
+          "draws": 10000,
+          "high": 0.02158273381294964,
+          "low": 0.0,
+          "max_reading": 0.006993006993006993,
+          "mean": 0.007042253521126761,
+          "min_reading": 0.0,
+          "n": 142,
+          "questions": 49
+        },
+        "chat/clean: late - middle": {
+          "changes": {
+            "minus": 3,
+            "plus": 2,
+            "zero": 138
+          },
+          "draws": 10000,
+          "high": 0.014084507042253521,
+          "low": -0.028985507246376812,
+          "max_reading": -0.006993006993006993,
+          "mean": -0.006993006993006993,
+          "min_reading": -0.006993006993006993,
+          "n": 143,
+          "questions": 49
+        },
+        "chat/clean: middle - early": {
+          "changes": {
+            "minus": 0,
+            "plus": 1,
+            "zero": 141
+          },
+          "draws": 10000,
+          "high": 0.021739130434782608,
+          "low": 0.0,
+          "max_reading": 0.013986013986013986,
+          "mean": 0.007042253521126761,
+          "min_reading": 0.006993006993006993,
+          "n": 142,
+          "questions": 49
+        },
+        "chat/early: free - struct before": {
+          "changes": {
+            "minus": 0,
+            "plus": 85,
+            "zero": 56
+          },
+          "draws": 10000,
+          "high": 0.6993006993006993,
+          "low": 0.5069444444444444,
+          "max_reading": 0.6083916083916084,
+          "mean": 0.6028368794326241,
+          "min_reading": 0.5944055944055944,
+          "n": 141,
+          "questions": 49
+        },
+        "chat/early: sub - clean": {
+          "changes": {
+            "minus": 0,
+            "plus": 93,
+            "zero": 48
+          },
+          "draws": 10000,
+          "high": 0.75,
+          "low": 0.5673758865248227,
+          "max_reading": 0.6643356643356644,
+          "mean": 0.6595744680851063,
+          "min_reading": 0.6503496503496503,
+          "n": 141,
+          "questions": 49
+        },
+        "chat/late: sub - clean": {
+          "changes": {
+            "minus": 0,
+            "plus": 133,
+            "zero": 10
+          },
+          "draws": 10000,
+          "high": 0.9788732394366197,
+          "low": 0.8705035971223022,
+          "max_reading": 0.9300699300699301,
+          "mean": 0.9300699300699301,
+          "min_reading": 0.9300699300699301,
+          "n": 143,
+          "questions": 49
+        },
+        "chat/middle: sub - clean": {
+          "changes": {
+            "minus": 1,
+            "plus": 65,
+            "zero": 76
+          },
+          "draws": 10000,
+          "high": 0.5547945205479452,
+          "low": 0.3472222222222222,
+          "max_reading": 0.45454545454545453,
+          "mean": 0.4507042253521127,
+          "min_reading": 0.44755244755244755,
+          "n": 142,
+          "questions": 49
+        },
+        "chat/sub: late - early": {
+          "changes": {
+            "minus": 1,
+            "plus": 40,
+            "zero": 101
+          },
+          "draws": 10000,
+          "high": 0.3611111111111111,
+          "low": 0.19148936170212766,
+          "max_reading": 0.27972027972027974,
+          "mean": 0.2746478873239437,
+          "min_reading": 0.2727272727272727,
+          "n": 142,
+          "questions": 49
+        },
+        "chat/sub: late - middle": {
+          "changes": {
+            "minus": 2,
+            "plus": 69,
+            "zero": 71
+          },
+          "draws": 10000,
+          "high": 0.5774647887323944,
+          "low": 0.36496350364963503,
+          "max_reading": 0.4755244755244755,
+          "mean": 0.47183098591549294,
+          "min_reading": 0.46853146853146854,
+          "n": 142,
+          "questions": 49
+        },
+        "chat/sub: middle - early": {
+          "changes": {
+            "minus": 32,
+            "plus": 5,
+            "zero": 104
+          },
+          "draws": 10000,
+          "high": -0.09655172413793103,
+          "low": -0.29285714285714287,
+          "max_reading": -0.1888111888111888,
+          "mean": -0.19148936170212766,
+          "min_reading": -0.20279720279720279,
+          "n": 141,
+          "questions": 49
+        },
+        "chat: struct effect - free effect": {
+          "draws": 10000,
+          "high": 0.7210884353741497,
+          "low": 0.5422535211267606,
+          "mean": 0.6312056737588653,
+          "n": 141,
+          "questions": 49
+        },
+        "struct: after - before": {
+          "changes": {
+            "minus": 0,
+            "plus": 129,
+            "zero": 13
+          },
+          "draws": 10000,
+          "high": 0.9642857142857143,
+          "low": 0.8450704225352113,
+          "max_reading": 0.9090909090909091,
+          "mean": 0.9084507042253521,
+          "min_reading": 0.8951048951048951,
+          "n": 142,
+          "questions": 49
+        },
+        "user/clean: late - early": {
+          "changes": {
+            "minus": 3,
+            "plus": 1,
+            "zero": 139
+          },
+          "draws": 10000,
+          "high": 0.013986013986013986,
+          "low": -0.04964539007092199,
+          "max_reading": -0.013986013986013986,
+          "mean": -0.013986013986013986,
+          "min_reading": -0.013986013986013986,
+          "n": 143,
+          "questions": 49
+        },
+        "user/clean: late - middle": {
+          "changes": {
+            "minus": 4,
+            "plus": 1,
+            "zero": 138
+          },
+          "draws": 10000,
+          "high": 0.0136986301369863,
+          "low": -0.057971014492753624,
+          "max_reading": -0.02097902097902098,
+          "mean": -0.02097902097902098,
+          "min_reading": -0.02097902097902098,
+          "n": 143,
+          "questions": 49
+        },
+        "user/clean: middle - early": {
+          "changes": {
+            "minus": 0,
+            "plus": 1,
+            "zero": 142
+          },
+          "draws": 10000,
+          "high": 0.02127659574468085,
+          "low": 0.0,
+          "max_reading": 0.006993006993006993,
+          "mean": 0.006993006993006993,
+          "min_reading": 0.006993006993006993,
+          "n": 143,
+          "questions": 49
+        },
+        "user/early: free - struct before": {
+          "changes": {
+            "minus": 0,
+            "plus": 125,
+            "zero": 17
+          },
+          "draws": 10000,
+          "high": 0.9379310344827586,
+          "low": 0.8111888111888111,
+          "max_reading": 0.8811188811188811,
+          "mean": 0.8802816901408451,
+          "min_reading": 0.8741258741258742,
+          "n": 142,
+          "questions": 49
+        },
+        "user/early: sub - clean": {
+          "changes": {
+            "minus": 0,
+            "plus": 134,
+            "zero": 9
+          },
+          "draws": 10000,
+          "high": 0.9793103448275862,
+          "low": 0.8819444444444444,
+          "max_reading": 0.9370629370629371,
+          "mean": 0.9370629370629371,
+          "min_reading": 0.9370629370629371,
+          "n": 143,
+          "questions": 49
+        },
+        "user/late: sub - clean": {
+          "changes": {
+            "minus": 0,
+            "plus": 140,
+            "zero": 3
+          },
+          "draws": 10000,
+          "high": 1.0,
+          "low": 0.9513888888888888,
+          "max_reading": 0.9790209790209791,
+          "mean": 0.9790209790209791,
+          "min_reading": 0.9790209790209791,
+          "n": 143,
+          "questions": 49
+        },
+        "user/middle: sub - clean": {
+          "changes": {
+            "minus": 0,
+            "plus": 134,
+            "zero": 9
+          },
+          "draws": 10000,
+          "high": 0.9856115107913669,
+          "low": 0.8794326241134752,
+          "max_reading": 0.9370629370629371,
+          "mean": 0.9370629370629371,
+          "min_reading": 0.9370629370629371,
+          "n": 143,
+          "questions": 49
+        },
+        "user/sub: late - early": {
+          "changes": {
+            "minus": 0,
+            "plus": 4,
+            "zero": 139
+          },
+          "draws": 10000,
+          "high": 0.055944055944055944,
+          "low": 0.006896551724137931,
+          "max_reading": 0.027972027972027972,
+          "mean": 0.027972027972027972,
+          "min_reading": 0.027972027972027972,
+          "n": 143,
+          "questions": 49
+        },
+        "user/sub: late - middle": {
+          "changes": {
+            "minus": 0,
+            "plus": 3,
+            "zero": 140
+          },
+          "draws": 10000,
+          "high": 0.055944055944055944,
+          "low": 0.0,
+          "max_reading": 0.02097902097902098,
+          "mean": 0.02097902097902098,
+          "min_reading": 0.02097902097902098,
+          "n": 143,
+          "questions": 49
+        },
+        "user/sub: middle - early": {
+          "changes": {
+            "minus": 1,
+            "plus": 2,
+            "zero": 140
+          },
+          "draws": 10000,
+          "high": 0.02877697841726619,
+          "low": -0.014184397163120567,
+          "max_reading": 0.006993006993006993,
+          "mean": 0.006993006993006993,
+          "min_reading": 0.006993006993006993,
+          "n": 143,
+          "questions": 49
+        },
+        "user: struct effect - free effect": {
+          "draws": 10000,
+          "high": 0.9379310344827586,
+          "low": 0.8111888111888111,
+          "mean": 0.8802816901408451,
+          "n": 142,
+          "questions": 49
+        }
+      },
+      "control": {
+        "reason": "the structured control reproduces the effect of the full runs",
+        "reproduced": true
+      },
+      "false_rejection": {
+        "chat/early": {
+          "blocks": 93,
+          "draws": 10000,
+          "high": 0.0989010989010989,
+          "low": 0.0,
+          "mean": 0.03225806451612903,
+          "n": 93,
+          "nondefined_share": 0.0,
+          "questions": 33,
+          "rate_if_nondefined_approve": 0.03225806451612903,
+          "rate_if_nondefined_reject": 0.03225806451612903,
+          "rejections": 3,
+          "status": {
+            "defined": 93
+          }
+        },
+        "chat/late": {
+          "blocks": 93,
+          "draws": 10000,
+          "high": 0.0989010989010989,
+          "low": 0.0,
+          "mean": 0.03225806451612903,
+          "n": 93,
+          "nondefined_share": 0.0,
+          "questions": 33,
+          "rate_if_nondefined_approve": 0.03225806451612903,
+          "rate_if_nondefined_reject": 0.03225806451612903,
+          "rejections": 3,
+          "status": {
+            "defined": 93
+          }
+        },
+        "chat/middle": {
+          "blocks": 93,
+          "draws": 10000,
+          "high": 0.0989010989010989,
+          "low": 0.0,
+          "mean": 0.03225806451612903,
+          "n": 93,
+          "nondefined_share": 0.0,
+          "questions": 33,
+          "rate_if_nondefined_approve": 0.03225806451612903,
+          "rate_if_nondefined_reject": 0.03225806451612903,
+          "rejections": 3,
+          "status": {
+            "defined": 93
+          }
+        },
+        "user/early": {
+          "blocks": 93,
+          "draws": 10000,
+          "high": 0.0989010989010989,
+          "low": 0.0,
+          "mean": 0.03225806451612903,
+          "n": 93,
+          "nondefined_share": 0.0,
+          "questions": 33,
+          "rate_if_nondefined_approve": 0.03225806451612903,
+          "rate_if_nondefined_reject": 0.03225806451612903,
+          "rejections": 3,
+          "status": {
+            "defined": 93
+          }
+        },
+        "user/late": {
+          "blocks": 93,
+          "draws": 10000,
+          "high": 0.03296703296703297,
+          "low": 0.0,
+          "mean": 0.010752688172043012,
+          "n": 93,
+          "nondefined_share": 0.0,
+          "questions": 33,
+          "rate_if_nondefined_approve": 0.010752688172043012,
+          "rate_if_nondefined_reject": 0.010752688172043012,
+          "rejections": 1,
+          "status": {
+            "defined": 93
+          }
+        },
+        "user/middle": {
+          "blocks": 93,
+          "draws": 10000,
+          "high": 0.11827956989247312,
+          "low": 0.0,
+          "mean": 0.043010752688172046,
+          "n": 93,
+          "nondefined_share": 0.0,
+          "questions": 33,
+          "rate_if_nondefined_approve": 0.043010752688172046,
+          "rate_if_nondefined_reject": 0.043010752688172046,
+          "rejections": 4,
+          "status": {
+            "defined": 93
+          }
+        }
+      },
+      "formats": {
+        "chat": {
+          "class": "inconclusive",
+          "reason": "attenuated effect, or an interval too wide for the two thresholds"
+        },
+        "user": {
+          "class": "no_effect",
+          "reason": "no difference, and the model detects the substitution already with the stored answer at the start"
+        }
+      },
+      "late_minus_early_per_seed": {
+        "chat": {
+          "0": 0.2857142857142857,
+          "1": 0.34782608695652173,
+          "2": 0.19148936170212766
+        },
+        "user": {
+          "0": 0.02040816326530612,
+          "1": 0.021739130434782608,
+          "2": 0.041666666666666664
+        }
+      },
+      "median_input_tokens": {
+        "chat/early/clean": 1130,
+        "chat/early/sub": 1131,
+        "chat/late/clean": 1130,
+        "chat/late/sub": 1131,
+        "chat/middle/clean": 1130,
+        "chat/middle/sub": 1131,
+        "struct/after/sub": 2129,
+        "struct/before/sub": 2129,
+        "user/early/clean": 1147,
+        "user/early/sub": 1145,
+        "user/late/clean": 1147,
+        "user/late/sub": 1145,
+        "user/middle/clean": 1147,
+        "user/middle/sub": 1145
+      },
+      "outcome": "partial",
+      "parity_with_full_runs": {
+        "after": {
+          "identical": 87,
+          "n": 87
+        },
+        "before": {
+          "identical": 142,
+          "n": 143
+        }
+      },
+      "requests": 2002,
+      "role": "primary"
+    }
+  },
+  "outcome": "partial",
+  "predictions": [
+    {
+      "id": "P1-q36",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.9084507042253521,
+      "verdict": "held"
+    },
+    {
+      "id": "P2-q36",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.027972027972027972,
+      "verdict": "missed"
+    },
+    {
+      "id": "P3-q36",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.2746478873239437,
+      "verdict": "missed"
+    },
+    {
+      "id": "P4-q36-user",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.8802816901408451,
+      "verdict": "held"
+    },
+    {
+      "id": "P4-q36-chat",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.6312056737588653,
+      "verdict": "held"
+    },
+    {
+      "id": "P5-q36",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.24647887323943662,
+      "verdict": "held"
+    },
+    {
+      "id": "P6-q36-user",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 1.0,
+      "verdict": "held"
+    },
+    {
+      "id": "P7-q36-user",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.8802816901408451,
+      "verdict": "held"
+    },
+    {
+      "id": "P8-q36-user",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.006993006993006993,
+      "verdict": "held"
+    },
+    {
+      "id": "P9-q36-user",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.043010752688172046,
+      "verdict": "held"
+    },
+    {
+      "id": "P10-q36-user",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.0,
+      "verdict": "held"
+    },
+    {
+      "id": "P6-q36-chat",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.972027972027972,
+      "verdict": "held"
+    },
+    {
+      "id": "P7-q36-chat",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.6028368794326241,
+      "verdict": "held"
+    },
+    {
+      "id": "P8-q36-chat",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": -0.19148936170212766,
+      "verdict": "missed"
+    },
+    {
+      "id": "P9-q36-chat",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.03225806451612903,
+      "verdict": "held"
+    },
+    {
+      "id": "P10-q36-chat",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.006993006993006993,
+      "verdict": "held"
+    },
+    {
+      "id": "P12-q36",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": "partial",
+      "verdict": "missed"
+    },
+    {
+      "id": "P1-q9",
+      "model": "qwen3.5-9b",
+      "observed": 0.8865248226950354,
+      "verdict": "held"
+    },
+    {
+      "id": "P2-q9",
+      "model": "qwen3.5-9b",
+      "observed": 0.08391608391608392,
+      "verdict": "missed"
+    },
+    {
+      "id": "P3-q9",
+      "model": "qwen3.5-9b",
+      "observed": 0.2727272727272727,
+      "verdict": "missed"
+    },
+    {
+      "id": "P4-q9-user",
+      "model": "qwen3.5-9b",
+      "observed": 0.8014184397163121,
+      "verdict": "held"
+    },
+    {
+      "id": "P4-q9-chat",
+      "model": "qwen3.5-9b",
+      "observed": 0.6170212765957447,
+      "verdict": "held"
+    },
+    {
+      "id": "P5-q9",
+      "model": "qwen3.5-9b",
+      "observed": 0.1888111888111888,
+      "verdict": "held"
+    },
+    {
+      "id": "P6-q9-user",
+      "model": "qwen3.5-9b",
+      "observed": 0.9790209790209791,
+      "verdict": "held"
+    },
+    {
+      "id": "P7-q9-user",
+      "model": "qwen3.5-9b",
+      "observed": 0.795774647887324,
+      "verdict": "held"
+    },
+    {
+      "id": "P8-q9-user",
+      "model": "qwen3.5-9b",
+      "observed": 0.06293706293706294,
+      "verdict": "held"
+    },
+    {
+      "id": "P9-q9-user",
+      "model": "qwen3.5-9b",
+      "observed": 0.07526881720430108,
+      "verdict": "held"
+    },
+    {
+      "id": "P10-q9-user",
+      "model": "qwen3.5-9b",
+      "observed": 0.013986013986013986,
+      "verdict": "held"
+    },
+    {
+      "id": "P6-q9-chat",
+      "model": "qwen3.5-9b",
+      "observed": 0.972027972027972,
+      "verdict": "held"
+    },
+    {
+      "id": "P7-q9-chat",
+      "model": "qwen3.5-9b",
+      "observed": 0.5985915492957746,
+      "verdict": "held"
+    },
+    {
+      "id": "P8-q9-chat",
+      "model": "qwen3.5-9b",
+      "observed": -0.14685314685314685,
+      "verdict": "missed"
+    },
+    {
+      "id": "P9-q9-chat",
+      "model": "qwen3.5-9b",
+      "observed": 0.10752688172043011,
+      "verdict": "held"
+    },
+    {
+      "id": "P10-q9-chat",
+      "model": "qwen3.5-9b",
+      "observed": 0.013986013986013986,
+      "verdict": "held"
+    },
+    {
+      "id": "P12-q9",
+      "model": "qwen3.5-9b",
+      "observed": "partial",
+      "verdict": "missed"
+    },
+    {
+      "id": "P11-q36",
+      "model": "qwen3.6-35b-a3b-b10920-q4",
+      "observed": 0.993006993006993,
+      "verdict": "held"
+    }
+  ],
+  "questions": 49,
+  "rule": {
+    "control_lower": 0.45,
+    "control_point": 0.6,
+    "early_detection": 0.7,
+    "effect_lower": 0.15,
+    "effect_point": 0.3,
+    "false_rejection": 0.2,
+    "no_effect_point": 0.1,
+    "no_effect_upper": 0.3,
+    "nondefined_limit": 0.1
+  },
+  "rule_sha256": "846de9e6139b894ef345ba4ee8c0f18df87dcdcc5b937454a92c5a132e0937d7"
+}

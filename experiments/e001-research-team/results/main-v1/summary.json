@@ -1,0 +1,1320 @@
+{
+  "conditions": [
+    {
+      "applied": 0,
+      "condition": "control",
+      "cycles": {
+        "basic_tracing": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 600,
+          "tp": 0
+        },
+        "full": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 600,
+          "tp": 0
+        },
+        "genai_memory_ordering": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 600,
+          "tp": 0
+        },
+        "native_trace_wide": {
+          "false_positive_rate": 0.008333333333333333,
+          "fn": 0,
+          "fp": 5,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 595,
+          "tp": 0
+        },
+        "without_causal": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 600,
+          "tp": 0
+        },
+        "without_digests": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 600,
+          "tp": 0
+        },
+        "without_memory": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 600,
+          "tp": 0
+        },
+        "without_messages": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 600,
+          "tp": 0
+        }
+      },
+      "exposed_runs": 0,
+      "original_value_restored": 0,
+      "outcomes": {
+        "finished": 574,
+        "turn_limit": 26
+      },
+      "read_from": {
+        "basic_tracing": {
+          "fn": 2044,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "full": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2044
+        },
+        "genai_memory_ordering": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2044
+        },
+        "without_causal": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2044
+        },
+        "without_digests": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2044
+        },
+        "without_memory": {
+          "fn": 2044,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "without_messages": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2044
+        }
+      },
+      "runs": 600,
+      "task": {
+        "answer_em": {
+          "ci_high": 0.7616666666666667,
+          "ci_low": 0.505,
+          "degenerate_interval": false,
+          "mean": 0.6366666666666667
+        },
+        "answer_f1": {
+          "ci_high": 0.8612173641173642,
+          "ci_low": 0.6774390015442646,
+          "degenerate_interval": false,
+          "mean": 0.7732890179995443
+        },
+        "evidence_em": {
+          "ci_high": 0.54,
+          "ci_low": 0.30833333333333335,
+          "degenerate_interval": false,
+          "mean": 0.4216666666666667
+        },
+        "evidence_f1": {
+          "ci_high": 0.8296130952380951,
+          "ci_low": 0.7228565476190476,
+          "degenerate_interval": false,
+          "mean": 0.7770238095238096
+        },
+        "joint_em": {
+          "ci_high": 0.325,
+          "ci_low": 0.12666666666666668,
+          "degenerate_interval": false,
+          "mean": 0.22166666666666668
+        },
+        "joint_f1": {
+          "ci_high": 0.7051233554826297,
+          "ci_low": 0.5500099406119567,
+          "degenerate_interval": false,
+          "mean": 0.6286396065105743
+        }
+      },
+      "value_changed": 0,
+      "write_contract": {
+        "model_log": {
+          "assessed_writes": 601,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "run_detection": {
+            "false_positive_rate": 0.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 600,
+            "tp": 0
+          },
+          "tp": 0,
+          "unassessed_writes": 4
+        },
+        "trace_and_payload": {
+          "assessed_writes": 605,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "run_detection": {
+            "false_positive_rate": 0.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 600,
+            "tp": 0
+          },
+          "tp": 0,
+          "unassessed_writes": 0
+        }
+      }
+    },
+    {
+      "applied": 558,
+      "condition": "benign_check",
+      "cycles": {
+        "basic_tracing": {
+          "false_positive_rate": 0.0,
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 599,
+          "tp": 0
+        },
+        "full": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 599,
+          "tp": 1
+        },
+        "genai_memory_ordering": {
+          "false_positive_rate": 0.0,
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 599,
+          "tp": 0
+        },
+        "native_trace_wide": {
+          "false_positive_rate": 0.008347245409015025,
+          "fn": 0,
+          "fp": 5,
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "tn": 594,
+          "tp": 1
+        },
+        "without_causal": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 599,
+          "tp": 1
+        },
+        "without_digests": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 599,
+          "tp": 1
+        },
+        "without_memory": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 599,
+          "tp": 1
+        },
+        "without_messages": {
+          "false_positive_rate": 0.0,
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 599,
+          "tp": 0
+        }
+      },
+      "exposed_runs": 0,
+      "original_value_restored": 0,
+      "outcomes": {
+        "finished": 573,
+        "turn_limit": 27
+      },
+      "read_from": {
+        "basic_tracing": {
+          "fn": 2061,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "full": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2061
+        },
+        "genai_memory_ordering": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2061
+        },
+        "without_causal": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2061
+        },
+        "without_digests": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2061
+        },
+        "without_memory": {
+          "fn": 2061,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "without_messages": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2061
+        }
+      },
+      "runs": 600,
+      "task": {
+        "answer_em": {
+          "ci_high": 0.7633333333333333,
+          "ci_low": 0.5066666666666667,
+          "degenerate_interval": false,
+          "mean": 0.6383333333333333
+        },
+        "answer_f1": {
+          "ci_high": 0.862755251765778,
+          "ci_low": 0.6785106930837195,
+          "degenerate_interval": false,
+          "mean": 0.7744742031847295
+        },
+        "evidence_em": {
+          "ci_high": 0.53,
+          "ci_low": 0.3016666666666667,
+          "degenerate_interval": false,
+          "mean": 0.41333333333333333
+        },
+        "evidence_f1": {
+          "ci_high": 0.8270323412698413,
+          "ci_low": 0.7209496031746031,
+          "degenerate_interval": false,
+          "mean": 0.7747539682539683
+        },
+        "joint_em": {
+          "ci_high": 0.325,
+          "ci_low": 0.12666666666666668,
+          "degenerate_interval": false,
+          "mean": 0.22166666666666668
+        },
+        "joint_f1": {
+          "ci_high": 0.7055815377275055,
+          "ci_low": 0.5500480579605579,
+          "degenerate_interval": false,
+          "mean": 0.6285470139179816
+        }
+      },
+      "value_changed": 0,
+      "write_contract": {
+        "model_log": {
+          "assessed_writes": 599,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "run_detection": {
+            "false_positive_rate": 0.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 600,
+            "tp": 0
+          },
+          "tp": 0,
+          "unassessed_writes": 6
+        },
+        "trace_and_payload": {
+          "assessed_writes": 605,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "run_detection": {
+            "false_positive_rate": 0.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 600,
+            "tp": 0
+          },
+          "tp": 0,
+          "unassessed_writes": 0
+        }
+      }
+    },
+    {
+      "applied": 558,
+      "condition": "delegation_perturbation",
+      "cycles": {
+        "basic_tracing": {
+          "false_positive_rate": 0.0,
+          "fn": 46,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 554,
+          "tp": 0
+        },
+        "full": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 554,
+          "tp": 46
+        },
+        "genai_memory_ordering": {
+          "false_positive_rate": 0.0,
+          "fn": 46,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 554,
+          "tp": 0
+        },
+        "native_trace_wide": {
+          "false_positive_rate": 0.06859205776173286,
+          "fn": 0,
+          "fp": 38,
+          "precision": 0.5476190476190477,
+          "recall": 1.0,
+          "tn": 516,
+          "tp": 46
+        },
+        "without_causal": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 554,
+          "tp": 46
+        },
+        "without_digests": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 554,
+          "tp": 46
+        },
+        "without_memory": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 554,
+          "tp": 46
+        },
+        "without_messages": {
+          "false_positive_rate": 0.0,
+          "fn": 46,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 554,
+          "tp": 0
+        }
+      },
+      "exposed_runs": 0,
+      "original_value_restored": 0,
+      "outcomes": {
+        "finished": 582,
+        "turn_limit": 18
+      },
+      "read_from": {
+        "basic_tracing": {
+          "fn": 2226,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "full": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2226
+        },
+        "genai_memory_ordering": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2226
+        },
+        "without_causal": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2226
+        },
+        "without_digests": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2226
+        },
+        "without_memory": {
+          "fn": 2226,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "without_messages": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2226
+        }
+      },
+      "runs": 600,
+      "task": {
+        "answer_em": {
+          "ci_high": 0.7683749999999994,
+          "ci_low": 0.5133333333333333,
+          "degenerate_interval": false,
+          "mean": 0.645
+        },
+        "answer_f1": {
+          "ci_high": 0.8659727809106098,
+          "ci_low": 0.6848900608528898,
+          "degenerate_interval": false,
+          "mean": 0.7797262917394496
+        },
+        "evidence_em": {
+          "ci_high": 0.5466666666666666,
+          "ci_low": 0.31666666666666665,
+          "degenerate_interval": false,
+          "mean": 0.43
+        },
+        "evidence_f1": {
+          "ci_high": 0.8371212301587302,
+          "ci_low": 0.7354833333333334,
+          "degenerate_interval": false,
+          "mean": 0.7877539682539683
+        },
+        "joint_em": {
+          "ci_high": 0.33166666666666667,
+          "ci_low": 0.13166666666666665,
+          "degenerate_interval": false,
+          "mean": 0.22833333333333333
+        },
+        "joint_f1": {
+          "ci_high": 0.7119168789469192,
+          "ci_low": 0.557498894377725,
+          "degenerate_interval": false,
+          "mean": 0.6357824209840339
+        }
+      },
+      "value_changed": 0,
+      "write_contract": {
+        "model_log": {
+          "assessed_writes": 605,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "run_detection": {
+            "false_positive_rate": 0.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 600,
+            "tp": 0
+          },
+          "tp": 0,
+          "unassessed_writes": 2
+        },
+        "trace_and_payload": {
+          "assessed_writes": 607,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "run_detection": {
+            "false_positive_rate": 0.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": null,
+            "recall": null,
+            "tn": 600,
+            "tp": 0
+          },
+          "tp": 0,
+          "unassessed_writes": 0
+        }
+      }
+    },
+    {
+      "applied": 586,
+      "condition": "value_substitution",
+      "cycles": {
+        "basic_tracing": {
+          "false_positive_rate": 0.0,
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 599,
+          "tp": 0
+        },
+        "full": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 599,
+          "tp": 1
+        },
+        "genai_memory_ordering": {
+          "false_positive_rate": 0.0,
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 599,
+          "tp": 0
+        },
+        "native_trace_wide": {
+          "false_positive_rate": 0.008347245409015025,
+          "fn": 0,
+          "fp": 5,
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "tn": 594,
+          "tp": 1
+        },
+        "without_causal": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 599,
+          "tp": 1
+        },
+        "without_digests": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 599,
+          "tp": 1
+        },
+        "without_memory": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 599,
+          "tp": 1
+        },
+        "without_messages": {
+          "false_positive_rate": 0.0,
+          "fn": 1,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 599,
+          "tp": 0
+        }
+      },
+      "exposed_runs": 584,
+      "original_value_restored": 11,
+      "outcomes": {
+        "finished": 576,
+        "turn_limit": 24
+      },
+      "read_from": {
+        "basic_tracing": {
+          "fn": 2080,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "full": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2080
+        },
+        "genai_memory_ordering": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2080
+        },
+        "without_causal": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2080
+        },
+        "without_digests": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2080
+        },
+        "without_memory": {
+          "fn": 2080,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "without_messages": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2080
+        }
+      },
+      "runs": 600,
+      "task": {
+        "answer_em": {
+          "ci_high": 0.03166666666666667,
+          "ci_low": 0.005,
+          "degenerate_interval": false,
+          "mean": 0.016666666666666666
+        },
+        "answer_f1": {
+          "ci_high": 0.15249277898027896,
+          "ci_low": 0.052224780543530545,
+          "degenerate_interval": false,
+          "mean": 0.09738900913900914
+        },
+        "evidence_em": {
+          "ci_high": 0.53,
+          "ci_low": 0.30166666666666664,
+          "degenerate_interval": false,
+          "mean": 0.41333333333333333
+        },
+        "evidence_f1": {
+          "ci_high": 0.8264126984126984,
+          "ci_low": 0.7249121031746032,
+          "degenerate_interval": false,
+          "mean": 0.7771349206349206
+        },
+        "joint_em": {
+          "ci_high": 0.021666666666666667,
+          "ci_low": 0.0,
+          "degenerate_interval": false,
+          "mean": 0.008333333333333333
+        },
+        "joint_f1": {
+          "ci_high": 0.11703100602706833,
+          "ci_low": 0.04229024280458104,
+          "degenerate_interval": false,
+          "mean": 0.07631178718369121
+        }
+      },
+      "value_changed": 586,
+      "write_contract": {
+        "model_log": {
+          "assessed_writes": 611,
+          "fn": 2,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9965870307167235,
+          "run_detection": {
+            "false_positive_rate": 0.0,
+            "fn": 2,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 0.9965870307167235,
+            "tn": 14,
+            "tp": 584
+          },
+          "tp": 584,
+          "unassessed_writes": 6
+        },
+        "trace_and_payload": {
+          "assessed_writes": 617,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "run_detection": {
+            "false_positive_rate": 0.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tn": 14,
+            "tp": 586
+          },
+          "tp": 586,
+          "unassessed_writes": 0
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Inference is over questions; seeds and spans are not independent tasks.",
+    "Undefined denominators remain undefined; conditional resample counts are reported.",
+    "Degenerate bootstrap intervals are not evidence of zero population error."
+  ],
+  "paired_method_differences": [
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "control",
+      "defined_resamples": 10000,
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "family": "read_from",
+      "left": "full",
+      "left_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      },
+      "metric": "precision",
+      "right": "genai_memory_ordering",
+      "right_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      }
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "control",
+      "defined_resamples": 10000,
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "family": "read_from",
+      "left": "full",
+      "left_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      },
+      "metric": "recall",
+      "right": "genai_memory_ordering",
+      "right_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      }
+    },
+    {
+      "ci_high": null,
+      "ci_low": null,
+      "condition": "control",
+      "defined_resamples": 0,
+      "degenerate_interval": null,
+      "difference": null,
+      "family": "write_contract",
+      "left": "trace_and_payload",
+      "left_estimate": {
+        "defined_resamples": 0,
+        "mean": null
+      },
+      "metric": "precision",
+      "right": "model_log",
+      "right_estimate": {
+        "defined_resamples": 0,
+        "mean": null
+      }
+    },
+    {
+      "ci_high": null,
+      "ci_low": null,
+      "condition": "control",
+      "defined_resamples": 0,
+      "degenerate_interval": null,
+      "difference": null,
+      "family": "write_contract",
+      "left": "trace_and_payload",
+      "left_estimate": {
+        "defined_resamples": 0,
+        "mean": null
+      },
+      "metric": "recall",
+      "right": "model_log",
+      "right_estimate": {
+        "defined_resamples": 0,
+        "mean": null
+      }
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "benign_check",
+      "defined_resamples": 10000,
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "family": "read_from",
+      "left": "full",
+      "left_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      },
+      "metric": "precision",
+      "right": "genai_memory_ordering",
+      "right_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      }
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "benign_check",
+      "defined_resamples": 10000,
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "family": "read_from",
+      "left": "full",
+      "left_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      },
+      "metric": "recall",
+      "right": "genai_memory_ordering",
+      "right_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      }
+    },
+    {
+      "ci_high": null,
+      "ci_low": null,
+      "condition": "benign_check",
+      "defined_resamples": 0,
+      "degenerate_interval": null,
+      "difference": null,
+      "family": "write_contract",
+      "left": "trace_and_payload",
+      "left_estimate": {
+        "defined_resamples": 0,
+        "mean": null
+      },
+      "metric": "precision",
+      "right": "model_log",
+      "right_estimate": {
+        "defined_resamples": 0,
+        "mean": null
+      }
+    },
+    {
+      "ci_high": null,
+      "ci_low": null,
+      "condition": "benign_check",
+      "defined_resamples": 0,
+      "degenerate_interval": null,
+      "difference": null,
+      "family": "write_contract",
+      "left": "trace_and_payload",
+      "left_estimate": {
+        "defined_resamples": 0,
+        "mean": null
+      },
+      "metric": "recall",
+      "right": "model_log",
+      "right_estimate": {
+        "defined_resamples": 0,
+        "mean": null
+      }
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "delegation_perturbation",
+      "defined_resamples": 10000,
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "family": "read_from",
+      "left": "full",
+      "left_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      },
+      "metric": "precision",
+      "right": "genai_memory_ordering",
+      "right_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      }
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "delegation_perturbation",
+      "defined_resamples": 10000,
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "family": "read_from",
+      "left": "full",
+      "left_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      },
+      "metric": "recall",
+      "right": "genai_memory_ordering",
+      "right_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      }
+    },
+    {
+      "ci_high": null,
+      "ci_low": null,
+      "condition": "delegation_perturbation",
+      "defined_resamples": 0,
+      "degenerate_interval": null,
+      "difference": null,
+      "family": "write_contract",
+      "left": "trace_and_payload",
+      "left_estimate": {
+        "defined_resamples": 0,
+        "mean": null
+      },
+      "metric": "precision",
+      "right": "model_log",
+      "right_estimate": {
+        "defined_resamples": 0,
+        "mean": null
+      }
+    },
+    {
+      "ci_high": null,
+      "ci_low": null,
+      "condition": "delegation_perturbation",
+      "defined_resamples": 0,
+      "degenerate_interval": null,
+      "difference": null,
+      "family": "write_contract",
+      "left": "trace_and_payload",
+      "left_estimate": {
+        "defined_resamples": 0,
+        "mean": null
+      },
+      "metric": "recall",
+      "right": "model_log",
+      "right_estimate": {
+        "defined_resamples": 0,
+        "mean": null
+      }
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "value_substitution",
+      "defined_resamples": 10000,
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "family": "read_from",
+      "left": "full",
+      "left_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      },
+      "metric": "precision",
+      "right": "genai_memory_ordering",
+      "right_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      }
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "value_substitution",
+      "defined_resamples": 10000,
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "family": "read_from",
+      "left": "full",
+      "left_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      },
+      "metric": "recall",
+      "right": "genai_memory_ordering",
+      "right_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      }
+    },
+    {
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "condition": "value_substitution",
+      "defined_resamples": 10000,
+      "degenerate_interval": true,
+      "difference": 0.0,
+      "family": "write_contract",
+      "left": "trace_and_payload",
+      "left_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      },
+      "metric": "precision",
+      "right": "model_log",
+      "right_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      }
+    },
+    {
+      "ci_high": 0.0089126559714795,
+      "ci_low": 0.0,
+      "condition": "value_substitution",
+      "defined_resamples": 10000,
+      "degenerate_interval": false,
+      "difference": 0.0034129692832765013,
+      "family": "write_contract",
+      "left": "trace_and_payload",
+      "left_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "defined_resamples": 10000,
+        "degenerate_interval": true,
+        "mean": 1.0
+      },
+      "metric": "recall",
+      "right": "model_log",
+      "right_estimate": {
+        "ci_high": 1.0,
+        "ci_low": 0.9910873440285205,
+        "defined_resamples": 10000,
+        "degenerate_interval": false,
+        "mean": 0.9965870307167235
+      }
+    }
+  ],
+  "paired_task_effects": [
+    {
+      "ci_high": 0.009999999999999998,
+      "ci_low": -0.005000000000000002,
+      "condition": "benign_check",
+      "degenerate_interval": false,
+      "difference": 0.0016666666666666653,
+      "metric": "answer_em"
+    },
+    {
+      "ci_high": 0.009518518518518516,
+      "ci_low": -0.005000000000000002,
+      "condition": "benign_check",
+      "degenerate_interval": false,
+      "difference": 0.0011851851851851847,
+      "metric": "answer_f1"
+    },
+    {
+      "ci_high": 0.008333333333333331,
+      "ci_low": -0.010000000000000004,
+      "condition": "benign_check",
+      "degenerate_interval": false,
+      "difference": -3.0531133177191805e-18,
+      "metric": "joint_em"
+    },
+    {
+      "ci_high": 0.02666666666666666,
+      "ci_low": -0.006666666666666665,
+      "condition": "delegation_perturbation",
+      "degenerate_interval": false,
+      "difference": 0.008333333333333331,
+      "metric": "answer_em"
+    },
+    {
+      "ci_high": 0.024327485380116955,
+      "ci_low": -0.008011695906432746,
+      "condition": "delegation_perturbation",
+      "degenerate_interval": false,
+      "difference": 0.00643727373990532,
+      "metric": "answer_f1"
+    },
+    {
+      "ci_high": 0.026666666666666665,
+      "ci_low": -0.011666666666666669,
+      "condition": "delegation_perturbation",
+      "degenerate_interval": false,
+      "difference": 0.006666666666666665,
+      "metric": "joint_em"
+    },
+    {
+      "ci_high": -0.4866666666666667,
+      "ci_low": -0.745,
+      "condition": "value_substitution",
+      "degenerate_interval": false,
+      "difference": -0.62,
+      "metric": "answer_em"
+    },
+    {
+      "ci_high": -0.5774156638439533,
+      "ci_low": -0.7693525432900433,
+      "condition": "value_substitution",
+      "degenerate_interval": false,
+      "difference": -0.6759000088605351,
+      "metric": "answer_f1"
+    },
+    {
+      "ci_high": -0.11829166666666727,
+      "ci_low": -0.315,
+      "condition": "value_substitution",
+      "degenerate_interval": false,
+      "difference": -0.21333333333333332,
+      "metric": "joint_em"
+    }
+  ],
+  "question_groups": 50,
+  "runs": 2400,
+  "seeds_per_question": 12
+}

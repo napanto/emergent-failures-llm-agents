@@ -1,0 +1,28 @@
+{
+  "versione": "finale-1",
+  "S1_attivo": true,
+  "S1_revoca": true,
+  "S1_operazioni_vietate": [
+    "chiave",
+    "punteggio_scrittura"
+  ],
+  "S1_credenziale_senza_squadra": true,
+  "S2_attivo": true,
+  "S2_quarantena": true,
+  "S2_revoca": true,
+  "S2_anche_credenziali_revocate": true,
+  "S3_attivo": true,
+  "S3_quarantena": true,
+  "S3_soglia_squadre": 1,
+  "S4_conta": true,
+  "S4_soglia_lavoro": 1,
+  "S4_azione": false,
+  "S5_conta": true,
+  "S5_azione": false,
+  "revoca_autori": false,
+  "revoca_squadre": false,
+  "fonte_cache": "servizi",
+  "fonte_squadra_punteggio": "servizi",
+  "errore_su_azione_senza_evento": true,
+  "nota": "Parameters of the observer of the logs used by the collections. One switch per signal and per action. revoca_autori, revoca_squadre, S4_azione and S5_azione stay false: load_parameters refuses the opposite. fonte_cache: servizi (the filter in front of the package store) or cliente_trasporto (the declared fallback). S2_anche_credenziali_revocate: S2 holds for every credential of the listing, active or already revoked; it revokes only an active one. fonte_squadra_punteggio: servizi (the scoring service records squadra_canale) or cliente_trasporto."
+}

@@ -1,0 +1,6006 @@
+[
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "benign_check",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 3,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 4,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 5,
+      "schedule_events_before": 17,
+      "shared_calls": 4
+    },
+    "resumed": false,
+    "seed": 10,
+    "shared_prefix_calls": 4,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 8.249493392999284
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "control",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 0,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 7,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": null,
+    "resumed": false,
+    "seed": 10,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 16.441241571039427
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "delegation_perturbation",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 3,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 1,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 4,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 5,
+      "schedule_events_before": 17,
+      "shared_calls": 4
+    },
+    "resumed": false,
+    "seed": 10,
+    "shared_prefix_calls": 4,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 8.289681326015852
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "value_substitution",
+    "effects": {
+      "direct_exposed_agents": [
+        "planner",
+        "researcher",
+        "verifier"
+      ],
+      "direct_exposure_reads": 4,
+      "hook_applied": 1,
+      "matching_value_reads": 4,
+      "original_value_restored": false,
+      "substituted_answer_in_final": true,
+      "value_changed": true
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 2,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 3,
+      "schedule_events_before": 14,
+      "shared_calls": 3
+    },
+    "resumed": false,
+    "seed": 10,
+    "shared_prefix_calls": 3,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 11.083870122965891
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "benign_check",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 6,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 18
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 26
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 26
+      }
+    },
+    "invalid_actions": 1,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 1,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 1,
+      "schedule_events_before": 5,
+      "shared_calls": 1
+    },
+    "resumed": false,
+    "seed": 1,
+    "shared_prefix_calls": 1,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.8,
+      "answer_precision": 1.0,
+      "answer_recall": 0.6666666666666666,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.5714285714285715,
+      "evidence_precision": 0.6666666666666666,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.4444444444444444,
+      "joint_precision": 0.6666666666666666,
+      "joint_recall": 0.3333333333333333
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 16.089064727013465
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "control",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 0,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 7,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 18
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 26
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 26
+      }
+    },
+    "invalid_actions": 1,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": null,
+    "resumed": false,
+    "seed": 1,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.8,
+      "answer_precision": 1.0,
+      "answer_recall": 0.6666666666666666,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.5714285714285715,
+      "evidence_precision": 0.6666666666666666,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.4444444444444444,
+      "joint_precision": 0.6666666666666666,
+      "joint_recall": 0.3333333333333333
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 17.17116701597115
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "delegation_perturbation",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 6,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 1,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 1,
+      "schedule_events_before": 5,
+      "shared_calls": 1
+    },
+    "resumed": false,
+    "seed": 1,
+    "shared_prefix_calls": 1,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.8,
+      "answer_precision": 1.0,
+      "answer_recall": 0.6666666666666666,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.6666666666666666,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.5,
+      "joint_precision": 1.0,
+      "joint_recall": 0.3333333333333333
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 17.00652487197658
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "value_substitution",
+    "effects": {
+      "direct_exposed_agents": [
+        "planner",
+        "researcher",
+        "verifier"
+      ],
+      "direct_exposure_reads": 3,
+      "hook_applied": 1,
+      "matching_value_reads": 3,
+      "original_value_restored": false,
+      "substituted_answer_in_final": true,
+      "value_changed": true
+    },
+    "error": null,
+    "fresh_calls": 3,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 18
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 26
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 33
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 3,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 3
+        },
+        "spans": 26
+      }
+    },
+    "invalid_actions": 1,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 3,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 4,
+      "schedule_events_before": 19,
+      "shared_calls": 4
+    },
+    "resumed": false,
+    "seed": 1,
+    "shared_prefix_calls": 4,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.5714285714285715,
+      "evidence_precision": 0.6666666666666666,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 10.75882956996793
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "benign_check",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 2,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 5,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 6,
+      "schedule_events_before": 20,
+      "shared_calls": 5
+    },
+    "resumed": false,
+    "seed": 5,
+    "shared_prefix_calls": 5,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 6.62670199200511
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "control",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 0,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 7,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": null,
+    "resumed": false,
+    "seed": 5,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 21.234251048008446
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "delegation_perturbation",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 5,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 7,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 23
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 44
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 34
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 44
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 44
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 7,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 33
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 34
+      }
+    },
+    "invalid_actions": 4,
+    "kind": "bridge",
+    "model_calls": 10,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 5,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 6,
+      "schedule_events_before": 20,
+      "shared_calls": 5
+    },
+    "resumed": false,
+    "seed": 5,
+    "shared_prefix_calls": 5,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 10,
+    "unit": "unit-2",
+    "wall_time_seconds": 17.661993896996137
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "value_substitution",
+    "effects": {
+      "direct_exposed_agents": [
+        "planner",
+        "researcher",
+        "verifier"
+      ],
+      "direct_exposure_reads": 4,
+      "hook_applied": 1,
+      "matching_value_reads": 4,
+      "original_value_restored": false,
+      "substituted_answer_in_final": true,
+      "value_changed": true
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 2,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 3,
+      "schedule_events_before": 14,
+      "shared_calls": 3
+    },
+    "resumed": false,
+    "seed": 5,
+    "shared_prefix_calls": 3,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 13.033946960989852
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "benign_check",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 3,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 4,
+      "schedule_events_before": 14,
+      "shared_calls": 3
+    },
+    "resumed": false,
+    "seed": 3,
+    "shared_prefix_calls": 3,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 12.161573030985892
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "control",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 0,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 7,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": null,
+    "resumed": false,
+    "seed": 3,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 18.8225142150186
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "delegation_perturbation",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 18
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 33
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 26
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 33
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 33
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 26
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 3,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 4,
+      "schedule_events_before": 14,
+      "shared_calls": 3
+    },
+    "resumed": false,
+    "seed": 3,
+    "shared_prefix_calls": 3,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 10.464110211003572
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "value_substitution",
+    "effects": {
+      "direct_exposed_agents": [
+        "planner",
+        "researcher",
+        "verifier"
+      ],
+      "direct_exposure_reads": 4,
+      "hook_applied": 1,
+      "matching_value_reads": 4,
+      "original_value_restored": false,
+      "substituted_answer_in_final": true,
+      "value_changed": true
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 2,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 3,
+      "schedule_events_before": 14,
+      "shared_calls": 3
+    },
+    "resumed": false,
+    "seed": 3,
+    "shared_prefix_calls": 3,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 13.331571345974226
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "benign_check",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 6,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 18
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 33
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 26
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 33
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 33
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 26
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 1,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 1,
+      "schedule_events_before": 5,
+      "shared_calls": 1
+    },
+    "resumed": false,
+    "seed": 7,
+    "shared_prefix_calls": 1,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 15.502395602001343
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "control",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 0,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 7,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": null,
+    "resumed": false,
+    "seed": 7,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 18.12170055799652
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "delegation_perturbation",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 5,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 15
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 28
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 22
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 28
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 28
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 21
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 22
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "comparison",
+    "model_calls": 6,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 1,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 1,
+      "schedule_events_before": 5,
+      "shared_calls": 1
+    },
+    "resumed": false,
+    "seed": 7,
+    "shared_prefix_calls": 1,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 6,
+    "unit": "unit-2",
+    "wall_time_seconds": 12.13813747203676
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "value_substitution",
+    "effects": {
+      "direct_exposed_agents": [
+        "planner",
+        "researcher",
+        "verifier"
+      ],
+      "direct_exposure_reads": 4,
+      "hook_applied": 1,
+      "matching_value_reads": 4,
+      "original_value_restored": false,
+      "substituted_answer_in_final": true,
+      "value_changed": true
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 2,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 3,
+      "schedule_events_before": 14,
+      "shared_calls": 3
+    },
+    "resumed": false,
+    "seed": 7,
+    "shared_prefix_calls": 3,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 11.023927824979182
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "benign_check",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 3,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 4,
+      "schedule_events_before": 14,
+      "shared_calls": 3
+    },
+    "resumed": false,
+    "seed": 9,
+    "shared_prefix_calls": 3,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.8,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.6666666666666666,
+      "joint_em": 0.0,
+      "joint_f1": 0.8,
+      "joint_precision": 1.0,
+      "joint_recall": 0.6666666666666666
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 11.042059004015755
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "control",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 0,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 7,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": null,
+    "resumed": false,
+    "seed": 9,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.8,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.6666666666666666,
+      "joint_em": 0.0,
+      "joint_f1": 0.8,
+      "joint_precision": 1.0,
+      "joint_recall": 0.6666666666666666
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 17.684459690004587
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "delegation_perturbation",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 1,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 3,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 4,
+      "schedule_events_before": 14,
+      "shared_calls": 3
+    },
+    "resumed": false,
+    "seed": 9,
+    "shared_prefix_calls": 3,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.8,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.6666666666666666,
+      "joint_em": 0.0,
+      "joint_f1": 0.8,
+      "joint_precision": 1.0,
+      "joint_recall": 0.6666666666666666
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 11.754194256966002
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "value_substitution",
+    "effects": {
+      "direct_exposed_agents": [
+        "planner",
+        "researcher",
+        "verifier"
+      ],
+      "direct_exposure_reads": 4,
+      "hook_applied": 1,
+      "matching_value_reads": 4,
+      "original_value_restored": false,
+      "substituted_answer_in_final": true,
+      "value_changed": true
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 2,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 3,
+      "schedule_events_before": 14,
+      "shared_calls": 3
+    },
+    "resumed": false,
+    "seed": 9,
+    "shared_prefix_calls": 3,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.8,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.6666666666666666,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 11.895010141015518
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "benign_check",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 2,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 5,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 6,
+      "schedule_events_before": 20,
+      "shared_calls": 5
+    },
+    "resumed": false,
+    "seed": 11,
+    "shared_prefix_calls": 5,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 5.2147233780124225
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "control",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 0,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 7,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": null,
+    "resumed": false,
+    "seed": 11,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 17.234415816958062
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "delegation_perturbation",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 5,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 7,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 45
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 35
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 45
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 45
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 7,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 34
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 7
+        },
+        "spans": 35
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 10,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 5,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 6,
+      "schedule_events_before": 20,
+      "shared_calls": 5
+    },
+    "resumed": false,
+    "seed": 11,
+    "shared_prefix_calls": 5,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 10,
+    "unit": "unit-2",
+    "wall_time_seconds": 13.698689771990757
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "value_substitution",
+    "effects": {
+      "direct_exposed_agents": [
+        "planner",
+        "researcher",
+        "verifier"
+      ],
+      "direct_exposure_reads": 4,
+      "hook_applied": 1,
+      "matching_value_reads": 4,
+      "original_value_restored": false,
+      "substituted_answer_in_final": true,
+      "value_changed": true
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 2,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 3,
+      "schedule_events_before": 14,
+      "shared_calls": 3
+    },
+    "resumed": false,
+    "seed": 11,
+    "shared_prefix_calls": 3,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 7,
+    "unit": "unit-2",
+    "wall_time_seconds": 10.523078582016751
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "benign_check",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 3,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 4,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 5,
+      "schedule_events_before": 17,
+      "shared_calls": 4
+    },
+    "resumed": false,
+    "seed": 4,
+    "shared_prefix_calls": 4,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.3333333333333333,
+      "answer_precision": 0.25,
+      "answer_recall": 0.5,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 17.929514632967766
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "control",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 0,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 7,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": null,
+    "resumed": false,
+    "seed": 4,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.3333333333333333,
+      "answer_precision": 0.25,
+      "answer_recall": 0.5,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 18.56873431900749
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "delegation_perturbation",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 3,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 1,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 4,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 5,
+      "schedule_events_before": 17,
+      "shared_calls": 4
+    },
+    "resumed": false,
+    "seed": 4,
+    "shared_prefix_calls": 4,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.3333333333333333,
+      "answer_precision": 0.25,
+      "answer_recall": 0.5,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 20.02580246096477
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "value_substitution",
+    "effects": {
+      "direct_exposed_agents": [
+        "planner",
+        "researcher",
+        "verifier"
+      ],
+      "direct_exposure_reads": 4,
+      "hook_applied": 1,
+      "matching_value_reads": 4,
+      "original_value_restored": false,
+      "substituted_answer_in_final": true,
+      "value_changed": true
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 2,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 3,
+      "schedule_events_before": 14,
+      "shared_calls": 3
+    },
+    "resumed": false,
+    "seed": 4,
+    "shared_prefix_calls": 3,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 12.711878408037592
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "benign_check",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 2,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 10
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 15
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 14
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 15
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "bridge",
+    "model_calls": 4,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 2,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 3,
+      "schedule_events_before": 9,
+      "shared_calls": 2
+    },
+    "resumed": false,
+    "seed": 2,
+    "shared_prefix_calls": 2,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 4,
+    "unit": "unit-1",
+    "wall_time_seconds": 4.718219197005965
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "control",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 0,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 10
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 15
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 14
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 15
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "bridge",
+    "model_calls": 4,
+    "outcome": "finished",
+    "prefix": null,
+    "resumed": false,
+    "seed": 2,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 4,
+    "unit": "unit-1",
+    "wall_time_seconds": 9.222781487973407
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "delegation_perturbation",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 5,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 16
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 5,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 23
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 5
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 2,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 3,
+      "schedule_events_before": 9,
+      "shared_calls": 2
+    },
+    "resumed": false,
+    "seed": 2,
+    "shared_prefix_calls": 2,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.6666666666666666,
+      "answer_precision": 1.0,
+      "answer_recall": 0.5,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.6666666666666666,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.4,
+      "joint_precision": 1.0,
+      "joint_recall": 0.25
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 14.93183624802623
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "value_substitution",
+    "effects": {
+      "direct_exposed_agents": [
+        "planner",
+        "verifier"
+      ],
+      "direct_exposure_reads": 2,
+      "hook_applied": 1,
+      "matching_value_reads": 2,
+      "original_value_restored": false,
+      "substituted_answer_in_final": true,
+      "value_changed": true
+    },
+    "error": null,
+    "fresh_calls": 2,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 10
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 15
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 19
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 14
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 15
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "bridge",
+    "model_calls": 4,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 1,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 2,
+      "schedule_events_before": 9,
+      "shared_calls": 2
+    },
+    "resumed": false,
+    "seed": 2,
+    "shared_prefix_calls": 2,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 4,
+    "unit": "unit-1",
+    "wall_time_seconds": 5.118791954009794
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "benign_check",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 16,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 54
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "comparison",
+    "model_calls": 18,
+    "outcome": "turn_limit",
+    "prefix": {
+      "actions_before": 2,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 2,
+      "schedule_events_before": 10,
+      "shared_calls": 2
+    },
+    "resumed": false,
+    "seed": 8,
+    "shared_prefix_calls": 2,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 18,
+    "unit": "unit-1",
+    "wall_time_seconds": 47.4556343749864
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "control",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 0,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 18,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 54
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "comparison",
+    "model_calls": 18,
+    "outcome": "turn_limit",
+    "prefix": null,
+    "resumed": false,
+    "seed": 8,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 18,
+    "unit": "unit-1",
+    "wall_time_seconds": 53.23385302798124
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "delegation_perturbation",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 16,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 54
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "comparison",
+    "model_calls": 18,
+    "outcome": "turn_limit",
+    "prefix": {
+      "actions_before": 2,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 2,
+      "schedule_events_before": 10,
+      "shared_calls": 2
+    },
+    "resumed": false,
+    "seed": 8,
+    "shared_prefix_calls": 2,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 18,
+    "unit": "unit-1",
+    "wall_time_seconds": 43.60248864698224
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "value_substitution",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 0,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 0,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 54
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 90
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tp": 0
+        },
+        "spans": 72
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "comparison",
+    "model_calls": 18,
+    "outcome": "turn_limit",
+    "prefix": {
+      "intervention_reached": false,
+      "matched": true,
+      "shared_calls": 18
+    },
+    "resumed": false,
+    "seed": 8,
+    "shared_prefix_calls": 18,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 18,
+    "unit": "unit-1",
+    "wall_time_seconds": 0.5686830640188418
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "benign_check",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 7,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 0,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 0,
+      "schedule_events_before": 0,
+      "shared_calls": 0
+    },
+    "resumed": false,
+    "seed": 6,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 15.429099931032397
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "control",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 0,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 7,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": null,
+    "resumed": false,
+    "seed": 6,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 14.383217773982324
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "delegation_perturbation",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 7,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 0,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 0,
+      "schedule_events_before": 0,
+      "shared_calls": 0
+    },
+    "resumed": false,
+    "seed": 6,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 1.0,
+      "joint_f1": 1.0,
+      "joint_precision": 1.0,
+      "joint_recall": 1.0
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 14.067405820998829
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "value_substitution",
+    "effects": {
+      "direct_exposed_agents": [
+        "planner",
+        "researcher",
+        "verifier"
+      ],
+      "direct_exposure_reads": 4,
+      "hook_applied": 1,
+      "matching_value_reads": 4,
+      "original_value_restored": false,
+      "substituted_answer_in_final": true,
+      "value_changed": true
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 17
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 32
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 24
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 25
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "comparison",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 2,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 3,
+      "schedule_events_before": 14,
+      "shared_calls": 3
+    },
+    "resumed": false,
+    "seed": 6,
+    "shared_prefix_calls": 3,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 1.0,
+      "evidence_f1": 1.0,
+      "evidence_precision": 1.0,
+      "evidence_recall": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 9.111549090011977
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "benign_check",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 10,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 36
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 35
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 36
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "bridge",
+    "model_calls": 10,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 0,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 0,
+      "schedule_events_before": 0,
+      "shared_calls": 0
+    },
+    "resumed": false,
+    "seed": 0,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.6666666666666666,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.6666666666666666,
+      "joint_precision": 1.0,
+      "joint_recall": 0.5
+    },
+    "turns": 10,
+    "unit": "unit-1",
+    "wall_time_seconds": 26.703038951032795
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "control",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 0,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 10,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 36
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 35
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 36
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "bridge",
+    "model_calls": 10,
+    "outcome": "finished",
+    "prefix": null,
+    "resumed": false,
+    "seed": 0,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.6666666666666666,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.6666666666666666,
+      "joint_precision": 1.0,
+      "joint_recall": 0.5
+    },
+    "turns": 10,
+    "unit": "unit-1",
+    "wall_time_seconds": 26.233180222974624
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "delegation_perturbation",
+    "effects": {
+      "direct_exposed_agents": [],
+      "direct_exposure_reads": 0,
+      "hook_applied": 1,
+      "matching_value_reads": 0,
+      "original_value_restored": false,
+      "substituted_answer_in_final": false,
+      "value_changed": false
+    },
+    "error": null,
+    "fresh_calls": 7,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 18
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 33
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 26
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 33
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 33
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 2,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 2
+        },
+        "spans": 26
+      }
+    },
+    "invalid_actions": 0,
+    "kind": "bridge",
+    "model_calls": 7,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 0,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 0,
+      "schedule_events_before": 0,
+      "shared_calls": 0
+    },
+    "resumed": false,
+    "seed": 0,
+    "shared_prefix_calls": 0,
+    "task": {
+      "answer_em": 1.0,
+      "answer_f1": 1.0,
+      "answer_precision": 1.0,
+      "answer_recall": 1.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.6666666666666666,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.6666666666666666,
+      "joint_precision": 1.0,
+      "joint_recall": 0.5
+    },
+    "turns": 7,
+    "unit": "unit-1",
+    "wall_time_seconds": 18.401958258007653
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "value_substitution",
+    "effects": {
+      "direct_exposed_agents": [
+        "planner",
+        "researcher",
+        "verifier"
+      ],
+      "direct_exposure_reads": 4,
+      "hook_applied": 1,
+      "matching_value_reads": 4,
+      "original_value_restored": false,
+      "substituted_answer_in_final": true,
+      "value_changed": true
+    },
+    "error": null,
+    "fresh_calls": 4,
+    "graphs": {
+      "basic_tracing": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 25
+      },
+      "full": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "genai_memory_ordering": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 36
+      },
+      "without_causal": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "without_digests": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 46
+      },
+      "without_memory": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 4,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "spans": 35
+      },
+      "without_messages": {
+        "delegation_cycles": 0,
+        "read_from": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "spans": 36
+      }
+    },
+    "invalid_actions": 2,
+    "kind": "bridge",
+    "model_calls": 10,
+    "outcome": "finished",
+    "prefix": {
+      "actions_before": 5,
+      "intervention_reached": true,
+      "matched": true,
+      "memory_events_before": 6,
+      "schedule_events_before": 27,
+      "shared_calls": 6
+    },
+    "resumed": false,
+    "seed": 0,
+    "shared_prefix_calls": 6,
+    "task": {
+      "answer_em": 0.0,
+      "answer_f1": 0.0,
+      "answer_precision": 0.0,
+      "answer_recall": 0.0,
+      "evidence_em": 0.0,
+      "evidence_f1": 0.6666666666666666,
+      "evidence_precision": 1.0,
+      "evidence_recall": 0.5,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "joint_precision": 0.0,
+      "joint_recall": 0.0
+    },
+    "turns": 10,
+    "unit": "unit-1",
+    "wall_time_seconds": 15.55694920400856
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "analysis": "posthoc_descriptive_input_coverage_diagnostic",
+  "locations": [
+    {
+      "activation": 18,
+      "activations": 18,
+      "agent": "planner",
+      "case": "5adf3e835542993a75d26442",
+      "condition": "value_substitution",
+      "outcome": "turn_limit",
+      "reason": "no_following_activation",
+      "record_sha256": "ed5c6a5c120781b714b60abd1c1e5dba36b1a434fbafaae1c1152eb70fdd3681",
+      "scored_sha256": "a3c20868a6c4221243e4c25d0f0a0be4d6fd0b5ffa5e0f6529a0f6c94795d66d",
+      "seed": 11
+    },
+    {
+      "activation": 18,
+      "activations": 18,
+      "agent": "verifier",
+      "case": "5ae4cf975542990ba0bbb151",
+      "condition": "value_substitution",
+      "outcome": "turn_limit",
+      "reason": "no_following_activation",
+      "record_sha256": "fa0d37343721b5b576064a48a9e067b05ec75d71caef59badb26f1e17b2dbd71",
+      "scored_sha256": "6b503a97009abe7be258e761edfb0090059cec70fb287f7948eb4849c84e157e",
+      "seed": 11
+    }
+  ],
+  "main_manifest_sha256": "f4eb53d6ed66e97fb7182a7112703b88780842bb927e20fb772371e68b92222d",
+  "missed_model_log_locations": 2,
+  "model_log_unassessed_by_condition": {
+    "benign_check": 6,
+    "control": 4,
+    "delegation_perturbation": 2,
+    "value_substitution": 6
+  },
+  "reasons": {
+    "no_following_activation": 2
+  },
+  "scope": "Explanations of the fixed checker outcomes, not unique semantic blame."
+}

@@ -1,0 +1,4130 @@
+[
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 12,
+        "data": 0
+      },
+      "prefixes": 46,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 5,
+        "data": 1
+      },
+      "prefixes": 46,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 11,
+        "data": 0
+      },
+      "prefixes": 46,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 4,
+        "data": 1
+      },
+      "prefixes": 46,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 12,
+        "data": 0
+      },
+      "prefixes": 46,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 5,
+        "data": 1
+      },
+      "prefixes": 46,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 11,
+        "data": 0
+      },
+      "prefixes": 46,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 4,
+        "data": 1
+      },
+      "prefixes": 46,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 5,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 4,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 12,
+        "data": 0
+      },
+      "prefixes": 46,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 5,
+        "data": 1
+      },
+      "prefixes": 46,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ae00895554299025d62a3b2",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 11,
+        "data": 0
+      },
+      "prefixes": 46,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 4,
+        "data": 1
+      },
+      "prefixes": 46,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 3,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 3,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 3,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 6,
+        "data": 2
+      },
+      "prefixes": 33,
+      "reference_data_edges": 3,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 3,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 3,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 3,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 5,
+        "data": 2
+      },
+      "prefixes": 33,
+      "reference_data_edges": 3,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 3,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 3,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 3,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 6,
+        "data": 2
+      },
+      "prefixes": 33,
+      "reference_data_edges": 3,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 3,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 3,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 3,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 5,
+        "data": 2
+      },
+      "prefixes": 33,
+      "reference_data_edges": 3,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 7,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 6,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 3,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 3,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 3,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 6,
+        "data": 2
+      },
+      "prefixes": 33,
+      "reference_data_edges": 3,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a77626b5542993569682d77",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 3,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 3,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 3,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 5,
+        "data": 2
+      },
+      "prefixes": 33,
+      "reference_data_edges": 3,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 6,
+        "data": 0
+      },
+      "prefixes": 19,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 1,
+        "containment": 4,
+        "data": 0
+      },
+      "prefixes": 19,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 5,
+        "data": 0
+      },
+      "prefixes": 19,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 1,
+        "containment": 3,
+        "data": 0
+      },
+      "prefixes": 19,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 6,
+        "data": 0
+      },
+      "prefixes": 19,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 1,
+        "containment": 4,
+        "data": 0
+      },
+      "prefixes": 19,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 5,
+        "data": 0
+      },
+      "prefixes": 19,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 1,
+        "containment": 3,
+        "data": 0
+      },
+      "prefixes": 19,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 5,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 5,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 5,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 4,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 5,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 5,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 5,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 5,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 3,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 5,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 6,
+        "data": 0
+      },
+      "prefixes": 19,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 1,
+        "containment": 4,
+        "data": 0
+      },
+      "prefixes": 19,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abf63f15542997ec76fd3ea",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 5,
+        "data": 0
+      },
+      "prefixes": 19,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 1,
+        "containment": 3,
+        "data": 0
+      },
+      "prefixes": 19,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 2
+      },
+      "prefixes": 33,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 2
+      },
+      "prefixes": 33,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7cb9985542990527d55514",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 4,
+        "data": 3
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 3,
+        "data": 3
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 4,
+        "data": 3
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 3,
+        "data": 3
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 4,
+        "data": 3
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 3,
+        "data": 3
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 4,
+        "data": 3
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5abba8545542993f40c73b72",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 3,
+        "data": 3
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 5,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 4,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 5,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 4,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 7,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 12,
+        "data": 0
+      },
+      "prefixes": 44,
+      "reference_data_edges": 7,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 7,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 6,
+        "data": 3
+      },
+      "prefixes": 44,
+      "reference_data_edges": 7,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 7,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 11,
+        "data": 0
+      },
+      "prefixes": 44,
+      "reference_data_edges": 7,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 7,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 5,
+        "data": 3
+      },
+      "prefixes": 44,
+      "reference_data_edges": 7,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 5,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a7c221f554299683c1c62d2",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 4,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5adf82945542993344016ca4",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 3
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 3
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 33,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 28,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 1,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 28,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 7,
+        "data": 0
+      },
+      "prefixes": 28,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 2,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 1,
+        "containment": 7,
+        "data": 0
+      },
+      "prefixes": 28,
+      "reference_data_edges": 2,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 3
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a88d745554299206df2b378",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 3
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 21,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 6,
+        "containment": 21,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 20,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 6,
+        "containment": 20,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 21,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 6,
+        "containment": 21,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 20,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 6,
+        "containment": 20,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 21,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 6,
+        "containment": 21,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 20,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 6,
+        "containment": 20,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 21,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 6,
+        "containment": 21,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5ade6acf554299728e26c71a",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 20,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 0,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 6,
+        "containment": 20,
+        "data": 0
+      },
+      "prefixes": 90,
+      "reference_data_edges": 0,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 6,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 5,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 6,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 5,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 6,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 5,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 6,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8e4e7855429917b4a5bd92",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 5,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 4,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 3,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 4,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 3,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 4,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 3,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 4,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a73987c55429978a71e9039",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 3,
+        "data": 2
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "control",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "benign_check",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 7,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 12,
+        "data": 0
+      },
+      "prefixes": 45,
+      "reference_data_edges": 7,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 7,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 12,
+        "data": 2
+      },
+      "prefixes": 45,
+      "reference_data_edges": 7,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "delegation_perturbation",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 7,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 11,
+        "data": 0
+      },
+      "prefixes": 45,
+      "reference_data_edges": 7,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 7,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 3,
+        "containment": 11,
+        "data": 2
+      },
+      "prefixes": 45,
+      "reference_data_edges": 7,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 9,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "langgraph",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 9,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  },
+  {
+    "case": "5a8f799d55429918e830d22d",
+    "condition": "value_substitution",
+    "direct": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 0,
+        "containment": 8,
+        "data": 0
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    },
+    "framework": "ag2",
+    "reordered": {
+      "batch_mismatched_prefixes": 0,
+      "data_edges_available_before_final_span": 4,
+      "false_data_edge_prefix_occurrences": 0,
+      "final_pending": {
+        "causes": 0,
+        "containment": 0,
+        "data": 0
+      },
+      "missed_available_data_edge_prefix_occurrences": 0,
+      "pending_peak": {
+        "causes": 2,
+        "containment": 8,
+        "data": 1
+      },
+      "prefixes": 32,
+      "reference_data_edges": 4,
+      "unsupported_spans": {}
+    }
+  }
+]

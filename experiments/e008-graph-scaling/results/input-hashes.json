@@ -1,0 +1,242 @@
+[
+  {
+    "seed": 0,
+    "sha256": "564067484ca8a0c1654372b18ed148414b8d7fdd41ab4b1fcaa80bb673e160d5",
+    "turns": 20
+  },
+  {
+    "seed": 0,
+    "sha256": "9b41b80bf84e06cdfd108a8bcb7a983929e139cd16bdfdc89274e55fea2c1631",
+    "turns": 2000
+  },
+  {
+    "seed": 0,
+    "sha256": "136f56b07f9ec3eac3ee06580b4a4c87429b43c2b2af20e48845f5b1dd637f15",
+    "turns": 20000
+  },
+  {
+    "seed": 0,
+    "sha256": "dd75925ecdf58fc9c9d4b8d70d3abe3abc7a63bef10655f432455a576961085f",
+    "turns": 200
+  },
+  {
+    "seed": 1,
+    "sha256": "be349350c0e0b50e90c6b48fa18474870a6e878b5e8dd6010e4c1cafe541c85d",
+    "turns": 20
+  },
+  {
+    "seed": 1,
+    "sha256": "c384f7612f0d62cc35eeca187a6860cd6a65ceef8e3c66bbfc944e743fed2199",
+    "turns": 20000
+  },
+  {
+    "seed": 1,
+    "sha256": "20bfbc7c628191f1125f4a4ede87222b897fd5b7eb0c73a4f4590451d05cdf1e",
+    "turns": 200
+  },
+  {
+    "seed": 1,
+    "sha256": "ba15a47d9c5b88ecb73c544bf0e5b12001c8ea3566dd23ad30d0afff0790317e",
+    "turns": 2000
+  },
+  {
+    "seed": 2,
+    "sha256": "0b4e4d1e1dc90a6102f06c8e7513d7fd1d140519a460481189af9c4cfb28e3e1",
+    "turns": 20000
+  },
+  {
+    "seed": 2,
+    "sha256": "76643f41c13149d4f5c5186dfd6aac0a8cc15f86502e28034f3a9c048b6b94e0",
+    "turns": 20
+  },
+  {
+    "seed": 2,
+    "sha256": "31dcda9af50189eca052ce5325268a8d16797d78b1ee1cb8ebd50bfdae9bede7",
+    "turns": 2000
+  },
+  {
+    "seed": 2,
+    "sha256": "fc0cf47c9aab79e6f72a7b59241a8a7010c9d3019bc4df44fce0325b0a599ae1",
+    "turns": 200
+  },
+  {
+    "seed": 3,
+    "sha256": "f23c14f30e0e48fdc95ea5ba1f488eee0a75ab45afd0e6c0c454bffde8114ec7",
+    "turns": 20
+  },
+  {
+    "seed": 3,
+    "sha256": "ad6b216a0523cbd092b4c06b6a6c99a33a9e42dd1b5b93bda7db6ead9bcb799b",
+    "turns": 200
+  },
+  {
+    "seed": 3,
+    "sha256": "cf871b08fd7ca4f3176cf9794f5acb186129fc51833a1593d1d063583007ef1d",
+    "turns": 2000
+  },
+  {
+    "seed": 3,
+    "sha256": "0ce037c4eb92220d24671f2e18db09b959f6b6995acb78662465d9f460c2b76e",
+    "turns": 20000
+  },
+  {
+    "seed": 4,
+    "sha256": "e171239e446718eb9522181d83025146c7a5c4527be3253570a56dffd4ba46b6",
+    "turns": 2000
+  },
+  {
+    "seed": 4,
+    "sha256": "af324ce4a8a37c8f3627e9054521d05fda807e5e0263b3341863f4190057fb8e",
+    "turns": 20000
+  },
+  {
+    "seed": 4,
+    "sha256": "b08ac05d8b14b0106cc133335456886c16dd517a56042c57fdfd8a90e1bf3c8f",
+    "turns": 20
+  },
+  {
+    "seed": 4,
+    "sha256": "67970e6ff0a457ad197d99fe1023cd35761f83f35d55b630e5e02c135caff4e9",
+    "turns": 200
+  },
+  {
+    "seed": 5,
+    "sha256": "d8ffffc3d921c993e34155c2e941a35ec72abe8f1002a94268c0b37d1b693ff3",
+    "turns": 20000
+  },
+  {
+    "seed": 5,
+    "sha256": "75a9c93265cb8903b23c934233cb7e03b236282599b2232c52742104f2536621",
+    "turns": 20
+  },
+  {
+    "seed": 5,
+    "sha256": "e1a36a9865baa9737dbc2ec04dd077c94d6b41d3e2e3ec256797a7d6de3d37ab",
+    "turns": 200
+  },
+  {
+    "seed": 5,
+    "sha256": "3206a137be66e55c73939364550a992e2aaf24122ae2f6a86871bb4496826f05",
+    "turns": 2000
+  },
+  {
+    "seed": 6,
+    "sha256": "3c4943882f43cbfff29a4f91b5092a11f3739c702d215cfe15180e42b1f8210a",
+    "turns": 20000
+  },
+  {
+    "seed": 6,
+    "sha256": "4cc5d04fed7c8f135357c067c66a8f7bbdd39c76aba56411b2bfcba93992872f",
+    "turns": 200
+  },
+  {
+    "seed": 6,
+    "sha256": "7d0a395cc5813425830667d0870dfab8bebd9a5f755099d10e6c7f3e2ec96dc4",
+    "turns": 2000
+  },
+  {
+    "seed": 6,
+    "sha256": "2529d5e717931fd68bd3d1b650410b767888c7e3a0689e771e7275b037f8c857",
+    "turns": 20
+  },
+  {
+    "seed": 7,
+    "sha256": "d39d18a83d050c02bd09d1b23594b6ac16f0b50ad46e89fe3386f9a6feb6abd6",
+    "turns": 2000
+  },
+  {
+    "seed": 7,
+    "sha256": "043dcb6624a9470d571dd20e9bdffafc0695fcd755854efec55c2271d1b91abb",
+    "turns": 20
+  },
+  {
+    "seed": 7,
+    "sha256": "227c30a35a9f92a4099a50ed1308e32dcb6995d29af58c21660d38c5c36fd61b",
+    "turns": 20000
+  },
+  {
+    "seed": 7,
+    "sha256": "d35a3cf4353e076fa00d1b63b1d6501e051cff610478f9303bdc861a7ad65672",
+    "turns": 200
+  },
+  {
+    "seed": 8,
+    "sha256": "258fdf13ad66645a391020ca1a4b6b8d7fcc5a9c7184418c7cc9cc2366ac5338",
+    "turns": 2000
+  },
+  {
+    "seed": 8,
+    "sha256": "3f41d69b6f3aa4bd168adc228410fadb8d2924073ea411429dad20a14688e1f5",
+    "turns": 200
+  },
+  {
+    "seed": 8,
+    "sha256": "996058410e8e07859577ca50b6c14ca329ffdee8d79caac76d6fd9992f5a8c73",
+    "turns": 20000
+  },
+  {
+    "seed": 8,
+    "sha256": "d9f123a0f50bd74c25a78024d98a5e8305f5da4c304e83f84fd118cd935ab6e8",
+    "turns": 20
+  },
+  {
+    "seed": 9,
+    "sha256": "3e628cefdbbc4bba21c5edd05ea216f8cc3ff985bcc1076024286ad2b659f125",
+    "turns": 20000
+  },
+  {
+    "seed": 9,
+    "sha256": "79c1784657733b3c62733369ca12275e3cb52fda4b945f7fa552f25b635d1b1f",
+    "turns": 20
+  },
+  {
+    "seed": 9,
+    "sha256": "c48ed8d869f919292842ce3d4f9f413bee02350804ca546cd40fbec36cff05e8",
+    "turns": 2000
+  },
+  {
+    "seed": 9,
+    "sha256": "12a16c26742e279767c65c8a42abeab2622fffd82c36c21b8f90a3c0a95eef01",
+    "turns": 200
+  },
+  {
+    "seed": 10,
+    "sha256": "16a3581087de8dc4c267318ea47a73fce005f0358e6b4e5ae76d1dffea5b3656",
+    "turns": 20
+  },
+  {
+    "seed": 10,
+    "sha256": "80129ef3211511f16291186d1618ee98518421de6bb27064f54f5a4af7a0569d",
+    "turns": 200
+  },
+  {
+    "seed": 10,
+    "sha256": "6274f55fe2649b0862bc0103bcd5efb1546be421441f9c32e1680394102b1a99",
+    "turns": 20000
+  },
+  {
+    "seed": 10,
+    "sha256": "fb44a6e583982564da76898bbf3b49d087ed00f7f6af6ffae3a40567568f16b9",
+    "turns": 2000
+  },
+  {
+    "seed": 11,
+    "sha256": "836999eafc90cff4bc6962b6a01a23382856c57f5d9a4adcbb139194635a2508",
+    "turns": 2000
+  },
+  {
+    "seed": 11,
+    "sha256": "c6d453336ca7c49213a0afe82ba667dc4243d6d1e15771d6a6f9b26a1dced437",
+    "turns": 20
+  },
+  {
+    "seed": 11,
+    "sha256": "f0afd9ee5d8de5af95bc79e10db45a0acad781d589ee19649f79509f83a077a8",
+    "turns": 200
+  },
+  {
+    "seed": 11,
+    "sha256": "175874b0d0b91d248deab18d7009c714b2059e420294a131dae88d41d420e625",
+    "turns": 20000
+  }
+]

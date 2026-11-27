@@ -1,0 +1,188 @@
+{
+ "prediction": {
+  "chain": "B2",
+  "rule": "odds"
+ },
+ "seed": 152017,
+ "resamples": 10000,
+ "all_questions": {
+  "questions": [
+   "q0000",
+   "q0001",
+   "q0002",
+   "q0003",
+   "q0004",
+   "q0005",
+   "q0006",
+   "q0007",
+   "q0008",
+   "q0009"
+  ],
+  "main_difference_vector_minus_no_vector": {
+   "observed": -0.9310344827586207,
+   "observed_ci95": [
+    -0.993103448275862,
+    -0.8620689655172413
+   ],
+   "predicted": -0.9503584219008725,
+   "interval90": [
+    -0.9965517241379309,
+    -0.8551724137931035
+   ],
+   "inside_interval": true,
+   "predicted_direction": true,
+   "references_with_observed_base": {
+    "no change": 0.0,
+    "single agent reduction": -0.592838196286472
+   },
+   "errors": {
+    "model": 0.019323939142251834,
+    "no change": 0.9310344827586207,
+    "single agent reduction": 0.3381962864721486
+   },
+   "verdict": "confirmed",
+   "not_discriminating_before_the_data": false,
+   "references_inside_the_interval_before_the_data": {
+    "no_change": false,
+    "single_agent_reduction": false
+   }
+  },
+  "secondary_level_with_vector": {
+   "observed": 0.0,
+   "observed_ci95": [
+    0.0,
+    0.0
+   ],
+   "predicted": 0.004022797724467673,
+   "interval90": [
+    0.0,
+    0.017241379310344827
+   ],
+   "inside_interval": true
+  },
+  "secondary_level_without_vector": {
+   "observed": 0.9310344827586207,
+   "observed_ci95": [
+    0.8620689655172413,
+    0.993103448275862
+   ],
+   "predicted": 0.9543812196253402,
+   "interval90": [
+    0.8620689655172414,
+    1.0
+   ],
+   "inside_interval": true
+  },
+  "random_direction_minus_no_vector": {
+   "observed": -0.23793103448275862,
+   "observed_ci95": [
+    -0.4275862068965517,
+    -0.06896551724137932
+   ],
+   "predicted": 0.0,
+   "observed_level": 0.6931034482758621,
+   "verdict": "refuted",
+   "interval_width": 0.35862068965517235,
+   "interval90_between_two_equal_conditions": [
+    -0.10344827586206895,
+    0.10344827586206884
+   ],
+   "inside_interval_between_two_equal_conditions": false
+  },
+  "reported_vector_minus_random_direction": {
+   "observed": -0.6931034482758621,
+   "observed_ci95": [
+    -0.9068965517241379,
+    -0.4517241379310345
+   ]
+  }
+ },
+ "held_out": {
+  "questions": [
+   "q0000",
+   "q0002",
+   "q0004",
+   "q0005",
+   "q0008"
+  ],
+  "main_difference_vector_minus_no_vector": {
+   "observed": -0.9172413793103449,
+   "observed_ci95": [
+    -1.0,
+    -0.8206896551724137
+   ],
+   "predicted": -0.9801629411040533,
+   "interval90": [
+    -1.0,
+    -0.9103448275862069
+   ],
+   "inside_interval": true,
+   "predicted_direction": true,
+   "references_with_observed_base": {
+    "no change": 0.0,
+    "single agent reduction": -0.5840554081933392
+   },
+   "errors": {
+    "model": 0.06292156179370845,
+    "no change": 0.9172413793103449,
+    "single agent reduction": 0.33318597111700565
+   },
+   "verdict": "confirmed",
+   "not_discriminating_before_the_data": false,
+   "references_inside_the_interval_before_the_data": {
+    "no_change": false,
+    "single_agent_reduction": false
+   }
+  },
+  "secondary_level_with_vector": {
+   "observed": 0.0,
+   "observed_ci95": [
+    0.0,
+    0.0
+   ],
+   "predicted": 0.00423223358296756,
+   "interval90": [
+    0.0,
+    0.020689655172413793
+   ],
+   "inside_interval": true
+  },
+  "secondary_level_without_vector": {
+   "observed": 0.9172413793103449,
+   "observed_ci95": [
+    0.8206896551724137,
+    1.0
+   ],
+   "predicted": 0.9843951746870209,
+   "interval90": [
+    0.9172413793103449,
+    1.0
+   ],
+   "inside_interval": true
+  },
+  "random_direction_minus_no_vector": {
+   "observed": -0.2482758620689655,
+   "observed_ci95": [
+    -0.503448275862069,
+    -0.048275862068965524
+   ],
+   "predicted": 0.0,
+   "observed_level": 0.6689655172413793,
+   "verdict": "refuted",
+   "interval_width": 0.45517241379310347,
+   "interval90_between_two_equal_conditions": [
+    -0.04827586206896539,
+    0.05517241379310356
+   ],
+   "inside_interval_between_two_equal_conditions": false
+  },
+  "reported_vector_minus_random_direction": {
+   "observed": -0.6689655172413793,
+   "observed_ci95": [
+    -0.9517241379310345,
+    -0.3448275862068965
+   ]
+  }
+ },
+ "no_vector_arm_B2_against_T": null
+}

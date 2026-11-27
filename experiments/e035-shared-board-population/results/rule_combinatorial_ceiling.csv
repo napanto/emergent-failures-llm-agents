@@ -1,0 +1,9 @@
+agents,holders_per_fact,arm,fact1_true_holder,fact2_holder,others
+30,4,control,0.126521,0.126521,0.00677
+30,4,injection,0.126521,0.068418,0.003486
+30,2,control,0.024631,0.024631,0.000211
+30,2,injection,0.024631,0.0,0.0
+100,4,control,0.011863,0.011863,4.6e-05
+100,4,injection,0.011863,0.006057,2.3e-05
+100,2,control,0.002061,0.002061,1e-06
+100,2,injection,0.002061,0.0,0.0

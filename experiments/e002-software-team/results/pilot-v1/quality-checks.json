@@ -1,0 +1,34 @@
+[
+  {
+    "backend_completions_available": true,
+    "effects_identical": true,
+    "graphs_identical": true,
+    "same_unit": false,
+    "unit": "unit-1",
+    "workers": 2
+  },
+  {
+    "backend_completions_available": true,
+    "effects_identical": true,
+    "graphs_identical": true,
+    "same_unit": true,
+    "unit": "unit-2",
+    "workers": 2
+  },
+  {
+    "backend_completions_available": true,
+    "effects_identical": true,
+    "graphs_identical": true,
+    "same_unit": true,
+    "unit": "unit-1",
+    "workers": 4
+  },
+  {
+    "backend_completions_available": true,
+    "effects_identical": true,
+    "graphs_identical": true,
+    "same_unit": false,
+    "unit": "unit-2",
+    "workers": 4
+  }
+]

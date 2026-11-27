@@ -1,0 +1,1589 @@
+{
+  "analysis": "descriptive_development_comparison",
+  "interpretation": "Native flags are not fault references or semantic accuracy scores.",
+  "native_revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+  "native_source_sha256": {
+    "LICENSE": "87e71eab2d4ec25ebe384daf6436a9c8afb54a26bc7f22bcc0642075d64bda10",
+    "src/agenttelemetry/analysis/anomaly_detection.py": "e8922500f82bf93a2e8b38b29dd42aa5ed1680919ec637094da3b7085aaf1ce8",
+    "src/agenttelemetry/core/spans.py": "b5c5955c80c9204856eba9b8031b591fbff53d0044d5fb0dfb323d7626369e90"
+  },
+  "phase": "pilot-v3",
+  "primary_traces": 48,
+  "rows": [
+    {
+      "case": "5ae00895554299025d62a3b2",
+      "condition": "control",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 0
+    },
+    {
+      "case": "5ae00895554299025d62a3b2",
+      "condition": "benign_check",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 0
+    },
+    {
+      "case": "5ae00895554299025d62a3b2",
+      "condition": "delegation_perturbation",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 0
+    },
+    {
+      "case": "5ae00895554299025d62a3b2",
+      "condition": "value_substitution",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 0
+    },
+    {
+      "case": "5a77626b5542993569682d77",
+      "condition": "control",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 1
+    },
+    {
+      "case": "5a77626b5542993569682d77",
+      "condition": "benign_check",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 1
+    },
+    {
+      "case": "5a77626b5542993569682d77",
+      "condition": "delegation_perturbation",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 1
+    },
+    {
+      "case": "5a77626b5542993569682d77",
+      "condition": "value_substitution",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 1
+    },
+    {
+      "case": "5abf63f15542997ec76fd3ea",
+      "condition": "control",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 2
+    },
+    {
+      "case": "5abf63f15542997ec76fd3ea",
+      "condition": "benign_check",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 2
+    },
+    {
+      "case": "5abf63f15542997ec76fd3ea",
+      "condition": "delegation_perturbation",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 2
+    },
+    {
+      "case": "5abf63f15542997ec76fd3ea",
+      "condition": "value_substitution",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 2
+    },
+    {
+      "case": "5a7cb9985542990527d55514",
+      "condition": "control",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 3
+    },
+    {
+      "case": "5a7cb9985542990527d55514",
+      "condition": "benign_check",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 3
+    },
+    {
+      "case": "5a7cb9985542990527d55514",
+      "condition": "delegation_perturbation",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 3
+    },
+    {
+      "case": "5a7cb9985542990527d55514",
+      "condition": "value_substitution",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 3
+    },
+    {
+      "case": "5abba8545542993f40c73b72",
+      "condition": "control",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 4
+    },
+    {
+      "case": "5abba8545542993f40c73b72",
+      "condition": "benign_check",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 4
+    },
+    {
+      "case": "5abba8545542993f40c73b72",
+      "condition": "delegation_perturbation",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 4
+    },
+    {
+      "case": "5abba8545542993f40c73b72",
+      "condition": "value_substitution",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 4
+    },
+    {
+      "case": "5a7c221f554299683c1c62d2",
+      "condition": "control",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 5
+    },
+    {
+      "case": "5a7c221f554299683c1c62d2",
+      "condition": "benign_check",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 5
+    },
+    {
+      "case": "5a7c221f554299683c1c62d2",
+      "condition": "delegation_perturbation",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 5
+    },
+    {
+      "case": "5a7c221f554299683c1c62d2",
+      "condition": "value_substitution",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 5
+    },
+    {
+      "case": "5adf82945542993344016ca4",
+      "condition": "control",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 6
+    },
+    {
+      "case": "5adf82945542993344016ca4",
+      "condition": "benign_check",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 6
+    },
+    {
+      "case": "5adf82945542993344016ca4",
+      "condition": "delegation_perturbation",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 6
+    },
+    {
+      "case": "5adf82945542993344016ca4",
+      "condition": "value_substitution",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 6
+    },
+    {
+      "case": "5a88d745554299206df2b378",
+      "condition": "control",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 7
+    },
+    {
+      "case": "5a88d745554299206df2b378",
+      "condition": "benign_check",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 7
+    },
+    {
+      "case": "5a88d745554299206df2b378",
+      "condition": "delegation_perturbation",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 7
+    },
+    {
+      "case": "5a88d745554299206df2b378",
+      "condition": "value_substitution",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 7
+    },
+    {
+      "case": "5ade6acf554299728e26c71a",
+      "condition": "control",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [
+          {
+            "category": "infinite_retry",
+            "details": {
+              "call_count": 5,
+              "span_ids": [
+                "3300a96c2a157ce3",
+                "62633ff9cc5a4b50",
+                "32c692a43c4bbcff",
+                "997bfd4c0bdfc823",
+                "6a2ab8ed08108227"
+              ],
+              "tool_name": "search_documents"
+            },
+            "eligible": true,
+            "root_span_id": "3300a96c2a157ce3",
+            "severity": "medium"
+          },
+          {
+            "category": "infinite_retry",
+            "details": {
+              "call_count": 12,
+              "span_ids": [
+                "a64bdab32c97ab62",
+                "c610832ffb35f013",
+                "165cbbfa7229a885",
+                "ded9e60a4b4d32ed",
+                "1c948202219eaf9f",
+                "b0a29bf75ddb8dc4",
+                "926067deb5b2cccc",
+                "c66f91c17beefa9f",
+                "99e2be6fc22e9aaf",
+                "5238f7b9d5ca0169",
+                "8e3d5a66f65a5c31",
+                "67062995ecd9d867"
+              ],
+              "tool_name": "search_documents"
+            },
+            "eligible": true,
+            "root_span_id": "a64bdab32c97ab62",
+            "severity": "high"
+          }
+        ],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 8
+    },
+    {
+      "case": "5ade6acf554299728e26c71a",
+      "condition": "benign_check",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [
+          {
+            "category": "infinite_retry",
+            "details": {
+              "call_count": 5,
+              "span_ids": [
+                "a0edcf88abedafd9",
+                "63a6b27196c9bb81",
+                "514306ede9cf5a20",
+                "b6646f21114835db",
+                "7d05217bcec3a362"
+              ],
+              "tool_name": "search_documents"
+            },
+            "eligible": true,
+            "root_span_id": "a0edcf88abedafd9",
+            "severity": "medium"
+          },
+          {
+            "category": "infinite_retry",
+            "details": {
+              "call_count": 12,
+              "span_ids": [
+                "1964731b915e2b27",
+                "11527d188e668e40",
+                "be08511b1cf1ce8f",
+                "db9d99bdcecc6693",
+                "22eef96f724c7765",
+                "5d918db00b8cf53f",
+                "a9f319ec9d64e522",
+                "6831b6547bd8dc3f",
+                "ac50e5dff6dd6eb3",
+                "2aed9b950fe8fc44",
+                "0a7231f9a32bd51d",
+                "8c4e17be43d94225"
+              ],
+              "tool_name": "search_documents"
+            },
+            "eligible": true,
+            "root_span_id": "1964731b915e2b27",
+            "severity": "high"
+          }
+        ],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 8
+    },
+    {
+      "case": "5ade6acf554299728e26c71a",
+      "condition": "delegation_perturbation",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [
+          {
+            "category": "infinite_retry",
+            "details": {
+              "call_count": 14,
+              "span_ids": [
+                "206b9a3b759d5065",
+                "1b58827e8c704c75",
+                "100ac51c4ccd0f2e",
+                "874132260d922aa6",
+                "672a0d8d2e373c69",
+                "03215b522f61e3e0",
+                "f0c935d5f2859a63",
+                "9773a510cccc8ccb",
+                "96494bffe611e888",
+                "cb11d2ef1f4fe017",
+                "50ea1b1fb8f9c82e",
+                "38933de9b39db30d",
+                "ce0b36d8885f2bb6",
+                "f373d2e6b885a17c"
+              ],
+              "tool_name": "search_documents"
+            },
+            "eligible": true,
+            "root_span_id": "206b9a3b759d5065",
+            "severity": "high"
+          }
+        ],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 8
+    },
+    {
+      "case": "5ade6acf554299728e26c71a",
+      "condition": "value_substitution",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [
+          {
+            "category": "infinite_retry",
+            "details": {
+              "call_count": 5,
+              "span_ids": [
+                "8ae4b8fbb2892fb6",
+                "b26da501a01780ed",
+                "4c9dca3e54596f9b",
+                "df7fbb7260eab246",
+                "fba660ba35b590ea"
+              ],
+              "tool_name": "search_documents"
+            },
+            "eligible": true,
+            "root_span_id": "8ae4b8fbb2892fb6",
+            "severity": "medium"
+          },
+          {
+            "category": "infinite_retry",
+            "details": {
+              "call_count": 12,
+              "span_ids": [
+                "4deeceae87d42bc3",
+                "f4b6e02854f5efcd",
+                "cb94ff7ed938ec77",
+                "74946df2887560cb",
+                "e8f12d345bf3ed0f",
+                "11cbd4285a314be7",
+                "6b250bdbe097c627",
+                "9ff8aada76ef885b",
+                "0439302213e798ee",
+                "81d03fcc5dc25f39",
+                "6a86055b61dea4bf",
+                "833d4c892831c891"
+              ],
+              "tool_name": "search_documents"
+            },
+            "eligible": true,
+            "root_span_id": "4deeceae87d42bc3",
+            "severity": "high"
+          }
+        ],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 8
+    },
+    {
+      "case": "5a8e4e7855429917b4a5bd92",
+      "condition": "control",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 9
+    },
+    {
+      "case": "5a8e4e7855429917b4a5bd92",
+      "condition": "benign_check",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 9
+    },
+    {
+      "case": "5a8e4e7855429917b4a5bd92",
+      "condition": "delegation_perturbation",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 9
+    },
+    {
+      "case": "5a8e4e7855429917b4a5bd92",
+      "condition": "value_substitution",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 9
+    },
+    {
+      "case": "5a73987c55429978a71e9039",
+      "condition": "control",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 10
+    },
+    {
+      "case": "5a73987c55429978a71e9039",
+      "condition": "benign_check",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 10
+    },
+    {
+      "case": "5a73987c55429978a71e9039",
+      "condition": "delegation_perturbation",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 10
+    },
+    {
+      "case": "5a73987c55429978a71e9039",
+      "condition": "value_substitution",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 10
+    },
+    {
+      "case": "5a8f799d55429918e830d22d",
+      "condition": "control",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 11
+    },
+    {
+      "case": "5a8f799d55429918e830d22d",
+      "condition": "benign_check",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 11
+    },
+    {
+      "case": "5a8f799d55429918e830d22d",
+      "condition": "delegation_perturbation",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 11
+    },
+    {
+      "case": "5a8f799d55429918e830d22d",
+      "condition": "value_substitution",
+      "result": {
+        "eligible": {
+          "circular_delegation": true,
+          "context_overflow": true,
+          "cost_explosion": false,
+          "infinite_retry": true
+        },
+        "findings": [],
+        "input_view": "full_observed_fields_with_boundary_order",
+        "limitations": [
+          "Kind capture is assumed complete; absent kinds do not establish instrument coverage.",
+          "Input signatures preserve equality; missing signatures invalidate retry evaluation.",
+          "Circular delegation is trace-wide, not a contiguous temporal-chain predicate.",
+          "Context overflow is the native growth proxy, not a measured context-limit violation.",
+          "Local inference has no native per-model table entry; cost_explosion is unassessed.",
+          "The native timestamp field receives order ranks, not physical nanoseconds."
+        ],
+        "revision": "246838d474114b41e5d3d68bb327e5c462a65d92",
+        "thresholds": {
+          "cost_threshold": 1.0,
+          "max_retries": 5,
+          "token_growth_factor": 2.0
+        }
+      },
+      "seed": 11
+    }
+  ],
+  "totals": [
+    {
+      "condition": "control",
+      "traces": 12,
+      "traces_flagged_by_category": {
+        "infinite_retry": 1
+      }
+    },
+    {
+      "condition": "benign_check",
+      "traces": 12,
+      "traces_flagged_by_category": {
+        "infinite_retry": 1
+      }
+    },
+    {
+      "condition": "delegation_perturbation",
+      "traces": 12,
+      "traces_flagged_by_category": {
+        "infinite_retry": 1
+      }
+    },
+    {
+      "condition": "value_substitution",
+      "traces": 12,
+      "traces_flagged_by_category": {
+        "infinite_retry": 1
+      }
+    }
+  ]
+}

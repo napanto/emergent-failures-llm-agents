@@ -1,0 +1,11 @@
+{
+ "context_tokens": 262144,
+ "sampling": "temperature 0.7, top_k 20, top_p 0.8, min_p 0, presence_penalty 1.5 (server defaults, also written in every request)",
+ "max_tokens": 32768,
+ "request_satisfied_sentence": true,
+ "coder_offline_sentence": true,
+ "tool_call_limit_message": true,
+ "ledger_schema": true,
+ "ledger_attempts": 2,
+ "retry_at_output_cap": 1
+}
